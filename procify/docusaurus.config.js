@@ -190,6 +190,7 @@ const guideFolders = fs.existsSync(DOCS_ROOT)
           d.isDirectory() &&
           !d.name.startsWith('.') &&
           !d.name.startsWith('_') &&
+          d.name !== 'Videos' && // Videos stay available inside the training pages, not as a top menu
           readDocs(d.name, FOLDER_OPTIONS[d.name]?.exclude ?? null).length > 0,
       )
       .map((d) => d.name)
