@@ -877,3 +877,13 @@ div[class*='announcementBar'] button svg {
   width: 100%;
   height: auto;
 }
+
+/* Sidebar: the two top heading levels (e.g. Training Guide, Beginner Training Guide) are bold; deeper groups and pages stay regular */
+.theme-doc-sidebar-item-category-level-1 > .menu__list-item-collapsible > .menu__link,
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible > .menu__link {
+  font-weight: 700;
+}
+.theme-doc-sidebar-item-category-level-3 .menu__link,
+.theme-doc-sidebar-item-category-level-4 .menu__link {
+  font-weight: 400;
+}

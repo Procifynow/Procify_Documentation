@@ -6,7 +6,16 @@ import {fileURLToPath} from 'url';
 import {themes as prismThemes} from 'prism-react-renderer';
 import {createRequire} from 'module';
 import remarkNormalizeHeadings from './src/plugins/remark-normalize-headings.js';
+import remarkBaseUrl from './src/plugins/remark-base-url.js';
  
+// Hosting target. Default = GitHub Pages (npm run deploy).
+// Custom domain build (Git Bash, PowerShell or cmd):  CUSTOM_DOMAIN=1 npm run build
+// (A flag is used because Git Bash turns a value like "/" into a Windows path.)
+const CUSTOM_DOMAIN = ['1', 'true', 'yes'].includes(String(process.env.CUSTOM_DOMAIN || '').toLowerCase());
+const SITE_URL = CUSTOM_DOMAIN ? 'https://docs.procifynow.com' : 'https://procifynow.github.io';
+const BASE_URL = CUSTOM_DOMAIN ? '/' : '/Procify_Documentation/';
+const BASE_PATH = BASE_URL.replace(/\/$/, ''); // '' for '/', '/Procify_Documentation' otherwise
+
 const require = createRequire(import.meta.url);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
  
@@ -292,7 +301,7 @@ const apiModuleLinks = API_MODULES.map((name) => ({
 }));
 
 const apiMenuLink = (label, file) =>
-  `<a class="dropdown__link" href="/Procify_Documentation${API_BASE}/${file}">${label}</a>`;
+  `<a class="dropdown__link" href="${BASE_PATH}${API_BASE}/${file}">${label}</a>`;
 
 const docCatalog = DOC_GROUP.filter((name) => guideFolders.includes(name)).map((name) => {
   const opts = FOLDER_OPTIONS[name] || {};
@@ -407,8 +416,8 @@ const config = {
   ],
  
   // GitHub Pages configuration (Procifynow repo)
-  url: 'https://procifynow.github.io',
-  baseUrl: '/Procify_Documentation/',
+  url: SITE_URL,
+  baseUrl: BASE_URL,
   organizationName: 'Procifynow',
   projectName: 'Procify_Documentation',
   deploymentBranch: 'gh-pages',
@@ -464,7 +473,7 @@ const config = {
           // "# Section" headings (Word exports) become "## Section" so every
           // section appears in the "On this page" panel.
           // Must run BEFORE the default plugins, because they build that panel.
-          beforeDefaultRemarkPlugins: [remarkNormalizeHeadings],
+          beforeDefaultRemarkPlugins: [remarkNormalizeHeadings, [remarkBaseUrl, {baseUrl: BASE_URL}]],
  
           // Release Notes sidebar: newest version on top, tagged with the
           // "latest-release" class (styled as a LATEST badge in custom.css).
@@ -613,7 +622,7 @@ const config = {
             content:
               `<span class="ann-tag">New release</span> ` +
               `${latestRelease.version.join('.')} is live. ` +
-              `<a href="/Procify_Documentation/docs/Docs/Release%20Notes/${encodeURIComponent(latestRelease.id)}">Read the release notes</a>`,
+              `<a href="${BASE_PATH}/docs/Docs/Release%20Notes/${encodeURIComponent(latestRelease.id)}">Read the release notes</a>`,
             backgroundColor: '#211E1D',
             textColor: 'rgba(255,255,255,0.78)',
             isCloseable: true,
@@ -689,7 +698,7 @@ const config = {
           items: [
             {
               label: 'User Guide',
-              to: '/docs/Docs/User Guide/Developer AI - 1. Introduction',
+              to: '/docs/Docs/User Guide/Developer AI/Introduction',
             },
             {
               label: 'Beginner Training',
