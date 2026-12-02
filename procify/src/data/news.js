@@ -11,6 +11,13 @@ export default [
     link: '/docs/Docs/Release Notes/7.2.379 Klobase Release Note',
   },
   {
+    id: 'release-7.2.377',
+    title: 'Hotfix: 7.2.377',
+    text: 'Hotfix released on 20 Nov 2026: fixes a "session expired" error for newly created users (KloTouch), SAP ONLINE flavor status entries saved on the SAP server, a SaaS server-add message failure (ADM), and a null date after Excel download in PO Invoice Match.',
+    date: '2026-11-20',
+    link: '/docs/Docs/Release Notes/7.2.377 Klobase Release Note',
+  },
+  {
     id: 'mermaid-package-guide',
     title: 'New guide: Mermaid Package',
     text: 'The Mermaid Package User Guide is now in the User Guide menu. It explains how to draw diagrams in Procify, including offline rendering.',
