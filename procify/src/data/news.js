@@ -4,6 +4,13 @@
 // Visitors who dismissed an item will not see it again (kept in their browser).
 export default [
   {
+    id: 'private-node-setup-developer-guide-guide',
+    title: 'New in Downloads: Private Node Setup Developer Guide',
+    text: 'The Private Node Setup Developer Guide is now in the Documentation menu under Downloads. It covers installing and using the Procifynow IDE private node, and you can also download it as a Word file.',
+    date: '2026-12-02',
+    link: '/docs/Docs/Downloads/Private Node Setup Developer Guide/Introduction',
+  },
+  {
     id: 'release-7.2.379',
     title: 'New release: 7.2.379',
     text: 'Sprint 26/Nov release (26 Nov 2026): SSL for MySQL connections, Developer AI and Business AI improvements, Mermaid on demand for apps, and 13 bug fixes. Server restart and EAR update required.',

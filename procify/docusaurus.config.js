@@ -230,6 +230,7 @@ const DOC_GROUP = [
   'Procify Certificates',
   'Release Notes',
   'API Document Link',
+  'Downloads',
 ];
 
 const guideDropdowns = guideFolders
@@ -273,6 +274,7 @@ const GUIDE_INFO = {
   'Release Notes': 'New features, enhancements and fixes introduced in each Procify release.',
   'Procify Certificates': 'Procify certificates issued to employees.',
   'API Document Link': 'Browse the Procify BOL API reference: one page per module.',
+  'Downloads': 'Developer guides you can read here or download as Word files.',
 };
 
 // API Document Link: the TypeDoc API reference is a static copy of the BOL docs
