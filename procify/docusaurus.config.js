@@ -199,6 +199,7 @@ const guideFolders = fs.existsSync(DOCS_ROOT)
           d.isDirectory() &&
           !d.name.startsWith('.') &&
           !d.name.startsWith('_') &&
+          d.name !== 'App Teams Blogs' && // removed menu (files kept on disk, hidden)
           d.name !== 'Videos' && // Videos stay available inside the training pages, not as a top menu
           readDocs(d.name, FOLDER_OPTIONS[d.name]?.exclude ?? null).length > 0,
       )
@@ -206,6 +207,7 @@ const guideFolders = fs.existsSync(DOCS_ROOT)
       .sort((a, b) => menuRank(a) - menuRank(b) || a.localeCompare(b))
   : [];
  
+
 // Search scope per menu: searching from inside a menu returns only that menu's pages.
 // Paths are relative to baseUrl and must match the page URLs exactly as the
 // search plugin sees them: plain text with spaces, NOT percent-encoded.
@@ -214,7 +216,6 @@ const searchContexts = [
     label: name,
     path: `docs/Docs/${name}`, // e.g. "docs/Docs/User Guide"
   })),
-  {label: 'App Teams – Blogs', path: 'blogs'},
 ];
  
 // Folders shown inside the "More" menu instead of as their own top menu,
@@ -386,6 +387,20 @@ if (latestRelease) {
       .trim();
   }
 }
+
+// Hotfix release? Banner shows a "Hotfix" tag instead of "New release".
+// True when the "Release Type" row says Hotfix, or the front matter has
+// release_category: hotfix, or the note carries a hotfix pill.
+const latestIsHotfix = latestRelease
+  ? (() => {
+      const text = fs.readFileSync(latestRelease.file, 'utf8');
+      return (
+        /hotfix/i.test(facts['release type'] || '') ||
+        /^release_category:\s*["']?hotfix/im.test(text) ||
+        /hotfix-pill/.test(text)
+      );
+    })()
+  : false;
  
 // Shared legal pages (docs/Legal/Copyright.md and docs/Legal/Disclaimer.md).
 // They are added to the top of every menu's sidebar (see sidebarItemsGenerator).
@@ -425,6 +440,9 @@ const config = {
  
   // Read by src/pages/index.js (home page): always the highest release version
   customFields: {
+    // Feedback form (bell/gear row in the top bar). Create a free form at formspree.io and
+    // replace YOUR_FORM_ID with its id (the part after /f/), or set FEEDBACK_ENDPOINT when building.
+    feedbackEndpoint: process.env.FEEDBACK_ENDPOINT || 'https://formspree.io/f/YOUR_FORM_ID',
     docCatalog,
     userGuidePath: userGuideLanding
       ? docPath(userGuideLanding.docId)
@@ -445,6 +463,7 @@ const config = {
   clientModules: [
     require.resolve('./src/clientModules/backToTop.js'),
     require.resolve('./src/clientModules/apiLinks.js'),
+    require.resolve('./src/clientModules/appearance.js'),
   ],
  
   onBrokenLinks: 'warn',
@@ -467,6 +486,7 @@ const config = {
             '**/*.test.{js,jsx,ts,tsx}',
             '**/__tests__/**',
             ...SPLIT_ORIGINALS.map((f) => `Docs/${f}`),
+            'Docs/App Teams Blogs/**',
           ],
           breadcrumbs: true,
  
@@ -543,24 +563,11 @@ const config = {
             return items;
           },
         },
-        // "App Teams - Blogs": posts live in /blog, served at /blogs
-        blog: {
-          path: 'blog',
-          routeBasePath: 'blogs',
-          blogTitle: 'App Teams – Blogs',
-          blogDescription:
-            'Tips, how-tos and release highlights from the Procify application teams',
-          blogSidebarTitle: 'All posts',
-          blogSidebarCount: 'ALL',
-          showReadingTime: true,
-          authorsMapPath: 'authors.yml',
-          tags: 'tags.yml',
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
-        },
+        // The old date-based blog is off: App Teams Blogs is now a normal docs menu
+        // (docs/Docs/App Teams Blogs), like the User Guide and Training Guide.
+        blog: false,
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', './src/css/appearance.css'],
         },
       },
     ],
@@ -578,7 +585,7 @@ const config = {
         language: ['en'],
         indexDocs: true,
         indexPages: true,
-        indexBlog: true,
+        indexBlog: false,
         blogRouteBasePath: '/blogs',
         docsRouteBasePath: '/docs',
         highlightSearchTermsOnTargetPage: true,
@@ -600,10 +607,10 @@ const config = {
       },
     },
  
-    // Light mode only, no toggle button
+    // Light by default; the gear menu (Settings > Appearance) switches Dark / High Contrast / Auto
     colorMode: {
       defaultMode: 'light',
-      disableSwitch: true,
+      disableSwitch: false,
       respectPrefersColorScheme: false,
     },
  
@@ -618,9 +625,11 @@ const config = {
       ? {
           announcementBar: {
             // new id per release, so people who closed the bar see the next one
-            id: `release-${latestRelease.version.join('.')}`,
+            id: `release-${latestRelease.version.join('.')}${latestIsHotfix ? '-hotfix' : ''}`,
             content:
-              `<span class="ann-tag">New release</span> ` +
+              (latestIsHotfix
+                ? `<span class="ann-tag ann-tag--hotfix">Hotfix</span> `
+                : `<span class="ann-tag">New release</span> `) +
               `${latestRelease.version.join('.')} is live. ` +
               `<a href="${BASE_PATH}/docs/Docs/Release%20Notes/${encodeURIComponent(latestRelease.id)}">Read the release notes</a>`,
             backgroundColor: '#211E1D',
@@ -653,6 +662,7 @@ const config = {
         // other folder in docs/Docs (built automatically, see above).
         // Clicking a menu label opens its landing page (see MENU_LANDING).
         documentationDropdown,
+
         ...guideDropdowns,
  
         // More: API documents (see MORE_FOLDERS above)
@@ -665,6 +675,9 @@ const config = {
         },
  
         // Logout (shown only behind Cloudflare Access, see src/components/AccessNavItem.js)
+        {type: 'custom-newsBell', position: 'right'},
+        {type: 'custom-feedback', position: 'right'},
+        {type: 'custom-settings', position: 'right'},
         {type: 'custom-accessLogout', position: 'right'},
         {
           type: 'search',

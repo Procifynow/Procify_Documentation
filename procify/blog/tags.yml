@@ -2,3 +2,18 @@ announcement:
   label: Announcement
   permalink: /announcement
   description: News from the application teams.
+
+eam:
+  label: EAM
+  permalink: /eam
+  description: Posts from the EAM team.
+
+klobase:
+  label: KloBase
+  permalink: /klobase
+  description: Posts from the KloBase team.
+
+procify-ai:
+  label: Procify AI
+  permalink: /procify-ai
+  description: Posts from the Procify AI team.

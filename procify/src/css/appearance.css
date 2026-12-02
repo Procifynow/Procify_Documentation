@@ -1,0 +1,74 @@
+/* Appearance settings (gear menu): Dark, High Contrast Black / White.
+   Light stays the normal look from custom.css. */
+[class*='colorModeToggle'] { display: none !important; }
+
+/* ---------- Dark ---------- */
+[data-theme='dark'] {
+  --ifm-background-color: #12161c;
+  --ifm-background-surface-color: #1a2029;
+  --ifm-font-color-base: #e6eaf0;
+  --ifm-link-color: #6db3ff;
+  --ifm-toc-border-color: #323b47;
+  --ifm-color-emphasis-600: #a9b3c0;
+}
+[data-theme='dark'] body,
+[data-theme='dark'] #__docusaurus,
+[data-theme='dark'] main { background: #12161c !important; color: #e6eaf0; }
+[data-theme='dark'] .navbar { background: #1a2029 !important; border-bottom-color: #323b47 !important; }
+[data-theme='dark'] .navbar__title,
+[data-theme='dark'] .navbar__link { color: #e6eaf0 !important; }
+[data-theme='dark'] .navbar__link:hover,
+[data-theme='dark'] .navbar__link--active { color: #ff7a7a !important; }
+[data-theme='dark'] .dropdown__menu,
+[data-theme='dark'] .menu,
+[data-theme='dark'] .theme-doc-sidebar-container,
+[data-theme='dark'] .footer,
+[data-theme='dark'] .table-of-contents { background: #1a2029 !important; }
+[data-theme='dark'] .menu__link,
+[data-theme='dark'] .table-of-contents__link,
+[data-theme='dark'] .dropdown__link { color: #d5dbe4 !important; }
+[data-theme='dark'] .menu__link--active { color: #ff7a7a !important; }
+[data-theme='dark'] h1, [data-theme='dark'] h2, [data-theme='dark'] h3, [data-theme='dark'] h4 { color: #f2f5f9; }
+[data-theme='dark'] table, [data-theme='dark'] th, [data-theme='dark'] td { border-color: #323b47 !important; }
+[data-theme='dark'] tr, [data-theme='dark'] tbody tr:nth-child(2n) { background: #1a2029 !important; }
+[data-theme='dark'] th { background: #232b36 !important; color: #f2f5f9; }
+[data-theme='dark'] code { background: #232b36; color: #e6eaf0; }
+[data-theme='dark'] .admonition { background: #1f2630 !important; color: #e6eaf0; }
+[data-theme='dark'] img { filter: brightness(.92); }
+
+/* ---------- High Contrast Black ---------- */
+html[data-hc='black'] { --ifm-link-color: #ffff00; --ifm-toc-border-color: #ffffff; --ifm-color-emphasis-600: #ffffff; --ifm-background-surface-color: #000; }
+html[data-hc='black'] body,
+html[data-hc='black'] #__docusaurus,
+html[data-hc='black'] main,
+html[data-hc='black'] .navbar,
+html[data-hc='black'] .dropdown__menu,
+html[data-hc='black'] .menu,
+html[data-hc='black'] .theme-doc-sidebar-container,
+html[data-hc='black'] .footer,
+html[data-hc='black'] tr, html[data-hc='black'] th, html[data-hc='black'] td,
+html[data-hc='black'] code,
+html[data-hc='black'] .admonition { background: #000 !important; color: #fff !important; }
+html[data-hc='black'] .navbar, html[data-hc='black'] .theme-doc-sidebar-container,
+html[data-hc='black'] table, html[data-hc='black'] th, html[data-hc='black'] td { border-color: #fff !important; }
+html[data-hc='black'] a, html[data-hc='black'] .menu__link, html[data-hc='black'] .navbar__link, html[data-hc='black'] .table-of-contents__link { color: #ffff00 !important; text-decoration: underline; }
+html[data-hc='black'] h1, html[data-hc='black'] h2, html[data-hc='black'] h3, html[data-hc='black'] h4, html[data-hc='black'] .navbar__title { color: #fff !important; }
+html[data-hc='black'] img { filter: contrast(1.1); }
+
+/* ---------- High Contrast White ---------- */
+html[data-hc='white'] { --ifm-link-color: #0000cc; --ifm-toc-border-color: #000000; --ifm-color-emphasis-600: #000000; }
+html[data-hc='white'] body,
+html[data-hc='white'] #__docusaurus,
+html[data-hc='white'] main,
+html[data-hc='white'] .navbar,
+html[data-hc='white'] .dropdown__menu,
+html[data-hc='white'] .menu,
+html[data-hc='white'] .theme-doc-sidebar-container,
+html[data-hc='white'] .footer,
+html[data-hc='white'] tr, html[data-hc='white'] th, html[data-hc='white'] td,
+html[data-hc='white'] code,
+html[data-hc='white'] .admonition { background: #fff !important; color: #000 !important; }
+html[data-hc='white'] .navbar, html[data-hc='white'] .theme-doc-sidebar-container,
+html[data-hc='white'] table, html[data-hc='white'] th, html[data-hc='white'] td { border-color: #000 !important; }
+html[data-hc='white'] a, html[data-hc='white'] .menu__link, html[data-hc='white'] .navbar__link, html[data-hc='white'] .table-of-contents__link { color: #0000cc !important; text-decoration: underline; }
+html[data-hc='white'] h1, html[data-hc='white'] h2, html[data-hc='white'] h3, html[data-hc='white'] h4, html[data-hc='white'] .navbar__title { color: #000 !important; }

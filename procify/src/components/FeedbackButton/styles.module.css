@@ -1,0 +1,22 @@
+.wrap { display: flex; align-items: center; margin: 0 6px; }
+.btn { background: none; border: 0; cursor: pointer; padding: 6px 8px; border-radius: 8px; color: var(--ifm-navbar-link-color); display: flex; }
+.btn:hover { background: rgba(127,127,127,.15); }
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 500; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.dialog { background: var(--ifm-background-surface-color, #fff); color: var(--ifm-font-color-base); border-radius: 12px; padding: 18px 24px 22px; width: 440px; max-width: 100%; max-height: 92vh; overflow-y: auto; box-shadow: 0 12px 40px rgba(0,0,0,.35); }
+.head { display: flex; align-items: center; justify-content: space-between; }
+.head h3 { margin: 0; }
+.x { background: none; border: 0; font-size: 1.8rem; line-height: 1; cursor: pointer; color: inherit; }
+.label { display: block; margin: 14px 0 6px; font-weight: 600; font-size: .9rem; }
+.faces { display: flex; gap: 8px; }
+.face { font-size: 1.7rem; line-height: 1; padding: 6px 8px; border-radius: 10px; border: 2px solid transparent; background: rgba(127,127,127,.12); cursor: pointer; filter: grayscale(.8); }
+.face:hover { filter: none; }
+.on { filter: none; border-color: var(--ifm-color-primary); background: rgba(192,0,0,.1); }
+.field { width: 100%; box-sizing: border-box; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--ifm-toc-border-color, #bbb); background: var(--ifm-background-color, #fff); color: inherit; font: inherit; }
+.page { margin-top: 10px; font-size: .8rem; color: var(--ifm-color-emphasis-600); word-break: break-all; }
+.err { margin-top: 10px; padding: 8px 10px; border-radius: 8px; background: rgba(192,0,0,.12); color: var(--ifm-color-danger-dark, #a60000); font-size: .9rem; }
+.actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+.primary { padding: 7px 20px; border-radius: 8px; border: 1px solid var(--ifm-color-primary); background: var(--ifm-color-primary); color: #fff; cursor: pointer; font: inherit; }
+.primary:disabled { opacity: .5; cursor: default; }
+.ghost { padding: 7px 18px; border-radius: 8px; border: 1px solid var(--ifm-toc-border-color, #bbb); background: none; color: inherit; cursor: pointer; font: inherit; }
+.done { text-align: center; padding: 20px 0 6px; }
+.big { font-size: 2.6rem; }

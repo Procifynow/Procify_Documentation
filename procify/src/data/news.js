@@ -1,0 +1,26 @@
+// News shown in the bell menu at the top of the site.
+// To add news: copy one block, give it a NEW unique id, and put it at the top.
+// Fields: id (unique), title, text, date (YYYY-MM-DD), link (optional page path or full URL).
+// Visitors who dismissed an item will not see it again (kept in their browser).
+export default [
+  {
+    id: 'release-7.2.379',
+    title: 'New release: 7.2.379',
+    text: 'Sprint 26/Nov release (26 Nov 2026): SSL for MySQL connections, Developer AI and Business AI improvements, Mermaid on demand for apps, and 13 bug fixes. Server restart and EAR update required.',
+    date: '2026-11-26',
+    link: '/docs/Docs/Release Notes/7.2.379 Klobase Release Note',
+  },
+  {
+    id: 'mermaid-package-guide',
+    title: 'New guide: Mermaid Package',
+    text: 'The Mermaid Package User Guide is now in the User Guide menu. It explains how to draw diagrams in Procify, including offline rendering.',
+    date: '2026-12-02',
+    link: '/docs/Docs/User Guide/Mermaid Package/Introduction',
+  },
+  {
+    id: 'welcome-news',
+    title: 'Welcome to Procify Documentation News',
+    text: 'Here you will find highlights about new guides and important documentation updates.',
+    date: '2026-12-01',
+  },
+];
