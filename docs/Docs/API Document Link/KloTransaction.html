@@ -1,0 +1,2743 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-Docs/API Document Link/KloTransaction" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">PROCIFY API: KloTransaction | Procify Technical Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloTransaction"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="PROCIFY API: KloTransaction | Procify Technical Documentation"><meta data-rh="true" name="description" content="Classes"><meta data-rh="true" property="og:description" content="Classes"><link data-rh="true" rel="icon" href="/Procify_Documentation/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloTransaction"><link data-rh="true" rel="alternate" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloTransaction" hreflang="en"><link data-rh="true" rel="alternate" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloTransaction" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KloTransaction","item":"https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloTransaction"}]}</script><meta name="keywords" content="Procify, documentation, user guide, training guide, release notes"><link rel="stylesheet" href="/Procify_Documentation/assets/css/styles.776629ed.css">
+<script src="/Procify_Documentation/assets/js/runtime~main.7fb44971.js" defer="defer"></script>
+<script src="/Procify_Documentation/assets/js/main.5af12cbe.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{const a=new URLSearchParams(window.location.search).entries();for(var[t,e]of a)if(t.startsWith("docusaurus-data-")){var n=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(n,e)}}catch(t){}}(),document.documentElement.setAttribute("data-announcement-bar-initially-dismissed",function(){try{return"true"===localStorage.getItem("docusaurus.announcement.dismiss")}catch(t){}return!1}())</script><div id="__docusaurus"><link rel="preload" as="image" href="/Procify_Documentation/img/procify-logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><div class="theme-announcement-bar announcementBar_mb4j" style="background-color:#211E1D;color:rgba(255,255,255,0.78)" role="banner"><div class="announcementBarPlaceholder_vyr4"></div><div class="content_knG7 announcementBarContent_xLdY"><span class="ann-tag">New release</span> 7.2.379 is live. <a href="/Procify_Documentation/docs/Docs/Release%20Notes/7.2.379%20Klobase%20Release%20Note">Read the release notes</a></div><button type="button" aria-label="Close" class="clean-btn close closeButton_CVFx announcementBarClose_gvF7"><svg viewBox="0 0 15 15" width="14" height="14"><g stroke="currentColor" stroke-width="3.1"><path d="M.75.75l13.5 13.5M14.25.75L.75 14.25"></path></g></svg></button></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/Procify_Documentation/"><div class="navbar__logo"><img src="/Procify_Documentation/img/procify-logo.png" alt="Procify Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/Procify_Documentation/img/procify-logo.png" alt="Procify Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div></a><a class="navbar__item navbar__link nav-ico nav-ico--home" href="/Procify_Documentation/">Home</a><a class="navbar__item navbar__link nav-ico nav-ico--documentation" href="/Procify_Documentation/documentation">Documentation</a><div class="navbar__item dropdown dropdown--hoverable"><a class="navbar__link nav-ico nav-ico--faqs" aria-haspopup="true" aria-expanded="false" role="button" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Private Node/Introduction">FAQs</a><ul class="dropdown__menu"><li><a class="dropdown__link" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Private Node/Introduction">FAQs on Private Node</a></li><li><a class="dropdown__link" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Runtime/Introduction">FAQs on Runtime</a></li></ul></div></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="wrap_UG46"><button type="button" class="bell_yq7Z" aria-label="News, 5 new" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.7 21a2 2 0 0 1-3.4 0"></path></svg><span class="badge_jbgN">5</span></button></div><div class="wrap_FQj3"><button type="button" class="btn__kB_" aria-label="Send feedback" title="Send feedback"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M8.5 9.5a3.5 3.5 0 0 0 7 0"></path><path d="M9 8h.01M15 8h.01"></path></svg></button></div><div class="wrap_mblq"><button type="button" class="btn_EB8o" aria-label="Legal" aria-expanded="false" title="Legal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6"></path><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"></path><path d="M3 21h18"></path></svg></button></div><div class="wrap_kCdc"><button type="button" class="gear_hTBt" aria-label="Settings" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><div class="navbar__search searchBarContainer_NW3z" dir="ltr"><svg aria-hidden="true" class="searchIcon_T3tP" focusable="false" viewBox="0 0 16 16"><path fill="currentColor" d="M6.02945 10.20327a4.17382 4.17382 0 1 1 4.17382-4.17382 4.15609 4.15609 0 0 1-4.17382 4.17382Zm9.69195 4.2199-4.8225-4.82338A5.88021 5.88021 0 0 0 12.058 6.02856 6.00467 6.00467 0 1 0 9.59979 10.8989l4.82338 4.82338a.89729.89729 0 0 0 1.29912 0 .89749.89749 0 0 0-.00087-1.29909Z"></path></svg><input placeholder="Search" aria-label="Search" class="navbar__search-input searchInput_YFbd" value=""><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div><a href="https://github.com/Procifynow/Procify_Documentation" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link header-github-link" aria-label="GitHub repository"></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG menuWithAnnouncementBar_GW3s"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" href="/Procify_Documentation/docs/Legal/Copyright"><span class="categoryLinkLabel_W154">API Document Link</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Legal/Copyright"><span class="linkLabel_WmDU">Copyright</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Legal/Disclaimer"><span class="linkLabel_WmDU">Disclaimer</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/BOL API"><span class="linkLabel_WmDU">BOL API</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EndpointBean"><span class="linkLabel_WmDU">EndpointBean</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EnvVariables"><span class="linkLabel_WmDU">EnvVariables</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EventContext"><span class="linkLabel_WmDU">EventContext</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloAppService"><span class="linkLabel_WmDU">KloAppService</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEntity"><span class="linkLabel_WmDU">KloEntity</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEntitySet"><span class="linkLabel_WmDU">KloEntitySet</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEnums"><span class="linkLabel_WmDU">KloEnums</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloObject"><span class="linkLabel_WmDU">KloObject</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloQuery"><span class="linkLabel_WmDU">KloQuery</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule"><span class="linkLabel_WmDU">KloQueryForRule</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloTransaction"><span class="linkLabel_WmDU">KloTransaction</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloValueHelp"><span class="linkLabel_WmDU">KloValueHelp</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/LocalArchive"><span class="linkLabel_WmDU">LocalArchive</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/NotificationBean"><span class="linkLabel_WmDU">NotificationBean</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/Class EndPointBean"><span class="linkLabel_WmDU">EndPointBean</span></a></li></ul></li></ul></nav><button type="button" title="Collapse sidebar" aria-label="Collapse sidebar" class="button button--secondary button--outline collapseSidebarButton_PEFL"><svg width="20" height="20" aria-hidden="true" class="collapseSidebarButtonIcon_kv0_"><g fill="#7a7a7a"><path d="M9.992 10.023c0 .2-.062.399-.172.547l-4.996 7.492a.982.982 0 01-.828.454H1c-.55 0-1-.453-1-1 0-.2.059-.403.168-.551l4.629-6.942L.168 3.078A.939.939 0 010 2.528c0-.548.45-.997 1-.997h2.996c.352 0 .649.18.828.45L9.82 9.472c.11.148.172.347.172.55zm0 0"></path><path d="M19.98 10.023c0 .2-.058.399-.168.547l-4.996 7.492a.987.987 0 01-.828.454h-3c-.547 0-.996-.453-.996-1 0-.2.059-.403.168-.551l4.625-6.942-4.625-6.945a.939.939 0 01-.168-.55 1 1 0 01.996-.997h3c.348 0 .649.18.828.45l4.996 7.492c.11.148.168.347.168.55zm0 0"></path></g></svg></button></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/Procify_Documentation/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">API Document Link</span></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">KloTransaction</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div><div class="theme-doc-markdown markdown"><header><h1>PROCIFY API: KloTransaction</h1></header>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="classes">Classes<a href="#classes" class="hash-link" aria-label="Direct link to Classes" title="Direct link to Classes" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="class-klotransaction">Class KloTransaction<a href="#class-klotransaction" class="hash-link" aria-label="Direct link to Class KloTransaction" title="Direct link to Class KloTransaction" translate="no">​</a></h3>
+<p><strong>Classdesc</strong></p>
+<p>Base class which is extended by all the interactable objects</p>
+<p><strong>Version</strong></p>
+<p>6.0</p>
+<p><strong>Since</strong></p>
+<p>6.0</p>
+<p><strong>Todo</strong></p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="constructors">Constructors<a href="#constructors" class="hash-link" aria-label="Direct link to Constructors" title="Direct link to Constructors" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="constructor">constructor<a href="#constructor" class="hash-link" aria-label="Direct link to constructor" title="Direct link to constructor" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>new KloTransaction(txnName): KloTransaction</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>txnName</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns KloTransaction</strong></p>
+<p>Overrides KloObject.constructor</p>
+</li>
+</ul>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="properties">Properties<a href="#properties" class="hash-link" aria-label="Direct link to Properties" title="Direct link to Properties" translate="no">​</a></h5>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>currentTraceObject</td><td>StackTrace</td><td></td><td>&lt;Optional&gt;</td><td>Contains the current stack trace object from all activities of the transaction. Will be populated only if enableStackTrace is set to true.</td></tr><tr><td>enableQueryStats</td><td>boolean</td><td>true</td><td></td><td>FW Internal</td></tr><tr><td>enableStackTrace</td><td>boolean</td><td>null</td><td>&lt;Optional&gt;</td><td>Enables the stack trace for the transaction. Can be used to check the queries executed in the transaction during debugging.</td></tr><tr><td>mDepVh</td><td>@@@</td><td></td><td>@@@</td><td></td></tr><tr><td>moduleNamespace</td><td>string</td><td>&quot;KloObject&quot;</td><td></td><td>@@@</td></tr><tr><td>moduletype</td><td>ModuleType</td><td>ModuleType.BOL</td><td></td><td>@@@</td></tr><tr><td>postCommitCallbacks</td><td>@@@</td><td></td><td>@@@</td><td></td></tr><tr><td>stactTrace</td><td>@@@</td><td></td><td>&lt;Optional&gt;</td><td>Contains the stack trace of the transaction. Will be populated only if enableStackTrace is set to true.</td></tr><tr><td>EMPTY_STRING</td><td>string</td><td>&quot;&quot;</td><td></td><td>@@@</td></tr></tbody></table>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="accessors">Accessors<a href="#accessors" class="hash-link" aria-label="Direct link to Accessors" title="Direct link to Accessors" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="global">$GLOBAL<a href="#global" class="hash-link" aria-label="Direct link to $GLOBAL" title="Direct link to $GLOBAL" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get $GLOBAL(): EnvGlobal</p>
+</li>
+<li class="">
+<p>It a read write data for the user to set and global variables to be used in the transaction. Variables can be set and get from this object, which will be available throughout the transaction (client &amp; server). Getter is provided for accessing the global object</p>
+<p><strong>Returns EnvGlobal</strong></p>
+<p>Application role object.</p>
+<p><strong>See</strong></p>
+<p>$GLOBAL setter also for transaction global variables.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.$GLOBAL</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let phone = txn.$GLOBAL.phone;</span><br></div></code></pre></div></div>
+</li>
+<li class="">
+<p>set $GLOBAL(data): void</p>
+</li>
+<li class="">
+<p>It a read write data for the user to set and global variables to be used in the transaction. Variables can be set and get from this object, which will be available throughout the transaction (client &amp; server). Setter is provided for modifying the global object</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>data</td><td>EnvGlobal</td><td>Data to store in transaction</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>Application role object.</p>
+<p><strong>See</strong></p>
+<p>$GLOBAL setter also for transaction global variables.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.$GLOBAL.phone = &#x27;IPHONE 15&#x27;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let phone = txn.$GLOBAL.phone;</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="system">$SYSTEM<a href="#system" class="hash-link" aria-label="Direct link to $SYSTEM" title="Direct link to $SYSTEM" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get $SYSTEM(): EnvSystem</p>
+</li>
+<li class="">
+<p>Can be used to get the current env system details eg: landscape, flavor, version, tenant. This a read only data. Do not modify the data. $SYSTEM will always be populated.</p>
+<p><strong>Returns EnvSystem</strong></p>
+<p>Environment system object.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getChannelType for getting the userID directly.</li>
+<li class="">$GLOBAL for transaction global variables.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let system = this.txn.$SYSTEM;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let tenant = system.tenantID;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let flavor  = system.flavor;</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="admversion">admVersion<a href="#admversion" class="hash-link" aria-label="Direct link to admVersion" title="Direct link to admVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get admVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current adm version</p>
+<p><strong>Description</strong></p>
+<p>get current adm version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let admVer = object.admVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.admVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="corefwversion">coreFwVersion<a href="#corefwversion" class="hash-link" aria-label="Direct link to coreFwVersion" title="Direct link to coreFwVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get coreFwVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current coreFw version</p>
+<p><strong>Description</strong></p>
+<p>get current coreFw version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let coreFwVer = object.coreFwVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.coreFwVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="currentlandscape">currentLandscape<a href="#currentlandscape" class="hash-link" aria-label="Direct link to currentLandscape" title="Direct link to currentLandscape" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get currentLandscape(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current landscape</p>
+<p><strong>Description</strong></p>
+<p>get current landscape</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let currentLandscape = object.currentLandscape; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.currentLandscape</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="klobaseversion">kloBaseVersion<a href="#klobaseversion" class="hash-link" aria-label="Direct link to kloBaseVersion" title="Direct link to kloBaseVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get kloBaseVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current kloBase version</p>
+<p><strong>Description</strong></p>
+<p>get current kloBase version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let kloBaseVer = object.kloBaseVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.kloBaseVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="operatingflavor">operatingFlavor<a href="#operatingflavor" class="hash-link" aria-label="Direct link to operatingFlavor" title="Direct link to operatingFlavor" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get operatingFlavor(): string</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns string</strong></p>
+<p>Overrides KloObject.operatingFlavor</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="operatingflavorversion">operatingFlavorVersion<a href="#operatingflavorversion" class="hash-link" aria-label="Direct link to operatingFlavorVersion" title="Direct link to operatingFlavorVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get operatingFlavorVersion(): string</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns string</strong></p>
+<p>Overrides KloObject.operatingFlavorVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="pm">pm<a href="#pm" class="hash-link" aria-label="Direct link to pm" title="Direct link to pm" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get pm(): PersistanceManager</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns PersistanceManager</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="requestid">requestid<a href="#requestid" class="hash-link" aria-label="Direct link to requestid" title="Direct link to requestid" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get requestid(): string</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns string</strong></p>
+<p>Overrides KloObject.requestid</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="riskylogparams">riskyLogParams<a href="#riskylogparams" class="hash-link" aria-label="Direct link to riskyLogParams" title="Direct link to riskyLogParams" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get riskyLogParams(): [: string, : string, : string]</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns [: string, : string, : string]</strong></p>
+<p>Inherited from KloObject.riskyLogParams</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="sharedversion">sharedVersion<a href="#sharedversion" class="hash-link" aria-label="Direct link to sharedVersion" title="Direct link to sharedVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get sharedVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns shared version</p>
+<p><strong>Description</strong></p>
+<p>get current shared version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let sharedVer = object.sharedVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.sharedVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="admversion-1">admVersion<a href="#admversion-1" class="hash-link" aria-label="Direct link to admVersion" title="Direct link to admVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get admVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current adm version</p>
+<p><strong>Description</strong></p>
+<p>get current adm version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let admVer = object.admVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.admVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="corefwversion-1">coreFwVersion<a href="#corefwversion-1" class="hash-link" aria-label="Direct link to coreFwVersion" title="Direct link to coreFwVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get coreFwVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current coreFw version</p>
+<p><strong>Description</strong></p>
+<p>get current coreFw version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let coreFwVer = object.coreFwVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.coreFwVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="klobaseversion-1">kloBaseVersion<a href="#klobaseversion-1" class="hash-link" aria-label="Direct link to kloBaseVersion" title="Direct link to kloBaseVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get kloBaseVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current kloBase version</p>
+<p><strong>Description</strong></p>
+<p>get current kloBase version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let kloBaseVer = object.kloBaseVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.kloBaseVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="landscape">landscape<a href="#landscape" class="hash-link" aria-label="Direct link to landscape" title="Direct link to landscape" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get landscape(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current landscape</p>
+<p><strong>Description</strong></p>
+<p>get current landscape</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let landscape = object.landscape; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.landscape</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="sharedversion-1">sharedVersion<a href="#sharedversion-1" class="hash-link" aria-label="Direct link to sharedVersion" title="Direct link to sharedVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get sharedVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current shared version</p>
+<p><strong>Description</strong></p>
+<p>get current shared version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let sharedVer = object.sharedVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.sharedVersion</p>
+</li>
+</ul>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="methods">Methods<a href="#methods" class="hash-link" aria-label="Direct link to Methods" title="Direct link to Methods" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="addendpoint">addEndpoint<a href="#addendpoint" class="hash-link" aria-label="Direct link to addEndpoint" title="Direct link to addEndpoint" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>addEndpoint(endpoint, type, channel, object, onlydirtyobject?, onlyRootEntity?): EndPointBean</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td>endpoint</td><td>string | string[]</td><td></td><td>endpoint id or array of endpoint ids to which the data message has to be sent. Based on the type of endpoint the id will be if type is BP_USER then endpoint has to be BP_ID. The data message will be sent to all the endpoints active of user&#x27;s in the BP. if type is ENDPOINT then endpoint has to be ENDPOINT_ID. The data message will be sent to the endpoint, it can be a device or it can be an external system. if type is USER then endpoint has to be USER_ID. The data message will be send to all the endpoints active of the user.</td></tr><tr><td>type</td><td>EndpointType</td><td></td><td>based on the type endpoint will be processed.</td></tr><tr><td>channel</td><td>ChannelType</td><td></td><td>filter to restrict the endpoint-ids qualify to this channel type only. The final result of endpoints will be filters based on the channel type. If not provided the default is DEVICE</td></tr><tr><td>object</td><td>KloEntity</td><td></td><td>This object specifies which object&#x27;s data has to be sent to the endpoint. The message will be generated for the whole object&#x27;s BO tree. All the child entities which are dirty will be sent.</td></tr><tr><td>onlydirtyobject</td><td>boolean</td><td>true</td><td>When sending the data message, by default only the dirty child entity objects will be sent. But if all the child entity objects irrespective of their dirty state has to be sent, set the parameter to false. This will trigger all the child entity objects irrespective of their dirty state.</td></tr><tr><td>onlyRootEntity</td><td>boolean</td><td>false</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns EndPointBean</strong></p>
+<p>EndpointBean containing all the details regarding the message.</p>
+<p><strong>Description</strong></p>
+<p>addEndpoint API is used to trigger data messages to endpoints. Adding an endpoint will send a the data message to the endpoint. This can be used to sync endpoints (explained below) to updated data. This will trigger message a specific audience or huge number of endpoints.</p>
+<p><strong>See</strong></p>
+<p>addEndpoint for adding endpoint in event context.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">txn.addEndpoint(&quot;BP001&quot;, EndpointType.BP_USER, ChannelType.DEVICE,myBO);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">The above example will trigger a myBO data message to all the devices (ChannelType.DEVICE) of the users assigned to BP001 (EndpointType.BP_USER).</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">txn.addEndpoint(&quot;BP001&quot;, EndpointType.BP_USER, ChannelType.DEVICE,myBO, false);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">This example is same as the above one, but this will trigger message will all the dirty and non dirty child entities of myBO.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="addnotification">addNotification<a href="#addnotification" class="hash-link" aria-label="Direct link to addNotification" title="Direct link to addNotification" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>addNotification(template, entObject, userObject?, to_list?, cc_list?, ref_id?, params?): NotificationBean</p>
+</li>
+<li class="">
+<p>addNotification is an API which can be used to trigger notification to the users. This can be used to trigger SMS, EMAIL and push notification for a given set of users with a specific template. addNotification should only be called on the server environment. This API will trigger a notification, it will be add notification to queue, it will picked and processed based on the queue. So, use addNotification for triggering notifications which are not immediately required. Eg. Status update, Report generated notification,...</p>
+<p>Do not use for:</p>
+<ol>
+<li class="">Triggering time critical notification which has to be sent immediately. Notification triggered with this API will be added to queue and will be processed later based on queue / service availability. For triggering the notification immediately, use sendInstantNotification</li>
+</ol>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>template</td><td>string</td><td></td><td>notification template id should be provided for template. Notification template can be crated using {elink notification editor documentation}.</td></tr><tr><td>entObject</td><td>KloEntity</td><td></td><td>Object is a entity object from which data can be used to replace the template variables.</td></tr><tr><td>userObject</td><td>any</td><td>&lt;Optional&gt;</td><td>UserObject can be used to provide custom properties to the template which are not provided from the object. The same properties from entObject will be overridden by the userObject.</td></tr><tr><td>to_list</td><td>string[]</td><td>&lt;Optional&gt;</td><td>to_list is an array of string (user_id / mobile number / email id) to which the notification has to be sent. If none is provided the current env user will be taken. Email, mobile, and Endpoints of the user will be used from the user details with user_id. If email is disabled or template not present, all email ids in the list will be ignored. If SMS is disabled or template not present, all mobile numbers in the list will be ignored. mobile number / email address / Push notification endpoint is pulled from user id. If App is enabled, all the endpoints will get the push notification.</td></tr><tr><td>cc_list</td><td>string[]</td><td>&lt;Optional&gt;</td><td>cc_list is only used for email.</td></tr><tr><td>ref_id</td><td>string</td><td>&lt;Optional&gt;</td><td>ref_id can be used to keep a reference of the spool table entries</td></tr><tr><td>params</td><td>PARAMS_FOR_NOTIF</td><td>&lt;Optional&gt;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns NotificationBean</strong></p>
+<p>NotificationBean containing all the information regarding the triggered notification. The returned notification bean can further be customized before committing the transaction using NotificationBean APIs.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">sendInstantNotification for sending instant notifications</li>
+<li class="">addNotification for the same API via event object.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">txn.addNotification(&quot;reportComplete&quot;, null, {reportid: &quot;Age Report&quot;}, [&quot;user101&quot;, &quot;user104&quot;], [&quot;user002&quot;]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">The example shows a notification triggered for template reportGenStatusUpdate</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">Notification template: for EMAIL type.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">Report : &lt;%=reportid%&gt; is generated.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">The reportid from the userObject will be substituted and EMAIL will be sent with</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">Report : Age Report is generated.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">TO: user101@email.com, user104@email.com</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">CC: user02@email.com</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="addtoroot">addToRoot<a href="#addtoroot" class="hash-link" aria-label="Direct link to addToRoot" title="Direct link to addToRoot" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>addToRoot(QImpl, flavor, version): void</p>
+</li>
+<li class="">
+<p>FW internal</p>
+<p>public method to get rootQuery from transaction.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>QImpl</td><td>KloQuery&lt;KloEntity&gt;</td><td>@@@</td></tr><tr><td>flavor</td><td>string</td><td>@@@</td></tr><tr><td>version</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="attachbusy">attachBusy<a href="#attachbusy" class="hash-link" aria-label="Direct link to attachBusy" title="Direct link to attachBusy" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>attachBusy(fn): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fn</td><td>Function</td><td>A callback function that will be invoked with the busy state (true or false).</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>doesn&#x27;t return anything</p>
+<p><strong>Description</strong></p>
+<p>Attaches a busy handler function to the transaction. This handler will be triggered whenever fireBusy is called with a boolean value.</p>
+<p>This is useful for managing busy indicators in the UI by listening to changes in the transaction&#x27;s busy state.</p>
+<p><strong>See</strong></p>
+<p>fireBusy to trigger the busy state change.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.fireBusy(true) // This will trigger the attachBusy event</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="attachdatachange">attachDataChange<a href="#attachdatachange" class="hash-link" aria-label="Direct link to attachDataChange" title="Direct link to attachDataChange" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>attachDataChange(fn): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fn</td><td>Function</td><td>the function to be bound to the data change event.</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>doesn&#x27;t return anything.</p>
+<p><strong>Description</strong></p>
+<p>data change is a event which is triggered when the data of transaction is changed. attachDataChange is used to attach a callback function to the data change event. This will be called with parameter supplied to fireDataChange method.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">detachDataChange for detaching the callback function from the data change event.</li>
+<li class="">fireDataChange for triggering the data change event.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.attachDataChange(oController.onDataChange)</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="attacherrorchange">attachErrorChange<a href="#attacherrorchange" class="hash-link" aria-label="Direct link to attachErrorChange" title="Direct link to attachErrorChange" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>attachErrorChange(fn): void</p>
+</li>
+<li class="">
+<p>Framework internal method.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fn</td><td>Function</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="attachonaftercommit">attachOnAfterCommit<a href="#attachonaftercommit" class="hash-link" aria-label="Direct link to attachOnAfterCommit" title="Direct link to attachOnAfterCommit" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>attachOnAfterCommit(func): Promise&lt;void&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>func</td><td>Function</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;void&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="commitp">commitP<a href="#commitp" class="hash-link" aria-label="Direct link to commitP" title="Direct link to commitP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>commitP(): Promise&lt;void&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;void&gt;</strong></p>
+<p><strong>Description</strong></p>
+<p>This method persist with the changes to DB.</p>
+<p><strong>Throws</strong></p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await txn.commitP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="createentityp">createEntityP<a href="#createentityp" class="hash-link" aria-label="Direct link to createEntityP" title="Direct link to createEntityP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>createEntityP(entityName, entityJson?, deepClone?, mappingRule?): Promise&lt;KloEntity&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>entityName</td><td>string</td><td></td><td>name of the entity for which the new object has to be created.</td></tr><tr><td>entityJson</td><td>any</td><td>&lt;Optional&gt;</td><td>valid JSON Representation of Entity or Entity object itself. Object representation can be partial. When JSON / Entity is provided, the property value is looked up, if the property exists, it is copied. Primary key with ID series is ignored. If a non root entity is created, primary keys of parent entity should be provided in the JSON itself. If object belonging to different entity is provided, copying one property with another property can be achieved with mappingRule parameter. All the fields marked internal ID series are populated. All the fields with default values are populated with default values.</td></tr><tr><td>deepClone</td><td>boolean</td><td>&lt;Optional&gt;</td><td>whether to copy the relation data of the entity recursively. Entity can have relation to other entities who can have relation with more entities and so on. Thus, when a KloEntity object is provided as entityJson param, it will recursively load all the relations and create in the new entity object. JSON as entityJSON is also supported with deepClone as long as the properties and relations are properly provided.</td></tr><tr><td>mappingRule</td><td>MappingRules</td><td>&lt;Optional&gt;</td><td>mappingRule is an optional property which can be used for mapping property and relations of a different JSON or entity object. check MappingRules for more information on mapping rules.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntity&gt;</strong></p>
+<p>newly created entity object</p>
+<p><strong>Description</strong></p>
+<p>This method creates a new entity object for the specified entity name, and returns the newly created entity object KloEntity. Users can specify the properties data while creating the object. If it is a new child entity it is mandatory to supply the parent entity primary keys. onAfterCreate method of the will be called at the end of newEntityP function execution.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">upsertEntityP for updating if data is already present or create if not.</li>
+<li class="">newEntityP for creating entity with KloEntitySet API.</li>
+</ul>
+<p><strong>Throws</strong></p>
+<p>KloError instance.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let ent_1 = await txn.createEntityP(&quot;d_no_hdr&quot;); // newly entity object is created for d_no_hdr entity.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">ent_1.short_text = &quot;CreateEntityP API demo&quot;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_2 = await txn.createEntityP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;CreateEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.createEntityP API demo.&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}); // short_text and description is provided in the entityJson object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_3 = await txn.createEntityP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;CreateEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.createEntityP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> item: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}, true ) // deep clone is provided as true, this will copy the value for entity object of d_no_hdr and also creates entity in item relation with values provided.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// 2nd parameter entityJson can be both JSON object and entity object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_4 = await txn.createEntityP(&quot;d_no_work_order&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_description: &quot;CreateEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.createEntityP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> orders: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> true, // deep clone</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> [ // mapping rule</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;short_description:short_text&quot;, // short_description will be copied form short_text</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item:orders&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item/count:orders/nos&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="createtransaction">createTransaction<a href="#createtransaction" class="hash-link" aria-label="Direct link to createTransaction" title="Direct link to createTransaction" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>createTransaction(flavor?): Promise&lt;KloTransaction&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>flavor</td><td>string</td><td>&lt;Optional&gt;</td><td>Optional flavor name for creating a transaction in a different application module. If not provided, uses the current transaction&#x27;s flavor. Avoid using this parameter unless necessary.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloTransaction&gt;</strong></p>
+<p>Promise that resolves to a new KloTransaction instance</p>
+<p><strong>Description</strong></p>
+<p>Creates a new transaction instance with the same environment context as the current transaction. The new transaction will inherit the environment variables from the current transaction but will have a fresh persistence context. This is useful for operations that need to be isolated from the main transaction.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Create a transaction in the same flavor</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let newTxn = await txn.createTransaction();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let query = await newTxn.getQueryP(&quot;d_order&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Create a transaction in a different flavor</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let eamTxn = await txn.createTransaction(&quot;eam&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let eamEntity = await eamTxn.createEntityP(&quot;d_asset&quot;);</span><br></div></code></pre></div></div>
+<p><strong>See</strong></p>
+<p>createTransaction for static transaction creation</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="decachevh">deCacheVH<a href="#decachevh" class="hash-link" aria-label="Direct link to deCacheVH" title="Direct link to deCacheVH" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>deCacheVH(entityname): Promise&lt;void&gt;</p>
+</li>
+<li class="">
+<p>This method is used for decaching the VH of Entity.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>entityname</td><td>string</td><td>Name of the Entity to decache VH.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;void&gt;</strong></p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await this.txn.deCacheVH(&quot;d_no_hdr&quot;);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="detachdatachange">detachDataChange<a href="#detachdatachange" class="hash-link" aria-label="Direct link to detachDataChange" title="Direct link to detachDataChange" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>detachDataChange(fn): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fn</td><td>Function</td><td>the function to be detached from the data change event.</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>doesn&#x27;t return anything.</p>
+<p><strong>Description</strong></p>
+<p>detachDataChange is used to detach a callback function from the data change event of the transaction.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">attachDataChange for attaching the callback function to the data change event.</li>
+<li class="">fireDataChange for triggering the data change event.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.detachDataChange(oController.onDataChange)</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="detacherrorchange">detachErrorChange<a href="#detacherrorchange" class="hash-link" aria-label="Direct link to detachErrorChange" title="Direct link to detachErrorChange" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>detachErrorChange(fn): void</p>
+</li>
+<li class="">
+<p>Framework internal method.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fn</td><td>Function</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="error">error<a href="#error" class="hash-link" aria-label="Direct link to error" title="Direct link to error" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>error(...msg): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>msg</td><td>unknown[]</td><td>Variable number of messages to be logged</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void</p>
+<p><strong>Description</strong></p>
+<p>Prints error log messages for serious problems that need immediate attention. Error logs indicate failures, exceptions, or critical issues that prevent normal application operation and require investigation or user intervention.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.error(&quot;Database connection failed&quot;, connectionString);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.error(&quot;Validation error&quot;, fieldName, errorDetails);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.error(&quot;Critical system failure&quot;, systemComponent, errorCode);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.error</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="executeonaftercommitcb">executeOnAfterCommitCB<a href="#executeonaftercommitcb" class="hash-link" aria-label="Direct link to executeOnAfterCommitCB" title="Direct link to executeOnAfterCommitCB" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>executeOnAfterCommitCB(isSuccess, result?): Promise&lt;void&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>isSuccess</td><td>boolean</td><td></td><td>@@@</td></tr><tr><td>result</td><td>any</td><td>&lt;Optional&gt;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;void&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="firebusy">fireBusy<a href="#firebusy" class="hash-link" aria-label="Direct link to fireBusy" title="Direct link to fireBusy" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>fireBusy(value, guid, category): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>value</td><td>boolean</td><td>A boolean indicating the busy state (true for busy, false for idle) with a particular guidID and category in consideration.</td></tr><tr><td>guid</td><td>string</td><td>@@@</td></tr><tr><td>category</td><td>EXECUTE</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>doesn&#x27;t return anything</p>
+<p><strong>Description</strong></p>
+<p>Triggers the busy state for the transaction. All functions attached via attachBusy will be called with the specified boolean value,the uniqueID and the category for which busy indicator is triggered.</p>
+<p>This method is typically used to control busy indicators in the UI by broadcasting the current busy state.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.fireBusy(true,&quot;108761e115b3345e886e99b17ae8829e&quot;, &quot;fireQuery&quot;);  // Triggers UI to show busy indicator</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.fireBusy(false,&quot;108761e115b3345e886e99b17ae8829e&quot;, &quot;fireQuery&quot;); // Triggers UI to hide busy indicator</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getbp">get$BP<a href="#getbp" class="hash-link" aria-label="Direct link to get$BP" title="Direct link to get$BP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get$BP(): Promise&lt;EnvBP&gt;</p>
+</li>
+<li class="">
+<p>Can be used to get the current env bp details eg: bp_id, bp_type, tenant. This a read only data. Do not modify the data. It will be populated from env_bp entity from shared flavor with the entry which has env_bp.me = txn.$USER.owning_bp (bp id). This will only be loaded if $USER can be populated. If the env_bp data is not found, it will return empty object.</p>
+<p><strong>Returns Promise&lt;EnvBP&gt;</strong></p>
+<p>Environment bp object.</p>
+<p><strong>See</strong></p>
+<p>$GLOBAL for transaction global variables.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await this.txn.get$BP()</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let bp = txn.$BP.me;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let bp_type  = txn.$BP.bp_type;</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getrole">get$Role<a href="#getrole" class="hash-link" aria-label="Direct link to get$Role" title="Direct link to get$Role" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get$Role(): Promise&lt;EnvRole&gt;</p>
+</li>
+<li class="">
+<p><strong>Deprecated</strong></p>
+<p>use $SYSTEM.roleID instead.</p>
+<p>Can be used to get the current application role details. This a read only data. Do not modify the data. It will be populated from env_role entity from shared flavor with the entry which has env_role.role_id = role by which the application is assigned to the user This will only be loaded in the client side. If the env_bp data is not found, it will return empty object.</p>
+<p>&lt;&gt;</p>
+<p><strong>Returns Promise&lt;EnvRole&gt;</strong></p>
+<p>Application role object.</p>
+<p><strong>See</strong></p>
+<p>$GLOBAL for transaction global variables.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let role = await this.txn.get$Role();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let role_id = role.role_id; // MANAGER</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getuser">get$User<a href="#getuser" class="hash-link" aria-label="Direct link to get$User" title="Direct link to get$User" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get$User(): Promise&lt;EnvUser&gt;</p>
+</li>
+<li class="">
+<p>Can be used to get the current env user details eg: user_id, owning_bp... This a read only data. Do not modify the data. It will be populated from env_user entity from shared flavor with the entry which has env_user.login_id = r_user_id (user id). If the env user data is not found, it will return empty object.</p>
+<p><strong>Returns Promise&lt;EnvUser&gt;</strong></p>
+<p>Environment user object.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getUserID for getting the userID directly.</li>
+<li class="">$GLOBAL for transaction global variables.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let user =  await this.txn.get$User();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let user_id = user.login_id;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let bo = user.owning_bp;</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getchanneltype">getChannelType<a href="#getchanneltype" class="hash-link" aria-label="Direct link to getChannelType" title="Direct link to getChannelType" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getChannelType(): ChannelTypeNew</p>
+</li>
+<li class="">
+<p>Can be used to get the channel type for current executing transaction.</p>
+<p><strong>Returns ChannelTypeNew</strong></p>
+<p>returns the channel type.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let channelType = this.txn.getChannelType();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">this.info(&quot;Channel Type:&quot;,channelType); //logging the channel type</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getdirtybos">getDirtyBOs<a href="#getdirtybos" class="hash-link" aria-label="Direct link to getDirtyBOs" title="Direct link to getDirtyBOs" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getDirtyBOs(): IDirtyObject[]</p>
+</li>
+<li class="">
+<p><strong>Returns IDirtyObject[]</strong></p>
+<p>returns dirty root entities from the transaction.</p>
+<p><strong>Description</strong></p>
+<p>This method can be used to get the dirty root entities (BOs) in the transaction. This API will not return the dirty child entities.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getDirtyEntities for getting dirty entities.</li>
+<li class="">IDirtyObject for the structure of the dirty object.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let dirtyBOs = this.txn.getDirtyBOs()</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">this.info(&quot;Dirty Entities :&quot;, dirtyBOs.map(a=&gt;a.entityname)); // Logging the dirty entities.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getdirtyentities">getDirtyEntities<a href="#getdirtyentities" class="hash-link" aria-label="Direct link to getDirtyEntities" title="Direct link to getDirtyEntities" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getDirtyEntities(): IDirtyObject[]</p>
+</li>
+<li class="">
+<p><strong>Returns IDirtyObject[]</strong></p>
+<p>returns all the dirty non-root entities from the transaction.</p>
+<p><strong>Description</strong></p>
+<p>This method can be used to get the non-root dirty objects in the transaction. This API will not return the dirty root entities.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getDirtyBOs for getting dirty root entities.</li>
+<li class="">IDirtyObject for the structure of the dirty object.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let dirtyEntities = this.txn.getDirtyEntities()</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">if(dirtyEntities.length&gt;0)</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">this.info(&quot;Transaction has dirty entities&quot;)</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getexecutedquery">getExecutedQuery<a href="#getexecutedquery" class="hash-link" aria-label="Direct link to getExecutedQuery" title="Direct link to getExecutedQuery" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getExecutedQuery(queryid, saveQueryObj, flavor?): Promise&lt;KloEntitySet&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td></td><td>: query Name or entity name as string</td></tr><tr><td>saveQueryObj</td><td>SavedQueryObj</td><td></td><td>: saved query object can supplied here to the query params</td></tr><tr><td>flavor</td><td>string</td><td>&lt;Optional&gt;</td><td>: flavor is an optional parameter, if the query / entity you are trying to get is not present in the current flavor. check $SYSTEM for current executing flavor or version.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntitySet&lt;KloEntity&gt;&gt;</strong></p>
+<p>returns KloEntitySet with result set.</p>
+<p><strong>Description</strong></p>
+<p>short hand for executing independent queries. This API comes handy when you want to execute a query and get result on a single line. Note:</p>
+<ol>
+<li class="">If loadAll is not explicitly set to false, it will default the loadAll property to true.</li>
+</ol>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getQueryP getting query from transaction</li>
+<li class="">executeP and executing the query from transaction</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">txn.getExecutedQuery(&quot;d_ord_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> networkMode:NetworkModes.ONLINE, // Query option networkMode</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> loadAll:true, // Query options loadAll</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> p_ord_id:myOrdKey // Filter condition of p_ord_id = myOrdKey</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">});</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">this will get the Query from current flavor and version, and execute it within this transaction.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getexternalurl">getExternalURL<a href="#getexternalurl" class="hash-link" aria-label="Direct link to getExternalURL" title="Direct link to getExternalURL" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getExternalURL(data): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>data</td><td>IURIData</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+</li>
+<li class="">
+<p>getExternalURL(data): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>data</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getflavormetadataqueryp">getFlavorMetaDataQueryP<a href="#getflavormetadataqueryp" class="hash-link" aria-label="Direct link to getFlavorMetaDataQueryP" title="Direct link to getFlavorMetaDataQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getFlavorMetaDataQueryP(flavor, queryid, queryType): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>flavor</td><td>string</td><td>@@@</td></tr><tr><td>queryid</td><td>string</td><td>@@@</td></tr><tr><td>queryType</td><td>QueryType</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getflavorqueryp">getFlavorQueryP<a href="#getflavorqueryp" class="hash-link" aria-label="Direct link to getFlavorQueryP" title="Direct link to getFlavorQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getFlavorQueryP(flavor, queryid): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>flavor</td><td>string</td><td>: Name of the flavor as string</td></tr><tr><td>queryid</td><td>string</td><td>: query Name or entity name as string</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+<p>returns query instance.</p>
+<p><strong>Description</strong></p>
+<p>To get the query instance of given query name for a different flavor, call getFlavorQueryP method. Entity can also be used as a query without query modeling. Use entity name as Query name. Fetches data from a single or multiple entities within the same BO.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let query = await txn.getFlavorQueryP(&quot;eam&quot;, &quot;d_ord_hdr&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let es = await query.executeP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getflavorversionfromfv">getFlavorVersionFromFv<a href="#getflavorversionfromfv" class="hash-link" aria-label="Direct link to getFlavorVersionFromFv" title="Direct link to getFlavorVersionFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getFlavorVersionFromFv(fvid): {}</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns {}</strong></p>
+<p>{flavor, version}</p>
+<ul>
+<li class="">
+<p><strong>flavor: string</strong></p>
+</li>
+<li class="">
+<p><strong>version: string</strong></p>
+</li>
+</ul>
+<p><strong>Description</strong></p>
+<p>get flavor and version from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flvVer = object.getFlavorVersionFromFv(&quot;flavor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getFlavorVersionFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getflavorversionfromfvid">getFlavorVersionFromFvid<a href="#getflavorversionfromfvid" class="hash-link" aria-label="Direct link to getFlavorVersionFromFvid" title="Direct link to getFlavorVersionFromFvid" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getFlavorVersionFromFvid(fvid): {<br>
+    accountID: string;<br>
+    flavor: string;<br>
+    version: string;<br>
+}</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns {     accountID: string;     flavor: string;     version: string; }</strong></p>
+<p>{accountID, flavor, version}</p>
+<ul>
+<li class="">
+<p><strong>accountID: string</strong></p>
+</li>
+<li class="">
+<p><strong>flavor: string</strong></p>
+</li>
+<li class="">
+<p><strong>version: string</strong></p>
+</li>
+</ul>
+<p><strong>Description</strong></p>
+<p>get accountID, flavor and version from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let accFlvVer = object.getFlavorVersionFromFvid(&quot;5_flavor_6-0-1&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getFlavorVersionFromFvid</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getlandscape">getLandscape<a href="#getlandscape" class="hash-link" aria-label="Direct link to getLandscape" title="Direct link to getLandscape" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getLandscape(): string</p>
+</li>
+<li class="">
+<p>Can be used to get the current executing landscape ID.</p>
+<p><strong>Returns string</strong></p>
+<p>returns the landscape ID.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.getLandscape()</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getmajorverfromfv">getMajorVerFromFv<a href="#getmajorverfromfv" class="hash-link" aria-label="Direct link to getMajorVerFromFv" title="Direct link to getMajorVerFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getMajorVerFromFv(fvid): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns flavor_majorVer</p>
+<p><strong>Description</strong></p>
+<p>get flavor_majorVer from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flv_majVer = object.getMajorVerFromFv(&quot;flavor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getMajorVerFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getmetadataqueryp">getMetaDataQueryP<a href="#getmetadataqueryp" class="hash-link" aria-label="Direct link to getMetaDataQueryP" title="Direct link to getMetaDataQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getMetaDataQueryP(queryid, queryType): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td>@@@</td></tr><tr><td>queryType</td><td>QueryType</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getminorfvfromfv">getMinorFvFromFv<a href="#getminorfvfromfv" class="hash-link" aria-label="Direct link to getMinorFvFromFv" title="Direct link to getMinorFvFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getMinorFvFromFv(fvid): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns flavor_minorVer</p>
+<p><strong>Description</strong></p>
+<p>get flavor_minorVer from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flv_minnorVer = object.getMinorFvFromFv(&quot;flavor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getMinorFvFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getparsedfv">getParsedFv<a href="#getparsedfv" class="hash-link" aria-label="Direct link to getParsedFv" title="Direct link to getParsedFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getParsedFv(flavor, version): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>flavor</td><td>string</td><td>flavor to join</td></tr><tr><td>version</td><td>string</td><td>version to join</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns flavor_version</p>
+<p><strong>Description</strong></p>
+<p>joins flavor and version by &quot;_&quot;</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flv_ver = object.getParsedFv(&quot;flavor&quot;, &quot;version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getParsedFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getparsedfvid">getParsedFvid<a href="#getparsedfvid" class="hash-link" aria-label="Direct link to getParsedFvid" title="Direct link to getParsedFvid" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getParsedFvid(accountID, flavor, version): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>accountID</td><td>string | number</td><td>accountID to join</td></tr><tr><td>flavor</td><td>string</td><td>flavor to join</td></tr><tr><td>version</td><td>string</td><td>version to join</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns accountID_flavor_version</p>
+<p><strong>Description</strong></p>
+<p>joins accountID, flavor and version by &quot;_&quot;</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let acc_flv_ver = object.getParsedFvid(&quot;5&quot;, &quot;flavor&quot;, &quot;version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getParsedFvid</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getparsedurlparams">getParsedURLParams<a href="#getparsedurlparams" class="hash-link" aria-label="Direct link to getParsedURLParams" title="Direct link to getParsedURLParams" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getParsedURLParams(qstring): any</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>qstring</td><td>string</td><td>The query string portion of a URL (without the &#x27;?&#x27; prefix)</td></tr></tbody></table>
+<p><strong>Returns any</strong></p>
+<p>Object containing key-value pairs extracted from the query string</p>
+<p><strong>Description</strong></p>
+<p>Parses a URL query string into a JavaScript object with key-value pairs. This utility method is useful for processing HTTP query parameters in both client and server environments. The method handles URL decoding and converts the query string format into an easy-to-use object.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Parse query parameters from a URL</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let url = &quot;https://dev.procifynow.com/node/EAM/core_fw_7-2-48/generateBuild?fv=app1_6-0-2&amp;buildtype=devBuild&quot;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let queryString = url.split(&#x27;?&#x27;)[1]; // Extract the query string part</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let params = txn.getParsedURLParams(queryString);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(params); // {fv: &#x27;app1_6-0-2&#x27;, buildtype: &#x27;devBuild&#x27;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Access individual parameters</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(&quot;Flavor version:&quot;, params.fv);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(&quot;Build type:&quot;, params.buildtype);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getparsedversionsfromfv">getParsedVersionsFromFv<a href="#getparsedversionsfromfv" class="hash-link" aria-label="Direct link to getParsedVersionsFromFv" title="Direct link to getParsedVersionsFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getParsedVersionsFromFv(fvid): {<br>
+    majorVer: string;<br>
+    minorVer: string;<br>
+    patchVer: string;<br>
+}</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns {     majorVer: string;     minorVer: string;     patchVer: string; }</strong></p>
+<p>returns {majorVer, minorVer, patchVer}</p>
+<ul>
+<li class="">
+<p><strong>majorVer: string</strong></p>
+</li>
+<li class="">
+<p><strong>minorVer: string</strong></p>
+</li>
+<li class="">
+<p><strong>patchVer: string</strong></p>
+</li>
+</ul>
+<p><strong>Description</strong></p>
+<p>get major version, minor version and patch version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let majMinPat = object.getParsedVersionsFromFv(&quot;flavor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getParsedVersionsFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getpatchverfromfv">getPatchVerFromFv<a href="#getpatchverfromfv" class="hash-link" aria-label="Direct link to getPatchVerFromFv" title="Direct link to getPatchVerFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getPatchVerFromFv(fvid): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns flavor_patchVer</p>
+<p><strong>Description</strong></p>
+<p>get flavor_patchVer from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flv_patchVer = object.getPatchVerFromFv(&quot;flvor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getPatchVerFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getpermissionid">getPermissionId<a href="#getpermissionid" class="hash-link" aria-label="Direct link to getPermissionId" title="Direct link to getPermissionId" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getPermissionId(entityname, action): string</p>
+</li>
+<li class="">
+<p>entityname=CR_ACC entityname=RD_ACC entityname=UP_ACC entityname=DL_ACC</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>entityname</td><td>string</td><td>@@@</td></tr><tr><td>action</td><td>ENTITY_OPR_TYPE</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getqueryp">getQueryP<a href="#getqueryp" class="hash-link" aria-label="Direct link to getQueryP" title="Direct link to getQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getQueryP(queryid): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td>: Query Name or entity name as string.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+<p>returns query instance.</p>
+<p><strong>Description</strong></p>
+<p>To get the query instance of given query name, call getQueryP method. Entity can also be used as a query without query modeling (Runtime Query). Use entity name as Query name.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let query = await txn.getQueryP(&quot;d_ord_hdr&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let es = await query.executeP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getrootquery">getRootQuery<a href="#getrootquery" class="hash-link" aria-label="Direct link to getRootQuery" title="Direct link to getRootQuery" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getRootQuery(flavor, version): any</p>
+</li>
+<li class="">
+<p>FW internal</p>
+<p>method to get rootQuery from transaction.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>flavor</td><td>string</td><td>@@@</td></tr><tr><td>version</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns any</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getsharedqueryp">getSharedQueryP<a href="#getsharedqueryp" class="hash-link" aria-label="Direct link to getSharedQueryP" title="Direct link to getSharedQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getSharedQueryP(queryid): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td>: query Name or entity name as string</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+<p>returns query instance</p>
+<p><strong>Description</strong></p>
+<p>To get aquery instance from shared flavor this method can be used.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let query = await txn.getSharedQueryP(&#x27;env_user&#x27;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let es = await query.executeP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getstatusofattachmentuploadsp">getStatusOfAttachmentUploadsP<a href="#getstatusofattachmentuploadsp" class="hash-link" aria-label="Direct link to getStatusOfAttachmentUploadsP" title="Direct link to getStatusOfAttachmentUploadsP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getStatusOfAttachmentUploadsP(): Promise&lt;&quot;COMPLETED&quot; | &quot;INPROGRESS&quot; | &quot;UNKNOWN&quot;&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;&quot;COMPLETED&quot; | &quot;INPROGRESS&quot; | &quot;UNKNOWN&quot;&gt;</strong></p>
+<p>Returns &quot;COMPLETED&quot; if all attachments are uploaded, &quot;INPROGRESS&quot; if attachments are still uploading, &quot;UNKNOWN&quot; should never be returned in normal flow (only internal state)</p>
+<p><strong>Description</strong></p>
+<p>Checks the current status of all attachment uploads associated with entities in this transaction. This method validates once and updates the internal status variable without waiting. The status is cached in the transaction and can be retrieved multiple times. Non-attachment related errors are thrown immediately.</p>
+<p><strong>Since</strong></p>
+<p>fw_version 7.2</p>
+<p><strong>Throws</strong></p>
+<p>If non-attachment related errors occur during validation</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Check current status of attachment uploads</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let status = await txn.getStatusOfAttachmentUploadsP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">if (status === &quot;COMPLETED&quot;) {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    await txn.commitP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">} else if (status === &quot;INPROGRESS&quot;) {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    sap.m.MessageToast.show(&quot;Please wait for attachments to finish uploading&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}</span><br></div></code></pre></div></div>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// With error handling for non-attachment errors</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">try {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    let status = await txn.getStatusOfAttachmentUploadsP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    if (status === &quot;COMPLETED&quot;) {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        await txn.commitP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        sap.m.MessageToast.show(&quot;Saved successfully with all attachments&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    }</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">} catch (error) {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    // This will only catch non-attachment related errors</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    sap.m.MessageBox.error(&quot;Failed to save: &quot; + error.message);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="gettenant">getTenant<a href="#gettenant" class="hash-link" aria-label="Direct link to getTenant" title="Direct link to getTenant" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getTenant(): number</p>
+</li>
+<li class="">
+<p>Can be used to get the tenant ID.</p>
+<p><strong>Returns number</strong></p>
+<p>returns system&#x27;s tenant ID.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">this.txn.getTenant()</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getuserid">getUserID<a href="#getuserid" class="hash-link" aria-label="Direct link to getUserID" title="Direct link to getUserID" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getUserID(): string</p>
+</li>
+<li class="">
+<p>Can be used to get the user ID.</p>
+<p><strong>Returns string</strong></p>
+<p>returns the transaction User ID.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let user = this.txn.getUserID()</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">this.info(&quot;User ID:&quot;,user) //logging the user</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getvaluebag">getValueBag<a href="#getvaluebag" class="hash-link" aria-label="Direct link to getValueBag" title="Direct link to getValueBag" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getValueBag(): {}</p>
+</li>
+<li class="">
+<p><strong>Returns {}</strong></p>
+<p>Object that can be used as a key-value store for temporary transaction data</p>
+<p><strong>Description</strong></p>
+<p>Gets the value bag object for storing temporary data during transaction execution. The value bag is a key-value storage that allows you to store any custom data during the transaction lifecycle. This data is local to the current environment and will not be transmitted between client and server. The value bag persists throughout the transaction and can be accessed by all operations within the same transaction.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let valueBag = txn.getValueBag();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">valueBag.user = &quot;PR001&quot;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">valueBag.processedCount = 0;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">valueBag.tempCalculations = {total: 1000, tax: 100};</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Later in the same transaction</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(&quot;Current user:&quot;, valueBag.user);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">valueBag.processedCount++;</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="hascrudpermission">hasCRUDPermission<a href="#hascrudpermission" class="hash-link" aria-label="Direct link to hasCRUDPermission" title="Direct link to hasCRUDPermission" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>hasCRUDPermission(entity_name, crud_access_type, r_user_id?, r_flavor?): Promise&lt;boolean&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>entity_name</td><td>string</td><td></td><td>entity name</td></tr><tr><td>crud_access_type</td><td>ENTITY_OPR_TYPE</td><td></td><td>Expects ENTITY_OPR_TYPE (Example - ENTITY_OPR_TYPE.CREATE_ACCESS). import ENTITY_OPR_TYPE from KloEnums</td></tr><tr><td>r_user_id</td><td>string</td><td>&lt;Optional&gt;</td><td>user id for which user permissons should be checked</td></tr><tr><td>r_flavor</td><td>string</td><td>&lt;Optional&gt;</td><td>flavor for which user permissons should be checked. If not provided, it takes current transaction&#x27;s flavor. If used in client side , it will return true only in case the user is active user and has permission</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;boolean&gt;</strong></p>
+<p>true or false</p>
+<p><strong>Description</strong></p>
+<p>This method can be used to check if a user has specific crud permission.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await txn.hasCRUDPermisson(&quot;d_rwacs&quot;, ENTITY_OPR_TYPE.CREATE_ACCESS ,&quot;vivek&quot;,&quot;rw_acs&quot;)</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">//will return true / false</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="hascrudpermisson">hasCRUDPermisson<a href="#hascrudpermisson" class="hash-link" aria-label="Direct link to hasCRUDPermisson" title="Direct link to hasCRUDPermisson" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>hasCRUDPermisson(entity_name, crud_access_type, r_user_id?, r_flavor?): Promise&lt;boolean&gt;</p>
+</li>
+<li class="">
+<p><strong>Deprecated</strong></p>
+<p>Due to method name correction await txn.hasCRUDPermisson(&quot;d_rwacs&quot;, ENTITY_OPR_TYPE.CREATE_ACCESS ,&quot;vivek&quot;,&quot;rw_acs&quot;) //will return true / false</p>
+<p>&lt;&gt;</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>entity_name</td><td>string</td><td></td><td>entity name</td></tr><tr><td>crud_access_type</td><td>ENTITY_OPR_TYPE</td><td></td><td>Expects ENTITY_OPR_TYPE (Example - ENTITY_OPR_TYPE.CREATE_ACCESS). import ENTITY_OPR_TYPE from KloEnums</td></tr><tr><td>r_user_id</td><td>string</td><td>&lt;Optional&gt;</td><td>user id for which user permissons should be checked</td></tr><tr><td>r_flavor</td><td>string</td><td>&lt;Optional&gt;</td><td>flavor for which user permissons should be checked. If not provided, it takes current transaction&#x27;s flavor. If used in client side , it will return true only in case the user is active user and has permission</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;boolean&gt;</strong></p>
+<p>true or false</p>
+<p><strong>Description</strong></p>
+<p>This method can be used to check if a user has specific crud permission.</p>
+<p><strong>Example</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="hasdirtyobjects">hasDirtyObjects<a href="#hasdirtyobjects" class="hash-link" aria-label="Direct link to hasDirtyObjects" title="Direct link to hasDirtyObjects" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>hasDirtyObjects(): boolean</p>
+</li>
+<li class="">
+<p><strong>Returns boolean</strong></p>
+<p>True if there are any dirty objects in the transaction, false otherwise</p>
+<p><strong>Description</strong></p>
+<p>Checks whether the transaction contains any dirty (modified) objects. Dirty objects include entities that have been created, updated, or deleted but not yet committed to the database. This method is useful for determining if a transaction needs to be committed or if there are pending changes.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let dirty = txn.hasDirtyObjects();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">if (dirty) {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    console.log(&quot;Transaction has uncommitted changes&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    await txn.commitP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">} else {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    console.log(&quot;No changes to commit&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}</span><br></div></code></pre></div></div>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getDirtyEntities to get the list of dirty entities</li>
+<li class="">getDirtyBOs to get the list of dirty business objects</li>
+</ul>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="haspermission">hasPermission<a href="#haspermission" class="hash-link" aria-label="Direct link to hasPermission" title="Direct link to hasPermission" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>hasPermission(permission_id, r_user_id?, r_flavor?): Promise&lt;boolean&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>permission_id</td><td>string</td><td></td><td>id of the permission</td></tr><tr><td>r_user_id</td><td>string</td><td>&lt;Optional&gt;</td><td>user id for which user permissons should be checked</td></tr><tr><td>r_flavor</td><td>string</td><td>&lt;Optional&gt;</td><td>flavor for which user permissons should be checked. If not provided, it takes current transaction&#x27;s flavor. If used in client side , it will return true only in case the user is active user and has permission</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;boolean&gt;</strong></p>
+<p>true or false</p>
+<p><strong>Description</strong></p>
+<p>This method can be used to check if a user has specific permission.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await txn.hasPermission(&quot;CAN_APPROVE_NOTIFICATION&quot;,&quot;vivek&quot;,&quot;rw_acs&quot;)</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">//will return true / false</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="info">info<a href="#info" class="hash-link" aria-label="Direct link to info" title="Direct link to info" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>info(...msg): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>msg</td><td>unknown[]</td><td>Variable number of messages to be logged</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void</p>
+<p><strong>Description</strong></p>
+<p>Prints informational log messages for general application flow and important events. Info logs are used to track the normal operation of the application and highlight significant business events or milestones.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.info(&quot;User logged in successfully&quot;, userID);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.info(&quot;Order processed&quot;, orderID, &quot;for customer&quot;, customerID);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.info(&quot;Transaction completed&quot;, transactionDetails);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.info</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="massupdate">massUpdate<a href="#massupdate" class="hash-link" aria-label="Direct link to massUpdate" title="Direct link to massUpdate" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>massUpdate(entityname, jsonArr, onlyValidate?, jsonDataStartingCount?, query?): Promise&lt;void | string[] | {}&gt;</p>
+</li>
+<li class="">
+<p>This method is used to validate and commit large data. This is used for excel upload feature.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>entityname</td><td>string</td><td></td><td></td><td>Entity to store the data.</td></tr><tr><td>jsonArr</td><td>object[]</td><td></td><td></td><td>Array of json to validate and store.</td></tr><tr><td>onlyValidate</td><td>boolean</td><td>true</td><td></td><td>If true, it will only validate.</td></tr><tr><td>jsonDataStartingCount</td><td>number</td><td>0</td><td></td><td>Index of the starting json.</td></tr><tr><td>query</td><td>any</td><td></td><td>&lt;Optional&gt;</td><td>Query instance of the entity.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;void | string[] | {}&gt;</strong></p>
+<p>Errors and JSON Object</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="performvalidation">performValidation<a href="#performvalidation" class="hash-link" aria-label="Direct link to performValidation" title="Direct link to performValidation" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>performValidation(): Promise&lt;ValidationError[]&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;ValidationError[]&gt;</strong></p>
+<p>validation Errors</p>
+<p><strong>Description</strong></p>
+<p>performs validation on current transaction</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="publishdatachange">publishDataChange<a href="#publishdatachange" class="hash-link" aria-label="Direct link to publishDataChange" title="Direct link to publishDataChange" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>publishDataChange(...args): void</p>
+</li>
+<li class="">
+<p>Use this to trigger data change event.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>args</td><td>any[]</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="recalculateuseraccesstoken">recalculateUserAccessToken<a href="#recalculateuseraccesstoken" class="hash-link" aria-label="Direct link to recalculateUserAccessToken" title="Direct link to recalculateUserAccessToken" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>recalculateUserAccessToken(user_ids?, entityname?, flavor?, version?): Promise&lt;any&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>user_ids</td><td>string[]</td><td>&lt;Optional&gt;</td><td>@@@</td></tr><tr><td>entityname</td><td>string[]</td><td>&lt;Optional&gt;</td><td>@@@</td></tr><tr><td>flavor</td><td>string</td><td>&lt;Optional&gt;</td><td>@@@</td></tr><tr><td>version</td><td>string</td><td>&lt;Optional&gt;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;any&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="rollback">rollback<a href="#rollback" class="hash-link" aria-label="Direct link to rollback" title="Direct link to rollback" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>rollback(): Promise&lt;boolean&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;boolean&gt;</strong></p>
+<p><strong>Description</strong></p>
+<p>removes the dirty objects from transactions and resets the state of the objects. Calling rollback will revert all the changes made in the transaction.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await txn.rollback();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="sendfwmessageforfcm">sendFWMessageForFCM<a href="#sendfwmessageforfcm" class="hash-link" aria-label="Direct link to sendFWMessageForFCM" title="Direct link to sendFWMessageForFCM" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>sendFWMessageForFCM(obj, userId): Promise&lt;void&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>obj</td><td>EXTENDED_PARAMS_FOR_NOTIF</td><td>@@@</td></tr><tr><td>userId</td><td>any</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;void&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="sendinstantnotification">sendInstantNotification<a href="#sendinstantnotification" class="hash-link" aria-label="Direct link to sendInstantNotification" title="Direct link to sendInstantNotification" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>sendInstantNotification(template, entObject?, usersObject?, to_list?, cc_list?, ref_id?, params?): Promise&lt;NotificationBean&gt;</p>
+</li>
+<li class="">
+<p>sendInstantNotification is an API which can be used to send notification immediately. This can be used to send SMS, EMAIL and push notification for a given set of users with a template. sendInstantNotification should only be called on the server environment. This API will send a notification immediately. So, use sendInstantNotification for triggering notifications which are immediately required. Eg. OTP, Task Assignment,...</p>
+<p>Do not use for:</p>
+<ol>
+<li class="">For triggering regular (non urgent) notifications. For adding the notification to queue to be sent, use addNotification</li>
+<li class="">For tracking regular changes or logging. This is an expensive functionality.</li>
+</ol>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>template</td><td>string</td><td></td><td>notification template id of the template to be used for building message in this notification. Notification template can be crated using {elink notification editor documentation}.</td></tr><tr><td>entObject</td><td>KloEntity</td><td>&lt;Optional&gt;</td><td>entObject is a entity object from which data can be used to replace the template variables.</td></tr><tr><td>usersObject</td><td>any</td><td>&lt;Optional&gt;</td><td>UserObject can be used to provide custom properties to the template which are not provided from the entObject. The same properties from entObject will be overridden by the userObject.</td></tr><tr><td>to_list</td><td>string[]</td><td>&lt;Optional&gt;</td><td>to_list is an array of string (user_id / mobile number / email id) to which the notification has to be sent. If not provided the current env user will be taken. Email, mobile, and Endpoints of the user will be used from the user details fetched for the user_id. If email is disabled or template not present, all email ids in the list will be ignored. If SMS is disabled or template not present, all mobile numbers in the list will be ignored. mobile number / email address / Push notification endpoint is pulled from user id. If App is enabled, all the endpoints will get the push notification.</td></tr><tr><td>cc_list</td><td>string[]</td><td>&lt;Optional&gt;</td><td>cc_list is only used for email.</td></tr><tr><td>ref_id</td><td>string</td><td>&lt;Optional&gt;</td><td>@@@</td></tr><tr><td>params</td><td>PARAMS_FOR_NOTIF</td><td>&lt;Optional&gt;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;NotificationBean&gt;</strong></p>
+<p>NotificationBean containing all the information regarding the triggered notification. The returned notification bean only contains the information regarding the triggered notification. Modifying it doesn&#x27;t have any affect.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">addNotification for adding notifications to the process queue.</li>
+<li class="">addNotification for the same API via event object.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">txn.addNotification(&quot;reportComplete&quot;, null, {reportid: &quot;Age Report&quot;}, [&quot;user101&quot;, &quot;user104&quot;], [&quot;user002&quot;]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">The example shows a notification triggered for template reportGenStatusUpdate</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">Notification template: for EMAIL type.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">Report : &lt;%=reportid%&gt; is generated.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">The reportid from the userObject will be substituted and EMAIL will be sent with</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">Report : Age Report is generated.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">TO: user101@email.com, user104@email.com</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">CC: user02@email.com</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setasaitransaction">setAsAITransaction<a href="#setasaitransaction" class="hash-link" aria-label="Direct link to setAsAITransaction" title="Direct link to setAsAITransaction" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setAsAITransaction(): void</p>
+</li>
+<li class="">
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="throw">throw<a href="#throw" class="hash-link" aria-label="Direct link to throw" title="Direct link to throw" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>throw(message, errorCode?, moreInfo?, subarray?, errorType?): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>message</td><td>string</td><td></td><td>The main error message describing what went wrong</td></tr><tr><td>errorCode</td><td>string</td><td>&lt;Optional&gt;</td><td>Optional error code for categorizing the error type</td></tr><tr><td>moreInfo</td><td>any</td><td>&lt;Optional&gt;</td><td>Additional context information about the error</td></tr><tr><td>subarray</td><td>KloError[]</td><td>&lt;Optional&gt;</td><td>Array of child KloError objects for nested error scenarios</td></tr><tr><td>errorType</td><td>ErrorType</td><td>&lt;Optional&gt;</td><td>Type classification of the error (e.g., validation, system, business)</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void - This method throws an error and does not return</p>
+<p><strong>Description</strong></p>
+<p>Throws a KloError with the specified message and additional information. This method creates a structured error object, logs the error message, and then throws it. Use this method to throw application-specific errors with consistent formatting and logging.</p>
+<p><strong>Throws</strong></p>
+<p>Always throws a KloError with the provided information</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Simple error</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.throw(&quot;Invalid user ID provided&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Error with code and context</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.throw(&quot;Database connection failed&quot;, &quot;DB001&quot;, {server: &quot;prod-db&quot;, timeout: 30});</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Complex error with nested errors</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.throw(&quot;Order processing failed&quot;, &quot;ORD001&quot;, orderData, [validationError], ErrorType.BUSINESS_ERROR);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.throw</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="trace">trace<a href="#trace" class="hash-link" aria-label="Direct link to trace" title="Direct link to trace" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>trace(...msg): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>msg</td><td>unknown[]</td><td>Variable number of messages to be logged</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void</p>
+<p><strong>Description</strong></p>
+<p>Prints trace-level log messages for detailed debugging information. Trace logs are the most detailed level of logging and are typically used during development for following code execution flow and understanding detailed behavior.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.trace(&quot;Entering method&quot;, methodName, &quot;with parameters&quot;, params);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.trace(&quot;Processing item&quot;, itemIndex, &quot;of&quot;, totalItems);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.trace</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="trylock">trylock<a href="#trylock" class="hash-link" aria-label="Direct link to trylock" title="Direct link to trylock" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>trylock(entityname, unlockduartion): Promise&lt;void&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>entityname</td><td>string</td><td>The name of the entity to lock</td></tr><tr><td>unlockduartion</td><td>number</td><td>The duration in milliseconds for which the entity should remain locked. If not provided, the default duration from entity definition will be used.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;void&gt;</strong></p>
+<p>Promise that resolves when the lock is acquired successfully</p>
+<p><strong>Description</strong></p>
+<p>Attempts to acquire a lock on the specified entity to prevent concurrent modifications. This method implements pessimistic locking to ensure data consistency in multi-user environments. If a lock already exists for the entity in this transaction, the method returns without error.</p>
+<p><strong>Throws</strong></p>
+<p>Error if the lock cannot be acquired (e.g., entity is already locked by another transaction)</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Lock an entity for 5 seconds</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">await txn.trylock(&#x27;m_entities&#x27;, 5000);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Lock with default duration</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">await txn.trylock(&#x27;d_order&#x27;, 10000);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Perform operations on the locked entity</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Remember to unlock when done</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">txn.unlock(&#x27;d_order&#x27;);</span><br></div></code></pre></div></div>
+<p><strong>See</strong></p>
+<p>unlock to release the lock</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="unlock">unlock<a href="#unlock" class="hash-link" aria-label="Direct link to unlock" title="Direct link to unlock" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>unlock(entityname): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>entityname</td><td>string</td><td>The name of the entity to unlock, which must match the entity name used in trylock</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p><strong>Description</strong></p>
+<p>Releases the lock on the specified entity that was previously acquired using trylock. This method should be called to free up the entity for other transactions once the protected operations are complete. If no lock exists for the entity, the method returns without error.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Acquire lock, perform operations, then release lock</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">await txn.trylock(&#x27;d_order&#x27;, 10000);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">try {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    let order = await txn.loadEntityP(&#x27;d_order&#x27;, &#x27;ORD123&#x27;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    order.status = &#x27;PROCESSED&#x27;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    await txn.commitP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">} finally {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    txn.unlock(&#x27;d_order&#x27;); // Always unlock in finally block</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}</span><br></div></code></pre></div></div>
+<p><strong>See</strong></p>
+<p>trylock to acquire the lock</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="upsertentitybyuniquekeyp">upsertEntityByUniqueKeyP<a href="#upsertentitybyuniquekeyp" class="hash-link" aria-label="Direct link to upsertEntityByUniqueKeyP" title="Direct link to upsertEntityByUniqueKeyP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>upsertEntityByUniqueKeyP(entityname, entityJson, deepClone?, mappingRule?): Promise&lt;KloEntity&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>entityname</td><td>string</td><td></td><td>name of the entity for which the new object has to be created / updated.</td></tr><tr><td>entityJson</td><td>any</td><td></td><td>valid JSON Representation of Entity or Entity object itself. Object representation can be partial but should contain all the primary fields and unique fields mandatorily. When JSON / Entity is provided, the property value is looked up, if the property exists, it is copied. Primary key with ID series is ignored. If a non root entity is created, primary keys of parent entity should be provided in the JSON itself. If object belonging to different entity is provided, copying one property with another property can be achieved with mappingRule parameter. All the fields marked internal ID series are populated. All the fields with default values are populated with default values.</td></tr><tr><td>deepClone</td><td>boolean</td><td>&lt;Optional&gt;</td><td>whether to copy the relation data of the entity recursively. Entity can have relation to other entities who can have relation with more entities and so on. Thus, when a KloEntity object is provided as entityJson param, it will recursively load all the relations and create in the new entity object. JSON as entityJSON is also supported with deepClone as long as the properties and relations are properly provided.</td></tr><tr><td>mappingRule</td><td>string[]</td><td>&lt;Optional&gt;</td><td>mappingRule is an optional property which can be used for mapping property and relations of a different JSON or entity object. check MappingRules for more information on mapping rules. mappingRule will only be applicable if it is create condition, not update condition.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntity&gt;</strong></p>
+<p>newly created / existing updated entity object</p>
+<p><strong>Description</strong></p>
+<p>This method creates a new entity object if not already present. If data is present with same unique fields, it will update the other fields. and returns the newly created / updated entity object KloEntity. If there are duplicate data in DB for the key it will throw duplicate data error. Users can specify the properties data while creating / updating the object. Similarly, All cases for the createEntityP will be applicable for this method. Note, upsert is expensive method as the data is pulled from database to confirm whether the entity object exists with the unique key. Thus, only use upsertEntityP if you want to update if already present and not create all the time.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">upsertEntityByUniqueKeyP for using the same method in KloEntitySet instance.</li>
+<li class="">createEntityP for creating entity instead of upsert.</li>
+</ul>
+<p><strong>Throws</strong></p>
+<p>KloError instance.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let ent_1 = await txn.upsertEntityByUniqueKeyP(&quot;d_no_hdr&quot;); // newly entity object is created for d_no_hdr entity.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">ent_1.short_text = &quot;upsertEntityByUniqueKeyP API demo&quot;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_2 = await txn.upsertEntityByUniqueKeyP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;upsertEntityByUniqueKeyP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityByUniqueKeyP API demo.&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}); // short_text and description is provided in the entityJson object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_3 = await txn.upsertEntityByUniqueKeyP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;upsertEntityByUniqueKeyP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityByUniqueKeyP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> item: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}, true ) // deep clone is provided as true, this will copy the value for entity object of d_no_hdr and also creates entity in item relation with values provided.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// 2nd parameter entityJson can be both JSON object and entity object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_4 = await txn.upsertEntityByUniqueKeyP(&quot;d_no_work_order&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_description: &quot;upsertEntityByUniqueKeyP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityByUniqueKeyP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> orders: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> true, // deep clone</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> [ // mapping rule</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;short_description:short_text&quot;, // short_description will be copied form short_text</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item:orders&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item/count:orders/nos&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="upsertentityp">upsertEntityP<a href="#upsertentityp" class="hash-link" aria-label="Direct link to upsertEntityP" title="Direct link to upsertEntityP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>upsertEntityP(entityname, entityJson, deepClone?, mappingRule?): Promise&lt;KloEntity&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>entityname</td><td>string</td><td></td><td>name of the entity for which the new object has to be created / updated.</td></tr><tr><td>entityJson</td><td>any</td><td></td><td>valid JSON Representation of Entity or Entity object itself. Object representation can be partial but should contain all the primary fields mandatorily. When JSON / Entity is provided, the property value is looked up, if the property exists, it is copied. Primary key with ID series is ignored. If a non root entity is created, primary keys of parent entity should be provided in the JSON itself. If object belonging to different entity is provided, copying one property with another property can be achieved with mappingRule parameter. All the fields marked internal ID series are populated. All the fields with default values are populated with default values.</td></tr><tr><td>deepClone</td><td>boolean</td><td>&lt;Optional&gt;</td><td>whether to copy the relation data of the entity recursively. Entity can have relation to other entities who can have relation with more entities and so on. Thus, when a KloEntity object is provided as entityJson param, it will recursively load all the relations and create in the new entity object. JSON as entityJSON is also supported with deepClone as long as the properties and relations are properly provided.</td></tr><tr><td>mappingRule</td><td>string[]</td><td>&lt;Optional&gt;</td><td>mappingRule is an optional property which can be used for mapping property and relations of a different JSON or entity object. check MappingRules for more information on mapping rules. mappingRule will only be applicable if it is create condition, not update condition.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntity&gt;</strong></p>
+<p>newly created / existing updated entity object</p>
+<p><strong>Description</strong></p>
+<p>This method creates a new entity object if not already present. If data is present with same primary fields, it will update the other fields. and returns the newly created / updated entity object KloEntity. Users can specify the properties data while creating / updating the object. Similarly, All cases for the createEntityP will be applicable for this method. Note, upsert is expensive method as the data is pulled from database to confirm whether the entity object exists with the unique key. Thus, only use upsertEntityP if you want to update if already present and not create all the time.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">loEntitySet.upsertEntityP for using the same method in KloEntitySet instance.</li>
+<li class="">createEntityP for creating entity instead of upsert.</li>
+</ul>
+<p><strong>Throws</strong></p>
+<p>KloError instance.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let ent_1 = await txn.upsertEntityP(&quot;d_no_hdr&quot;); // newly entity object is created for d_no_hdr entity.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">ent_1.short_text = &quot;upsertEntityP API demo&quot;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_2 = await txn.upsertEntityP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;upsertEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityP API demo.&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}); // short_text and description is provided in the entityJson object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_3 = await txn.upsertEntityP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;upsertEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> item: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}, true ) // deep clone is provided as true, this will copy the value for entity object of d_no_hdr and also creates entity in item relation with values provided.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// 2nd parameter entityJson can be both JSON object and entity object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_4 = await txn.upsertEntityP(&quot;d_no_work_order&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_description: &quot;upsertEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> orders: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> true, // deep clone</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> [ // mapping rule</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;short_description:short_text&quot;, // short_description will be copied form short_text</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item:orders&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item/count:orders/nos&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="validatep">validateP<a href="#validatep" class="hash-link" aria-label="Direct link to validateP" title="Direct link to validateP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>validateP(): Promise&lt;any&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;any&gt;</strong></p>
+<p><strong>Description</strong></p>
+<p>Performs as save on all the operations except DB Commit.</p>
+<p><strong>Throws</strong></p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await txn.validateP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="waitforattachmentuploadsp">waitForAttachmentUploadsP<a href="#waitforattachmentuploadsp" class="hash-link" aria-label="Direct link to waitForAttachmentUploadsP" title="Direct link to waitForAttachmentUploadsP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>waitForAttachmentUploadsP(): Promise&lt;&quot;COMPLETED&quot;&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;&quot;COMPLETED&quot;&gt;</strong></p>
+<p>Returns &quot;COMPLETED&quot; when all attachments are uploaded</p>
+<p><strong>Description</strong></p>
+<p>Waits indefinitely for all attachment uploads associated with entities in this transaction to complete. This method polls the attachment upload status every 500ms until all attachments finish uploading. The internal status variable is updated throughout the polling process. Non-attachment related errors are thrown immediately.</p>
+<p><strong>Since</strong></p>
+<p>fw_version 7.2</p>
+<p><strong>Throws</strong></p>
+<p>If non-attachment related errors occur during validation</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Wait indefinitely for attachments to complete before saving</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">await txn.waitForAttachmentUploadsP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">await txn.commitP();</span><br></div></code></pre></div></div>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// With error handling for non-attachment errors</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">try {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    await txn.waitForAttachmentUploadsP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    await txn.commitP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    sap.m.MessageToast.show(&quot;Saved successfully with all attachments&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">} catch (error) {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    // This will only catch non-attachment related errors</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    sap.m.MessageBox.error(&quot;Failed to save: &quot; + error.message);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="warn">warn<a href="#warn" class="hash-link" aria-label="Direct link to warn" title="Direct link to warn" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>warn(...msg): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>msg</td><td>unknown[]</td><td>Variable number of messages to be logged</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void</p>
+<p><strong>Description</strong></p>
+<p>Prints warning log messages for potentially problematic situations. Warning logs indicate issues that are not critical but should be monitored, such as deprecated API usage, performance concerns, or recoverable errors.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.warn(&quot;Deprecated method used&quot;, methodName, &quot;consider using&quot;, newMethodName);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.warn(&quot;Performance threshold exceeded&quot;, executionTime, &quot;ms&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.warn(&quot;Configuration missing&quot;, configKey, &quot;using default value&quot;, defaultValue);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.warn</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="createtransaction-1">createTransaction<a href="#createtransaction-1" class="hash-link" aria-label="Direct link to createTransaction" title="Direct link to createTransaction" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>createTransaction(flavor, r?): Promise&lt;KloTransaction&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>flavor</td><td>string</td><td></td><td>@@@</td></tr><tr><td>r</td><td>ReqData</td><td>&lt;Optional&gt;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloTransaction&gt;</strong></p>
+<p>creates a new transaction for a given flavor and request data and returns it.</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getmodularobject">getModularObject<a href="#getmodularobject" class="hash-link" aria-label="Direct link to getModularObject" title="Direct link to getModularObject" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getModularObject(moduleType): KloObject</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>moduleType</td><td>ModuleType</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns KloObject</strong></p>
+<p>Inherited from KloObject.getModularObject</p>
+</li>
+</ul></div></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">KloQueryForRule</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/Procify_Documentation/docs/Docs/API Document Link/KloValueHelp"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">KloValueHelp</div></a></nav><div class="feedback_Abhk"><strong>Was this page helpful?</strong><div class="actions_wZJ4"><button type="button" class="btn_vnCt">Yes</button><a class="btn_vnCt" href="https://github.com/Procifynow/Procify_Documentation/issues/new?title=Docs%20feedback%3A%20PROCIFY%20API%3A%20KloTransaction">No</a><a class="report_t8F6" href="https://github.com/Procifynow/Procify_Documentation/issues/new?title=Docs%20feedback%3A%20PROCIFY%20API%3A%20KloTransaction">Report an issue</a></div></div></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#classes" class="table-of-contents__link toc-highlight">Classes</a><ul><li><a href="#class-klotransaction" class="table-of-contents__link toc-highlight">Class KloTransaction</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Documentation</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/User Guide/Developer AI/Introduction">User Guide</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Training Guide/Beginner Training Guide/Introduction">Beginner Training</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Training Guide/Developer Level 2 Training Guide/Introduction">Developer Level 2 Training</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Release Notes/7.2.379 Klobase Release Note">Release Notes</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Procify</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://www.procifynow.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">Website<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="mailto:experts@procifynow.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">experts@procifynow.com<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Developer Resources</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://github.com/Procifynow/Procify_Documentation" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub Repository<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">© 2026 Procify Innovations Pvt Ltd.</div></div></div></footer><button class="launcher_vEYT" aria-label="Open documentation assistant">💬 Ask the docs</button></div>
+</body>
+</html>

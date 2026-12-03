@@ -1,0 +1,1941 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-Docs/API Document Link/KloQueryForRule" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">PROCIFY API: KloQueryForRule | Procify Technical Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="PROCIFY API: KloQueryForRule | Procify Technical Documentation"><meta data-rh="true" name="description" content="Classes"><meta data-rh="true" property="og:description" content="Classes"><link data-rh="true" rel="icon" href="/Procify_Documentation/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule"><link data-rh="true" rel="alternate" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule" hreflang="en"><link data-rh="true" rel="alternate" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KloQueryForRule","item":"https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule"}]}</script><meta name="keywords" content="Procify, documentation, user guide, training guide, release notes"><link rel="stylesheet" href="/Procify_Documentation/assets/css/styles.776629ed.css">
+<script src="/Procify_Documentation/assets/js/runtime~main.7fb44971.js" defer="defer"></script>
+<script src="/Procify_Documentation/assets/js/main.5af12cbe.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{const a=new URLSearchParams(window.location.search).entries();for(var[t,e]of a)if(t.startsWith("docusaurus-data-")){var n=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(n,e)}}catch(t){}}(),document.documentElement.setAttribute("data-announcement-bar-initially-dismissed",function(){try{return"true"===localStorage.getItem("docusaurus.announcement.dismiss")}catch(t){}return!1}())</script><div id="__docusaurus"><link rel="preload" as="image" href="/Procify_Documentation/img/procify-logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><div class="theme-announcement-bar announcementBar_mb4j" style="background-color:#211E1D;color:rgba(255,255,255,0.78)" role="banner"><div class="announcementBarPlaceholder_vyr4"></div><div class="content_knG7 announcementBarContent_xLdY"><span class="ann-tag">New release</span> 7.2.379 is live. <a href="/Procify_Documentation/docs/Docs/Release%20Notes/7.2.379%20Klobase%20Release%20Note">Read the release notes</a></div><button type="button" aria-label="Close" class="clean-btn close closeButton_CVFx announcementBarClose_gvF7"><svg viewBox="0 0 15 15" width="14" height="14"><g stroke="currentColor" stroke-width="3.1"><path d="M.75.75l13.5 13.5M14.25.75L.75 14.25"></path></g></svg></button></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/Procify_Documentation/"><div class="navbar__logo"><img src="/Procify_Documentation/img/procify-logo.png" alt="Procify Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/Procify_Documentation/img/procify-logo.png" alt="Procify Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div></a><a class="navbar__item navbar__link nav-ico nav-ico--home" href="/Procify_Documentation/">Home</a><a class="navbar__item navbar__link nav-ico nav-ico--documentation" href="/Procify_Documentation/documentation">Documentation</a><div class="navbar__item dropdown dropdown--hoverable"><a class="navbar__link nav-ico nav-ico--faqs" aria-haspopup="true" aria-expanded="false" role="button" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Private Node/Introduction">FAQs</a><ul class="dropdown__menu"><li><a class="dropdown__link" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Private Node/Introduction">FAQs on Private Node</a></li><li><a class="dropdown__link" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Runtime/Introduction">FAQs on Runtime</a></li></ul></div></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="wrap_UG46"><button type="button" class="bell_yq7Z" aria-label="News, 5 new" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.7 21a2 2 0 0 1-3.4 0"></path></svg><span class="badge_jbgN">5</span></button></div><div class="wrap_FQj3"><button type="button" class="btn__kB_" aria-label="Send feedback" title="Send feedback"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M8.5 9.5a3.5 3.5 0 0 0 7 0"></path><path d="M9 8h.01M15 8h.01"></path></svg></button></div><div class="wrap_mblq"><button type="button" class="btn_EB8o" aria-label="Legal" aria-expanded="false" title="Legal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6"></path><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"></path><path d="M3 21h18"></path></svg></button></div><div class="wrap_kCdc"><button type="button" class="gear_hTBt" aria-label="Settings" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><div class="navbar__search searchBarContainer_NW3z" dir="ltr"><svg aria-hidden="true" class="searchIcon_T3tP" focusable="false" viewBox="0 0 16 16"><path fill="currentColor" d="M6.02945 10.20327a4.17382 4.17382 0 1 1 4.17382-4.17382 4.15609 4.15609 0 0 1-4.17382 4.17382Zm9.69195 4.2199-4.8225-4.82338A5.88021 5.88021 0 0 0 12.058 6.02856 6.00467 6.00467 0 1 0 9.59979 10.8989l4.82338 4.82338a.89729.89729 0 0 0 1.29912 0 .89749.89749 0 0 0-.00087-1.29909Z"></path></svg><input placeholder="Search" aria-label="Search" class="navbar__search-input searchInput_YFbd" value=""><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div><a href="https://github.com/Procifynow/Procify_Documentation" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link header-github-link" aria-label="GitHub repository"></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG menuWithAnnouncementBar_GW3s"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" href="/Procify_Documentation/docs/Legal/Copyright"><span class="categoryLinkLabel_W154">API Document Link</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Legal/Copyright"><span class="linkLabel_WmDU">Copyright</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Legal/Disclaimer"><span class="linkLabel_WmDU">Disclaimer</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/BOL API"><span class="linkLabel_WmDU">BOL API</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EndpointBean"><span class="linkLabel_WmDU">EndpointBean</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EnvVariables"><span class="linkLabel_WmDU">EnvVariables</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EventContext"><span class="linkLabel_WmDU">EventContext</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloAppService"><span class="linkLabel_WmDU">KloAppService</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEntity"><span class="linkLabel_WmDU">KloEntity</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEntitySet"><span class="linkLabel_WmDU">KloEntitySet</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEnums"><span class="linkLabel_WmDU">KloEnums</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloObject"><span class="linkLabel_WmDU">KloObject</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloQuery"><span class="linkLabel_WmDU">KloQuery</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule"><span class="linkLabel_WmDU">KloQueryForRule</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloTransaction"><span class="linkLabel_WmDU">KloTransaction</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloValueHelp"><span class="linkLabel_WmDU">KloValueHelp</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/LocalArchive"><span class="linkLabel_WmDU">LocalArchive</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/NotificationBean"><span class="linkLabel_WmDU">NotificationBean</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/Class EndPointBean"><span class="linkLabel_WmDU">EndPointBean</span></a></li></ul></li></ul></nav><button type="button" title="Collapse sidebar" aria-label="Collapse sidebar" class="button button--secondary button--outline collapseSidebarButton_PEFL"><svg width="20" height="20" aria-hidden="true" class="collapseSidebarButtonIcon_kv0_"><g fill="#7a7a7a"><path d="M9.992 10.023c0 .2-.062.399-.172.547l-4.996 7.492a.982.982 0 01-.828.454H1c-.55 0-1-.453-1-1 0-.2.059-.403.168-.551l4.629-6.942L.168 3.078A.939.939 0 010 2.528c0-.548.45-.997 1-.997h2.996c.352 0 .649.18.828.45L9.82 9.472c.11.148.172.347.172.55zm0 0"></path><path d="M19.98 10.023c0 .2-.058.399-.168.547l-4.996 7.492a.987.987 0 01-.828.454h-3c-.547 0-.996-.453-.996-1 0-.2.059-.403.168-.551l4.625-6.942-4.625-6.945a.939.939 0 01-.168-.55 1 1 0 01.996-.997h3c.348 0 .649.18.828.45l4.996 7.492c.11.148.168.347.168.55zm0 0"></path></g></svg></button></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/Procify_Documentation/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">API Document Link</span></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">KloQueryForRule</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div><div class="theme-doc-markdown markdown"><header><h1>PROCIFY API: KloQueryForRule</h1></header>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="classes">Classes<a href="#classes" class="hash-link" aria-label="Direct link to Classes" title="Direct link to Classes" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="class-kloqueryforrule">Class KloQueryForRule<a href="#class-kloqueryforrule" class="hash-link" aria-label="Direct link to Class KloQueryForRule" title="Direct link to Class KloQueryForRule" translate="no">​</a></h3>
+<p><strong>Classdesc</strong></p>
+<p>Base class which is extended by all the interactable objects</p>
+<p><strong>Version</strong></p>
+<p>6.0</p>
+<p><strong>Since</strong></p>
+<p>6.0</p>
+<p><strong>Todo</strong></p>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="constructors">Constructors<a href="#constructors" class="hash-link" aria-label="Direct link to Constructors" title="Direct link to Constructors" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="constructor">constructor<a href="#constructor" class="hash-link" aria-label="Direct link to constructor" title="Direct link to constructor" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>new KloQueryForRule(kloQuery): KloQueryForRule</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>kloQuery</td><td>KloQueryImpl</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+<p>Overrides KloObject.constructor</p>
+</li>
+</ul>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="properties">Properties<a href="#properties" class="hash-link" aria-label="Direct link to Properties" title="Direct link to Properties" translate="no">​</a></h5>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td>moduleNamespace</td><td>string</td><td>&quot;KloObject&quot;</td><td>@@@</td></tr><tr><td>moduletype</td><td>ModuleType</td><td>ModuleType.BOL</td><td>@@@</td></tr><tr><td>EMPTY_STRING</td><td>string</td><td>&quot;&quot;</td><td>@@@</td></tr></tbody></table>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="accessors">Accessors<a href="#accessors" class="hash-link" aria-label="Direct link to Accessors" title="Direct link to Accessors" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="admversion">admVersion<a href="#admversion" class="hash-link" aria-label="Direct link to admVersion" title="Direct link to admVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get admVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current adm version</p>
+<p><strong>Description</strong></p>
+<p>get current adm version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let admVer = object.admVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.admVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="advselect">advSelect<a href="#advselect" class="hash-link" aria-label="Direct link to advSelect" title="Direct link to advSelect" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get advSelect(): ISelect[]</p>
+</li>
+<li class="">
+<p><strong>Returns ISelect[]</strong></p>
+<p>Array of ISelect items containing field, alias, and function properties</p>
+<p><strong>Description</strong></p>
+<p>Getter for advanced select items that include SQL functions like SUM, AVG, etc.</p>
+</li>
+<li class="">
+<p>set advSelect(advSelectItems): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>advSelectItems</td><td>ISelect[]</td><td>Array of ISelect items with field, alias, and function properties</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p><strong>Description</strong></p>
+<p>Setter for advanced select items with SQL functions for aggregation and calculations</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="corefwversion">coreFwVersion<a href="#corefwversion" class="hash-link" aria-label="Direct link to coreFwVersion" title="Direct link to coreFwVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get coreFwVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current coreFw version</p>
+<p><strong>Description</strong></p>
+<p>get current coreFw version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let coreFwVer = object.coreFwVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.coreFwVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="currentlandscape">currentLandscape<a href="#currentlandscape" class="hash-link" aria-label="Direct link to currentLandscape" title="Direct link to currentLandscape" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get currentLandscape(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current landscape</p>
+<p><strong>Description</strong></p>
+<p>get current landscape</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let currentLandscape = object.currentLandscape; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.currentLandscape</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="groupby">groupBy<a href="#groupby" class="hash-link" aria-label="Direct link to groupBy" title="Direct link to groupBy" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get groupBy(): string[]</p>
+</li>
+<li class="">
+<p><strong>Returns string[]</strong></p>
+<p>Array of property names that are currently set for grouping</p>
+<p><strong>Description</strong></p>
+<p>Getter for the group by clauses. Same as getGroupBy but as a property getter.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getGroupBy for getting the group by clauses using a function</li>
+<li class="">setGroupBy for setting the group by clauses</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let qRule: KloQueryForRule = new KloQueryForRule(queryImpl);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">qRule.groupBy = [&#x27;department&#x27;, &#x27;location&#x27;];</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let groupByClauses = qRule.groupBy; // [&#x27;department&#x27;, &#x27;location&#x27;]</span><br></div></code></pre></div></div>
+</li>
+<li class="">
+<p>set groupBy(groupByProperties): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>groupByProperties</td><td>string[]</td><td>Array of property names to group the results by</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p><strong>Description</strong></p>
+<p>Setter for the group by clauses. Same as setGroupBy but as a property setter.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getGroupBy for getting the group by clauses</li>
+<li class="">setGroupBy for similar function</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Group results by department and location</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.groupBy = [&#x27;department&#x27;, &#x27;location&#x27;];</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="klobaseversion">kloBaseVersion<a href="#klobaseversion" class="hash-link" aria-label="Direct link to kloBaseVersion" title="Direct link to kloBaseVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get kloBaseVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current kloBase version</p>
+<p><strong>Description</strong></p>
+<p>get current kloBase version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let kloBaseVer = object.kloBaseVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.kloBaseVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="operatingflavor">operatingFlavor<a href="#operatingflavor" class="hash-link" aria-label="Direct link to operatingFlavor" title="Direct link to operatingFlavor" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get operatingFlavor(): string</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns string</strong></p>
+<p>Overrides KloObject.operatingFlavor</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="operatingflavorversion">operatingFlavorVersion<a href="#operatingflavorversion" class="hash-link" aria-label="Direct link to operatingFlavorVersion" title="Direct link to operatingFlavorVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get operatingFlavorVersion(): string</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns string</strong></p>
+<p>Overrides KloObject.operatingFlavorVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="requestid">requestid<a href="#requestid" class="hash-link" aria-label="Direct link to requestid" title="Direct link to requestid" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get requestid(): string</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns string</strong></p>
+<p>Overrides KloObject.requestid</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="riskylogparams">riskyLogParams<a href="#riskylogparams" class="hash-link" aria-label="Direct link to riskyLogParams" title="Direct link to riskyLogParams" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get riskyLogParams(): [: string, : string, : string]</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns [: string, : string, : string]</strong></p>
+<p>Inherited from KloObject.riskyLogParams</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="sharedversion">sharedVersion<a href="#sharedversion" class="hash-link" aria-label="Direct link to sharedVersion" title="Direct link to sharedVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get sharedVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns shared version</p>
+<p><strong>Description</strong></p>
+<p>get current shared version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let sharedVer = object.sharedVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.sharedVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="skipmap">skipMap<a href="#skipmap" class="hash-link" aria-label="Direct link to skipMap" title="Direct link to skipMap" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get skipMap(): boolean</p>
+</li>
+<li class="">
+<p><strong>Returns boolean</strong></p>
+<p>the current value of skipMap property.</p>
+<p><strong>Description</strong></p>
+<p>same as getSkipMap but as a getter.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">qRule.setSkipMap(true);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let skipMap = qRule.skipMap; // true</span><br></div></code></pre></div></div>
+</li>
+<li class="">
+<p>set skipMap(skipMap): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>skipMap</td><td>boolean</td><td>whether to skip loading from cache or not.</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p><strong>Description</strong></p>
+<p>same as setSkipMap but as a setter.</p>
+<p><strong>See</strong></p>
+<p>setSkipMap for setting the skipMap property.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">qRule.skipMap = true; // skip loading from cache</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="targetsource">targetSource<a href="#targetsource" class="hash-link" aria-label="Direct link to targetSource" title="Direct link to targetSource" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get targetSource(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+</li>
+<li class="">
+<p>set targetSource(val): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>val</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="txn">txn<a href="#txn" class="hash-link" aria-label="Direct link to txn" title="Direct link to txn" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get txn(): KloTransaction</p>
+</li>
+<li class="">
+<p><strong>Returns KloTransaction</strong></p>
+<p>KloTransaction instance associated with query</p>
+<p><strong>Description</strong></p>
+<p>returns the KloTransaction associated with query</p>
+<p><strong>See</strong></p>
+<p>KloTransaction</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let txn = queryInstance.txn;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">txn.isDirty();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="admversion-1">admVersion<a href="#admversion-1" class="hash-link" aria-label="Direct link to admVersion" title="Direct link to admVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get admVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current adm version</p>
+<p><strong>Description</strong></p>
+<p>get current adm version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let admVer = object.admVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.admVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="corefwversion-1">coreFwVersion<a href="#corefwversion-1" class="hash-link" aria-label="Direct link to coreFwVersion" title="Direct link to coreFwVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get coreFwVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current coreFw version</p>
+<p><strong>Description</strong></p>
+<p>get current coreFw version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let coreFwVer = object.coreFwVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.coreFwVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="klobaseversion-1">kloBaseVersion<a href="#klobaseversion-1" class="hash-link" aria-label="Direct link to kloBaseVersion" title="Direct link to kloBaseVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get kloBaseVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current kloBase version</p>
+<p><strong>Description</strong></p>
+<p>get current kloBase version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let kloBaseVer = object.kloBaseVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.kloBaseVersion</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="landscape">landscape<a href="#landscape" class="hash-link" aria-label="Direct link to landscape" title="Direct link to landscape" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get landscape(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current landscape</p>
+<p><strong>Description</strong></p>
+<p>get current landscape</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let landscape = object.landscape; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.landscape</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="sharedversion-1">sharedVersion<a href="#sharedversion-1" class="hash-link" aria-label="Direct link to sharedVersion" title="Direct link to sharedVersion" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get sharedVersion(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+<p>returns current shared version</p>
+<p><strong>Description</strong></p>
+<p>get current shared version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let sharedVer = object.sharedVersion; //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.sharedVersion</p>
+</li>
+</ul>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="methods">Methods<a href="#methods" class="hash-link" aria-label="Direct link to Methods" title="Direct link to Methods" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="loadentitybykeyp">LoadEntityByKeyP<a href="#loadentitybykeyp" class="hash-link" aria-label="Direct link to LoadEntityByKeyP" title="Direct link to LoadEntityByKeyP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>LoadEntityByKeyP(key): Promise&lt;KloEntity&gt;</p>
+</li>
+<li class="">
+<p>LoadEntityByKeyP is used to load the complete entity object by its unique key. Similar to LoadEntityByKeyP</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>key</td><td>string</td><td>key is constructed like explained above.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntity&gt;</strong></p>
+<p>Promise resolving into Entity Object. If Entity object for given key is not found, will return null.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">consider an entity d_order with primary key set as order_id and plant_id.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">when you want to load an entity object with order_id as ORD001 and plant_id as PL001, the unique key is constructed as d_order@@ORD001@@PL001</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">*/</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let entity = await queryRuleInstance.LoadEntityByKeyP(&quot;d_order@@ORD001@@PL001&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">entity.order_id; // ORD001</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">entity.plant_id; // PL001</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">entity.responsible; // will return the value of responsible property of the entity.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="applyrowwiseauthorizationp">applyRowWiseAuthorizationP<a href="#applyrowwiseauthorizationp" class="hash-link" aria-label="Direct link to applyRowWiseAuthorizationP" title="Direct link to applyRowWiseAuthorizationP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>applyRowWiseAuthorizationP(userIdToImpersonate?): Promise&lt;void&gt;</p>
+</li>
+<li class="">
+<p>Applies row wise authorization on server executed queries. Cannot be called in client side, cannot be called on non server origin queries.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>userIdToImpersonate</td><td>string</td><td>&lt;Optional&gt;</td><td>User ID whose access tokens should be used when applying row wise authorization. It only excepts a non empty string.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;void&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="cloneclassproperties">cloneclassProperties<a href="#cloneclassproperties" class="hash-link" aria-label="Direct link to cloneclassProperties" title="Direct link to cloneclassProperties" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>cloneclassProperties(): void</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="error">error<a href="#error" class="hash-link" aria-label="Direct link to error" title="Direct link to error" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>error(...msg): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>msg</td><td>unknown[]</td><td>Variable number of messages to be logged</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void</p>
+<p><strong>Description</strong></p>
+<p>Prints error log messages for serious problems that need immediate attention. Error logs indicate failures, exceptions, or critical issues that prevent normal application operation and require investigation or user intervention.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.error(&quot;Database connection failed&quot;, connectionString);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.error(&quot;Validation error&quot;, fieldName, errorDetails);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.error(&quot;Critical system failure&quot;, systemComponent, errorCode);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.error</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getadvselect">getAdvSelect<a href="#getadvselect" class="hash-link" aria-label="Direct link to getAdvSelect" title="Direct link to getAdvSelect" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getAdvSelect(): ISelect[]</p>
+</li>
+<li class="">
+<p><strong>Returns ISelect[]</strong></p>
+<p>Array of ISelect items containing field, alias, and function properties</p>
+<p><strong>Description</strong></p>
+<p>Returns the current advanced select items that include SQL functions like SUM, AVG, etc.</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getcolumnfilter">getColumnFilter<a href="#getcolumnfilter" class="hash-link" aria-label="Direct link to getColumnFilter" title="Direct link to getColumnFilter" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getColumnFilter(): IWhereConditions</p>
+</li>
+<li class="">
+<p>getColumnFilter returns the filter condition set using setColumnFilter method. Similar to getColumnFilter</p>
+<p><strong>Returns IWhereConditions</strong></p>
+<p>the filter condition set using setColumnFilter method.</p>
+<p><strong>See</strong></p>
+<p>IWhereConditions for information on the filter condition.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setColumnFilter({</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        rightnode: {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            operator: &quot;like&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            leftvalue: &quot;d_order.short_text&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            rightvalue: &quot;%Milling machine%&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        leftnode: {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            operator: &quot;=&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            leftvalue: &quot;d_order.order_id&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            rightvalue: &quot;ORD001&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        whereoperator: WhereConnectors.OR</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">});</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let filter = queryRuleInstance.getColumnFilter();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(filter);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getexpandall">getExpandAll<a href="#getexpandall" class="hash-link" aria-label="Direct link to getExpandAll" title="Direct link to getExpandAll" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getExpandAll(): string</p>
+</li>
+<li class="">
+<p>getExpandAll is used to get the expanding relations of the query, that is previously set using setExpandAll learn more about the expansionPath expandAll Similar to getExpandAll</p>
+<p><strong>Returns string</strong></p>
+<p>expansionPath</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setExpandAll(&quot;topics&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setExpandAll(&quot;order_items,customer&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setExpandAll(&quot;order_items/item_brand,customer&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setExpandAll(&quot;user_grps/app_grps/apps&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let expandAllPath = queryInstance.getExpandAll();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getflavorversionfromfv">getFlavorVersionFromFv<a href="#getflavorversionfromfv" class="hash-link" aria-label="Direct link to getFlavorVersionFromFv" title="Direct link to getFlavorVersionFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getFlavorVersionFromFv(fvid): {}</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns {}</strong></p>
+<p>{flavor, version}</p>
+<ul>
+<li class="">
+<p><strong>flavor: string</strong></p>
+</li>
+<li class="">
+<p><strong>version: string</strong></p>
+</li>
+</ul>
+<p><strong>Description</strong></p>
+<p>get flavor and version from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flvVer = object.getFlavorVersionFromFv(&quot;flavor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getFlavorVersionFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getflavorversionfromfvid">getFlavorVersionFromFvid<a href="#getflavorversionfromfvid" class="hash-link" aria-label="Direct link to getFlavorVersionFromFvid" title="Direct link to getFlavorVersionFromFvid" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getFlavorVersionFromFvid(fvid): {<br>
+    accountID: string;<br>
+    flavor: string;<br>
+    version: string;<br>
+}</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns {     accountID: string;     flavor: string;     version: string; }</strong></p>
+<p>{accountID, flavor, version}</p>
+<ul>
+<li class="">
+<p><strong>accountID: string</strong></p>
+</li>
+<li class="">
+<p><strong>flavor: string</strong></p>
+</li>
+<li class="">
+<p><strong>version: string</strong></p>
+</li>
+</ul>
+<p><strong>Description</strong></p>
+<p>get accountID, flavor and version from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let accFlvVer = object.getFlavorVersionFromFvid(&quot;5_flavor_6-0-1&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getFlavorVersionFromFvid</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getgroupby">getGroupBy<a href="#getgroupby" class="hash-link" aria-label="Direct link to getGroupBy" title="Direct link to getGroupBy" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getGroupBy(): string[]</p>
+</li>
+<li class="">
+<p><strong>Returns string[]</strong></p>
+<p>Array of property names that are currently set for grouping</p>
+<p><strong>Description</strong></p>
+<p>Returns the current group by clauses for the query rule. Group by clauses define how the query results should be grouped together.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">setGroupBy for setting the group by clauses</li>
+<li class="">groupBy for getter and setter version of this function</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setGroupBy([&quot;department&quot;, &quot;location&quot;]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let groupByClauses = queryRuleInstance.getGroupBy();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(groupByClauses); // [&quot;department&quot;, &quot;location&quot;]</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getinfoobject">getInfoObject<a href="#getinfoobject" class="hash-link" aria-label="Direct link to getInfoObject" title="Direct link to getInfoObject" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getInfoObject(): any</p>
+</li>
+<li class="">
+<p><strong>Returns any</strong></p>
+<p>the query info or entity info of the query.</p>
+<p><strong>Description</strong></p>
+<p>returns the metadata info of the query. Entity query will return entity info.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">m_entities for entity info structure.</li>
+<li class="">m_queries for query info structure.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let entityInfo: m_entities = queryRuleInstance.getInfoObject();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">entityInfo.entityname; // &quot;d_order&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let queryInfo: m_queries = queryRuleInstance.getInfoObject();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">entityInfo.entityname; // &quot;q_get_order&quot;</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getisagg">getIsAgg<a href="#getisagg" class="hash-link" aria-label="Direct link to getIsAgg" title="Direct link to getIsAgg" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getIsAgg(): boolean | &quot;UNIQUE&quot;</p>
+</li>
+<li class="">
+<p>Framework internal method.</p>
+<p><strong>Returns boolean | &quot;UNIQUE&quot;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getlimit">getLimit<a href="#getlimit" class="hash-link" aria-label="Direct link to getLimit" title="Direct link to getLimit" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getLimit(): number</p>
+</li>
+<li class="">
+<p>getLimit is used to get the limit set on the query.</p>
+<p><strong>Returns number</strong></p>
+<p>the number as set using setLimit</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setLimit(10);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let es = await queryInstance.executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let limit = queryRuleInstance.getLimit();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">es.length; // 10</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getloadall">getLoadAll<a href="#getloadall" class="hash-link" aria-label="Direct link to getLoadAll" title="Direct link to getLoadAll" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getLoadAll(): boolean</p>
+</li>
+<li class="">
+<p><strong>Returns boolean</strong></p>
+<p>loadAll property of the query.</p>
+<p><strong>Description</strong></p>
+<p>getLoadAll method returns the current value of loadAll property. Similar to getLoadAll</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let loadAll = queryRuleInstance.getLoadAll();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(loadAll); // false</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setLoadAll(true);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">loadAll = queryRuleInstance.getLoadAll();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(loadAll); // true</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getmajorverfromfv">getMajorVerFromFv<a href="#getmajorverfromfv" class="hash-link" aria-label="Direct link to getMajorVerFromFv" title="Direct link to getMajorVerFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getMajorVerFromFv(fvid): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns flavor_majorVer</p>
+<p><strong>Description</strong></p>
+<p>get flavor_majorVer from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flv_majVer = object.getMajorVerFromFv(&quot;flavor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getMajorVerFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getmetadataqueryp">getMetaDataQueryP<a href="#getmetadataqueryp" class="hash-link" aria-label="Direct link to getMetaDataQueryP" title="Direct link to getMetaDataQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getMetaDataQueryP(queryid, queryType): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td>@@@</td></tr><tr><td>queryType</td><td>QueryType</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getminorfvfromfv">getMinorFvFromFv<a href="#getminorfvfromfv" class="hash-link" aria-label="Direct link to getMinorFvFromFv" title="Direct link to getMinorFvFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getMinorFvFromFv(fvid): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns flavor_minorVer</p>
+<p><strong>Description</strong></p>
+<p>get flavor_minorVer from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flv_minnorVer = object.getMinorFvFromFv(&quot;flavor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getMinorFvFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getnetworkmode">getNetWorkMode<a href="#getnetworkmode" class="hash-link" aria-label="Direct link to getNetWorkMode" title="Direct link to getNetWorkMode" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getNetWorkMode(): NetworkModes</p>
+</li>
+<li class="">
+<p>Similar to getNetWorkMode</p>
+<p><strong>Returns NetworkModes</strong></p>
+<p>network mode of the query.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInst.setNetWorkMode(NetworkModes.ONLINE);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let networkMode = queryRuleInst.getNetWorkMode();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(networkMode); // prints &quot;ONLINE&quot;</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getorderby">getOrderBy<a href="#getorderby" class="hash-link" aria-label="Direct link to getOrderBy" title="Direct link to getOrderBy" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getOrderBy(): IOrderBy[]</p>
+</li>
+<li class="">
+<p><strong>Returns IOrderBy[]</strong></p>
+<p>order by array of object set using setOrderBy</p>
+<p><strong>Description</strong></p>
+<p>Can be used to get the order by of the query. Similar to getOrderBy</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">Single field sorting:</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setOrderBy([{entityPropertyName:&quot;d_order@sales_order_id&quot;, sort_type:QueryOrderType.ASCENDING}]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setOrderBy([{entityPropertyName:&quot;d_order@sales_order_id&quot;, sort_type:QueryOrderType.DECENDING}]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">Multiple fields sorting:</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">q.setOrderBy([</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        entityPropertyName:&quot;d_order@sales_order_id&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        sort_type:QueryOrderType.DECENDING</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        entityPropertyName:&quot;d_order@order_date&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        sort_type:QueryOrderType.DECENDING</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    }]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let orderbyvalues = q.getOrderBy() // [{entityPropertyName:&quot;d_order@sales_order_id&quot;,sort_type:&quot;DESC&quot;},{entityPropertyName:&quot;d_order@order_date&quot;,sort_type:&quot;DESC&quot;}]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let results = await q.executeP(); // results will be sorted by sales_order_id and then by order_date</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getparsedfv">getParsedFv<a href="#getparsedfv" class="hash-link" aria-label="Direct link to getParsedFv" title="Direct link to getParsedFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getParsedFv(flavor, version): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>flavor</td><td>string</td><td>flavor to join</td></tr><tr><td>version</td><td>string</td><td>version to join</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns flavor_version</p>
+<p><strong>Description</strong></p>
+<p>joins flavor and version by &quot;_&quot;</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flv_ver = object.getParsedFv(&quot;flavor&quot;, &quot;version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getParsedFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getparsedfvid">getParsedFvid<a href="#getparsedfvid" class="hash-link" aria-label="Direct link to getParsedFvid" title="Direct link to getParsedFvid" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getParsedFvid(accountID, flavor, version): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>accountID</td><td>string | number</td><td>accountID to join</td></tr><tr><td>flavor</td><td>string</td><td>flavor to join</td></tr><tr><td>version</td><td>string</td><td>version to join</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns accountID_flavor_version</p>
+<p><strong>Description</strong></p>
+<p>joins accountID, flavor and version by &quot;_&quot;</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let acc_flv_ver = object.getParsedFvid(&quot;5&quot;, &quot;flavor&quot;, &quot;version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getParsedFvid</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getparsedversionsfromfv">getParsedVersionsFromFv<a href="#getparsedversionsfromfv" class="hash-link" aria-label="Direct link to getParsedVersionsFromFv" title="Direct link to getParsedVersionsFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getParsedVersionsFromFv(fvid): {<br>
+    majorVer: string;<br>
+    minorVer: string;<br>
+    patchVer: string;<br>
+}</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns {     majorVer: string;     minorVer: string;     patchVer: string; }</strong></p>
+<p>returns {majorVer, minorVer, patchVer}</p>
+<ul>
+<li class="">
+<p><strong>majorVer: string</strong></p>
+</li>
+<li class="">
+<p><strong>minorVer: string</strong></p>
+</li>
+<li class="">
+<p><strong>patchVer: string</strong></p>
+</li>
+</ul>
+<p><strong>Description</strong></p>
+<p>get major version, minor version and patch version</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let majMinPat = object.getParsedVersionsFromFv(&quot;flavor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getParsedVersionsFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getpartialselect">getPartialSelect<a href="#getpartialselect" class="hash-link" aria-label="Direct link to getPartialSelect" title="Direct link to getPartialSelect" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getPartialSelect(): string[]</p>
+</li>
+<li class="">
+<p><strong>Returns string[]</strong></p>
+<p>the selective select Value as set using setPartialSelect</p>
+<p><strong>Description</strong></p>
+<p>returns the partial select set using setPartialSelect or partialSelect setter. Similar to getPartialSelect</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// consider a query instance of entity d_order with primary key order_id and another regular field as short_text.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result = await queryInstance1.executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(result[0].short_text); // prints the short text</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance2.setPartialSelect([&quot;order_id&quot;]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let partialSelect = queryRuleInstance2.getPartialSelect(); //[&quot;order_id&quot;]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">result = await queryInstance2.executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(result[0].short_text); // will be undefined (not loaded).</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getpatchverfromfv">getPatchVerFromFv<a href="#getpatchverfromfv" class="hash-link" aria-label="Direct link to getPatchVerFromFv" title="Direct link to getPatchVerFromFv" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getPatchVerFromFv(fvid): string</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fvid</td><td>string</td><td>fvid to parse</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>returns flavor_patchVer</p>
+<p><strong>Description</strong></p>
+<p>get flavor_patchVer from fvid</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let flv_patchVer = object.getPatchVerFromFv(&quot;flvor_version&quot;); //object is an instance of kloObject</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.getPatchVerFromFv</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getproperty">getProperty<a href="#getproperty" class="hash-link" aria-label="Direct link to getProperty" title="Direct link to getProperty" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getProperty(fieldName): any</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fieldName</td><td>string</td><td>The name of the property that is set to the query previously.</td></tr></tbody></table>
+<p><strong>Returns any</strong></p>
+<p>The value of the property that is present in query.</p>
+<p><strong>Description</strong></p>
+<p>getProperty returns the value that was set for a property in the query. The value of the query property defines the filter condition when querying data. The value is usually set to the query using setProperty function. In Runtime query the fieldName will be any of the entity properties. In Modeled or Native query the fieldName will be any of the query properties.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInst.setProperty(&quot;customer_id&quot;, &quot;cust1&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let propVal = queryRuleInst.getProperty(&quot;customer_id&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(propVal) // cust1</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getqueryp">getQueryP<a href="#getqueryp" class="hash-link" aria-label="Direct link to getQueryP" title="Direct link to getQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getQueryP(queryid): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td>query Name or entity name as string.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+<p>KloQuery instance.</p>
+<p><strong>Description</strong></p>
+<p>To get the query instance of given query name, call getQueryP method. Entity can also be used as a query without query modeling. Use entity name as Query name. Fetches data from a single or multiple entities within the same BO.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let q = await queryRuleInstance.getQueryP(&#x27;d_no_hdr&#x27;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let es = await q.executeP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getresults">getResults<a href="#getresults" class="hash-link" aria-label="Direct link to getResults" title="Direct link to getResults" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getResults(): Promise&lt;any[]&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;any[]&gt;</strong></p>
+<p>raw query result as an array of JSON object representing entity objects.</p>
+<p><strong>Description</strong></p>
+<p>returns the raw query result as an array of JSON object representing entity objects. These objects are not of type KloEntity and can not be used for performing create, update or delete operations. This can be used to get the result of query in after query callbacks. Similar to getResults</p>
+<p><strong>See</strong></p>
+<p>setResults for setting the raw query result and more implementation for this method.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">public async afterQueryCallback(event: EventObject): Promise&lt;void&gt; {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    let queryInstance1 = event.getObject();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    let resultSet1 = queryInstance.getResults(); // returns array of JSON object</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> let queryInstance2 = event.query1.getQueryP(&quot;another_entity&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> await queryInstance2.executeP()</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    let resultSet2 = queryInstance2.getResult(); // returns array of JSON object</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    // modify the resultSet</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> let newResultSet = resultSet1.map((result) =&gt; {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        return Object.assign(result, resultSet2.find(obj=&gt;obj.prop == result.prop));</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    })</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    queryInstance.setResults(newResultSet);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> let res = await queryInstance.getResults() // newResultResultSet</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getsharedqueryp">getSharedQueryP<a href="#getsharedqueryp" class="hash-link" aria-label="Direct link to getSharedQueryP" title="Direct link to getSharedQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getSharedQueryP(queryid): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td>: query Name or entity name as string</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+<p>TODO: flavor name can not be taken in this function internaly it must be defaulted with current flavor.</p>
+<p><strong>Description</strong></p>
+<p>To get the query instance of given query name, call getQueryP method. Entity can also be used as a query without query modeling. Use entity name as Query name. Fetches data from a single or multiple entities within the same BO.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let q = await queryRuleInstance.getSharedQueryP(&#x27;env_user&#x27;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let es = await q.executeP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getskipmap">getSkipMap<a href="#getskipmap" class="hash-link" aria-label="Direct link to getSkipMap" title="Direct link to getSkipMap" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getSkipMap(): boolean</p>
+</li>
+<li class="">
+<p><strong>Returns boolean</strong></p>
+<p>the current value of skipMap property.</p>
+<p><strong>Description</strong></p>
+<p>return the skip value as set using setSkipMap or skipMap setter.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">setSkipMap for setting the skipMap property</li>
+<li class="">skipMap for getter and setter version of this function</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let skipMap = qRule.getSkipMap();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(skipMap); // false</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">qRule.setSkipMap(true);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">skipMap = qRule.getSkipMap();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(skipMap); // true</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="gettargetsource">getTargetSource<a href="#gettargetsource" class="hash-link" aria-label="Direct link to getTargetSource" title="Direct link to getTargetSource" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getTargetSource(): string</p>
+</li>
+<li class="">
+<p><strong>Returns string</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="gettransaction">getTransaction<a href="#gettransaction" class="hash-link" aria-label="Direct link to getTransaction" title="Direct link to getTransaction" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getTransaction(): KloTransaction</p>
+</li>
+<li class="">
+<p><strong>Returns KloTransaction</strong></p>
+<p>KloTransaction instance associated with query</p>
+<p><strong>Description</strong></p>
+<p>returns the KloTransaction associated with query</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">KloTransaction</li>
+<li class="">txn for a shorthand getter for this function.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let txn = queryInstance.getTransaction();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">txn.isDirty();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getproperyvaluearray">getproperyValueArray<a href="#getproperyvaluearray" class="hash-link" aria-label="Direct link to getproperyValueArray" title="Direct link to getproperyValueArray" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getproperyValueArray(): Promise&lt;string[]&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns Promise&lt;string[]&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="info">info<a href="#info" class="hash-link" aria-label="Direct link to info" title="Direct link to info" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>info(...msg): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>msg</td><td>unknown[]</td><td>Variable number of messages to be logged</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void</p>
+<p><strong>Description</strong></p>
+<p>Prints informational log messages for general application flow and important events. Info logs are used to track the normal operation of the application and highlight significant business events or milestones.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.info(&quot;User logged in successfully&quot;, userID);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.info(&quot;Order processed&quot;, orderID, &quot;for customer&quot;, customerID);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.info(&quot;Transaction completed&quot;, transactionDetails);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.info</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="ispagefault">isPageFault<a href="#ispagefault" class="hash-link" aria-label="Direct link to isPageFault" title="Direct link to isPageFault" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>isPageFault(): boolean</p>
+</li>
+<li class="">
+<p><strong>Returns boolean</strong></p>
+<p>if this query is executed for loading paginated data</p>
+<p><strong>Description</strong></p>
+<p>This can be used to know if the query is executed for loading paginated data</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.isPageFault() // returns true or false</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="loadallvaluehelp">loadAllValuehelp<a href="#loadallvaluehelp" class="hash-link" aria-label="Direct link to loadAllValuehelp" title="Direct link to loadAllValuehelp" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>loadAllValuehelp(entityPropNames, needvhproxy?, sourceRows?, isUploadRows?): Promise&lt;void | Map&lt;string, KloValueHelp&gt;&gt;</p>
+</li>
+<li class="">
+<p>Given a list of entity properties, this method loads all the value help descriptions for those properties which are associated with value help. Usually, the value help description will only be loaded in the UI for the visible elements. Developers can make use of this method to load all the value help descriptions as and when required. Similar to loadAllValuehelp</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>entityPropNames</td><td>string[]</td><td></td><td></td><td>This is the name of the query property or entity property in case of runtime query.</td></tr><tr><td>needvhproxy</td><td>boolean</td><td>false</td><td></td><td>@@@</td></tr><tr><td>sourceRows</td><td>object[]</td><td></td><td>&lt;Optional&gt;</td><td>@@@</td></tr><tr><td>isUploadRows</td><td>boolean</td><td>false</td><td></td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;void | Map&lt;string, KloValueHelp&gt;&gt;</strong></p>
+<p>doesn&#x27;t return anything.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await queryRuleInstance.loadAllValuehelp([&quot;entityProp1&quot;,&quot;entityProp2&quot;]);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setadvselect">setAdvSelect<a href="#setadvselect" class="hash-link" aria-label="Direct link to setAdvSelect" title="Direct link to setAdvSelect" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setAdvSelect(advSelectItems): KloQueryForRule</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>advSelectItems</td><td>ISelect[]</td><td>Array of ISelect items with field, alias, and function properties</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+<p>This KloQueryForRule instance for method chaining</p>
+<p><strong>Description</strong></p>
+<p>Sets advanced select items with SQL functions for aggregation and calculations</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setcolumnfilter">setColumnFilter<a href="#setcolumnfilter" class="hash-link" aria-label="Direct link to setColumnFilter" title="Direct link to setColumnFilter" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setColumnFilter(WhereClauseJson, ignoreVhFilter?): void</p>
+</li>
+<li class="">
+<p>setColumnFilter is used to apply custom filter condition. Similar to setColumnFilter</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>WhereClauseJson</td><td>IWhereConditions</td><td></td><td>the filter condition to be applied on the query.</td></tr><tr><td>ignoreVhFilter</td><td>boolean</td><td>&lt;Optional&gt;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>the query result entity set.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setColumnFilter({</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        rightnode: {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            operator: &quot;like&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            leftvalue: &quot;d_order.short_text&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            rightvalue: &quot;%Milling machine%&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        leftnode: {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            operator: &quot;=&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            leftvalue: &quot;d_order.order_id&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">            rightvalue: &quot;ORD001&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        whereoperator: WhereConnectors.OR</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    });</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setexpandall">setExpandAll<a href="#setexpandall" class="hash-link" aria-label="Direct link to setExpandAll" title="Direct link to setExpandAll" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setExpandAll(relations): string</p>
+</li>
+<li class="">
+<p>setExpandAll is used to set the expanding relations of the query. learn more about expansionPath construction and usage expandAll Similar to setExpandAll</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>relations</td><td>string</td><td>expand all string with relation IDs</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setExpandAll(&quot;topics&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setExpandAll(&quot;order_items,customer&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setExpandAll(&quot;order_items/item_brand,customer&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setExpandAll(&quot;user_grps/app_grps/apps&quot;);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setgroupby">setGroupBy<a href="#setgroupby" class="hash-link" aria-label="Direct link to setGroupBy" title="Direct link to setGroupBy" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setGroupBy(groupByProperties): KloQueryForRule</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>groupByProperties</td><td>string[]</td><td>Array of property names to group the results by</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+<p>The query rule instance itself for method chaining</p>
+<p><strong>Description</strong></p>
+<p>Sets the group by clauses for the query rule. Group by clauses define how the query results should be grouped together. When group by is set, the query will aggregate results based on the specified properties.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getGroupBy for getting the current group by clauses</li>
+<li class="">groupBy for getter and setter version of this function</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Group results by department and location</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setGroupBy([&quot;department&quot;, &quot;location&quot;]);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setisagg">setIsAgg<a href="#setisagg" class="hash-link" aria-label="Direct link to setIsAgg" title="Direct link to setIsAgg" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setIsAgg(bValue): KloQueryForRule</p>
+</li>
+<li class="">
+<p>Framework internal method.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>bValue</td><td>boolean | &quot;UNIQUE&quot;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setlimit">setLimit<a href="#setlimit" class="hash-link" aria-label="Direct link to setLimit" title="Direct link to setLimit" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setLimit(limitValue): KloQueryForRule</p>
+</li>
+<li class="">
+<p>setLimit is used to limit the maximum records to be fetched during execution. Similar to setLimit</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>limitValue</td><td>number</td><td>is Maximum number of records to fetch as a part of execution.</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+<p>The Query instance itself.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setLimit(10);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let es = await queryInstance.executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">es.length; // 10</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setloadall">setLoadAll<a href="#setloadall" class="hash-link" aria-label="Direct link to setLoadAll" title="Direct link to setLoadAll" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setLoadAll(val): KloQueryForRule</p>
+</li>
+<li class="">
+<p>Can be used to set the loadAll property of the query. Similar to setLoadAll</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>val</td><td>boolean</td><td>whether to loadAll fields at the time of query execution or not.</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+<p>The Query instance itself.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let loadAll = queryRuleInstance.getLoadAll();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(loadAll); // false</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.setLoadAll(true);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">loadAll = queryRuleInstance.getLoadAll();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(loadAll); // true</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setnetworkmode">setNetWorkMode<a href="#setnetworkmode" class="hash-link" aria-label="Direct link to setNetWorkMode" title="Direct link to setNetWorkMode" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setNetWorkMode(val): KloQueryForRule</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>val</td><td>NetworkModes</td><td>new network mode of the query.</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+<p>the query instance itself.</p>
+<p><strong>Description</strong></p>
+<p>setNetWorkMode is used to set the network mode of the query. Similar to setNetWorkMode</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInst.setNetWorkMode(NetworkModes.ONLINE);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let networkMode = queryRuleInst.getNetWorkMode();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(networkMode); // prints &quot;ONLINE&quot;</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setorderby">setOrderBy<a href="#setorderby" class="hash-link" aria-label="Direct link to setOrderBy" title="Direct link to setOrderBy" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setOrderBy(sortOrder): KloQueryForRule</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>sortOrder</td><td>IOrderBy[]</td><td>Array of IOrderBy objects, sorting sequence.</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+<p>: returns the query instance itself.</p>
+<p><strong>Description</strong></p>
+<p>Can be used to set the sorting order of the query. Similar to setOrderBy</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">Single field sorting:</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryInstance.setOrderBy([{entityPropertyName:&quot;d_order@sales_order_id&quot;, sort_type:QueryOrderType.ASCENDING}]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryInstance.setOrderBy([{entityPropertyName:&quot;d_order@sales_order_id&quot;, sort_type:QueryOrderType.DECENDING}]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">Multiple fields sorting:</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">q.setOrderBy([</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        entityPropertyName:&quot;d_order@sales_order_id&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        sort_type:QueryOrderType.DECENDING</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        entityPropertyName:&quot;d_order@order_date&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        sort_type:QueryOrderType.DECENDING</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    }]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let orderbyvalues = q.getOrderBy() // [{entityPropertyName:&quot;d_order@sales_order_id&quot;,sort_type:&quot;DESC&quot;},{entityPropertyName:&quot;d_order@order_date&quot;,sort_type:&quot;DESC&quot;}]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let results = await q.executeP(); // results will be sorted by sales_order_id and then by order_date</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setpartialselect">setPartialSelect<a href="#setpartialselect" class="hash-link" aria-label="Direct link to setPartialSelect" title="Direct link to setPartialSelect" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setPartialSelect(entityPropertyNames): KloQueryForRule</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>entityPropertyNames</td><td>string[]</td><td>array of return entity property ids.</td></tr></tbody></table>
+<p><strong>Returns KloQueryForRule</strong></p>
+<p>the query instance itself.</p>
+<p><strong>Description</strong></p>
+<p>setPartialSelect(EntityPropertyNames: Array): boolean setPartialSelect is used to set the selective select of the query. By default query execute returns all properties of return entity or all the properties provided in the query modelling. Similar to setPartialSelect</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// consider a query instance of entity d_order with primary key order_id and another regular field as short_text.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result = await queryInstance1.executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(result[0].short_text); // prints the short text</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance2.setPartialSelect([&quot;order_id&quot;]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let partialSelect = queryRuleInstance2.getPartialSelect(); //[&quot;order_id&quot;]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">result = await queryInstance2.executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(result[0].short_text); // will be undefined (not loaded).</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setproperty">setProperty<a href="#setproperty" class="hash-link" aria-label="Direct link to setProperty" title="Direct link to setProperty" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setProperty(fieldName, value): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>fieldName</td><td>string</td><td>: is name of query property or fieldName in case of runtime query as string</td></tr><tr><td>value</td><td>any</td><td>: value to be set. ensure the right and compatible type while passing the value.</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p><strong>Description</strong></p>
+<p>Query property defines the value of filter condition these properties are used as parameter in prepared statement. Formation of filter conditions is controlled by query modeling. While setting the property in a given query you must know the exact name of the property. Provided value must be of type as defined in query properties&#x27;s property type. For date it can accept a well formatted string representing the date. It also supports relative dates. All parameters passed here are case sensitive. Note in case of modelled query, filtration with property other query properties is not supported. Example: E.g. Query which needs to fetch all the order of customer &quot;cust1&quot; and query takes the customer ID as input, use the setProperty. q.setProperty(&quot;customer_id&quot;, &quot;cust1&quot;); Or q.[customer_id] = &quot;cust1&quot;;</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInst.setProperty(&quot;customer_id&quot;, &quot;cust1&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let propVal = queryRuleInst.getProperty(&quot;customer_id&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(propVal) // cust1</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setresults">setResults<a href="#setresults" class="hash-link" aria-label="Direct link to setResults" title="Direct link to setResults" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setResults(resultSet): any[]</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>resultSet</td><td>any[]</td><td>JSON Array of query results, which should be returned by executeP</td></tr></tbody></table>
+<p><strong>Returns any[]</strong></p>
+<p>the result set itself.</p>
+<p><strong>Description</strong></p>
+<p>setResults can be used to set/override the query result in after query callback where you want to change the data before it is returned as the result of executeP. Similar to setResults</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">public async afterQueryCallback(event: EventObject): Promise&lt;void&gt; {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    let queryInstance1 = event.getObject();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    let resultSet1 = queryInstance.getResults();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> let queryInstance2 = event.query1.getQueryP(&quot;another_entity&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> await queryInstance2.executeP()</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    let resultSet2 = queryInstance2.getResult();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    // modify the resultSet</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> let newResultSet = resultSet.map((result) =&gt; {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">        return Object.assign(result, resultSet2.find(obj=&gt;obj.prop == result.prop));</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    })</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    queryInstance.setResults(newResultSet);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> let res = await queryInstance.getResults() // newResultResultSet</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setskipmap">setSkipMap<a href="#setskipmap" class="hash-link" aria-label="Direct link to setSkipMap" title="Direct link to setSkipMap" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setSkipMap(skipMap): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>skipMap</td><td>boolean</td><td>whether to skip loading from cache or not.</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p><strong>Description</strong></p>
+<p>setSkipMap method is used to set whether to skip loading entity data from cache or not. Usually when query is executed it will load the data from the server, and if data is already present in cache it will load from cache. This method is used to skip loading data from cache and load from server only. Use skipMap only when needed: for comparing data or checking for duplicates. It may impact performance in case of large data sets.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">getSkipMap for getting the current value of skipMap</li>
+<li class="">skipMap for getter and setter version of this function</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// qRule is the rule callback object and does not execute the query itself.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// executeP is called on the KloQuery returned by the transaction.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">const query = await qRule.getTransaction().getQueryP(&quot;d_order&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">query.setProperty(&quot;order_id&quot;, &quot;ORD001&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result = await query.executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(result[0].short_text); // cached value, when the entity is already cached.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// In the rule callback, configure the current rule query to bypass the cache.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">qRule.setSkipMap(true);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">    // The framework executes the current rule query after the callback completes.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// To execute the query explicitly, use the KloQuery instance again:</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">query.setSkipMap(true);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">result = await query.executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(result[0].short_text); // latest committed value from the server.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="settargetsource">setTargetSource<a href="#settargetsource" class="hash-link" aria-label="Direct link to setTargetSource" title="Direct link to setTargetSource" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setTargetSource(val): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>val</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="skipdbqueryexecution">skipDBQueryExecution<a href="#skipdbqueryexecution" class="hash-link" aria-label="Direct link to skipDBQueryExecution" title="Direct link to skipDBQueryExecution" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>skipDBQueryExecution(): void</p>
+</li>
+<li class="">
+<p><strong>Returns void</strong></p>
+<p><strong>Description</strong></p>
+<p>Call this method to skip query from executing to database. This will skip executing the query and straight away goes for after query callbacks. Calling this method after query execution or in after query callback will not have any effect.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance.skipDBQueryExecution();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="skippersistance">skipPersistance<a href="#skippersistance" class="hash-link" aria-label="Direct link to skipPersistance" title="Direct link to skipPersistance" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>skipPersistance(): void</p>
+</li>
+<li class="">
+<p><strong>Returns void</strong></p>
+<p><strong>Description</strong></p>
+<p>Call this method to skip persisting changes to database. This will skip committing data change to database and straight away goes for after save callbacks. Calling this method after committing to DB or in after save callback will not have any effect.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">queryRuleInstance..skipPersistance();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="throw">throw<a href="#throw" class="hash-link" aria-label="Direct link to throw" title="Direct link to throw" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>throw(message, errorCode?, moreInfo?, subarray?, errorType?): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>message</td><td>string</td><td></td><td>The main error message describing what went wrong</td></tr><tr><td>errorCode</td><td>string</td><td>&lt;Optional&gt;</td><td>Optional error code for categorizing the error type</td></tr><tr><td>moreInfo</td><td>any</td><td>&lt;Optional&gt;</td><td>Additional context information about the error</td></tr><tr><td>subarray</td><td>KloError[]</td><td>&lt;Optional&gt;</td><td>Array of child KloError objects for nested error scenarios</td></tr><tr><td>errorType</td><td>ErrorType</td><td>&lt;Optional&gt;</td><td>Type classification of the error (e.g., validation, system, business)</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void - This method throws an error and does not return</p>
+<p><strong>Description</strong></p>
+<p>Throws a KloError with the specified message and additional information. This method creates a structured error object, logs the error message, and then throws it. Use this method to throw application-specific errors with consistent formatting and logging.</p>
+<p><strong>Throws</strong></p>
+<p>Always throws a KloError with the provided information</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">// Simple error</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.throw(&quot;Invalid user ID provided&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Error with code and context</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.throw(&quot;Database connection failed&quot;, &quot;DB001&quot;, {server: &quot;prod-db&quot;, timeout: 30});</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Complex error with nested errors</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.throw(&quot;Order processing failed&quot;, &quot;ORD001&quot;, orderData, [validationError], ErrorType.BUSINESS_ERROR);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.throw</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="trace">trace<a href="#trace" class="hash-link" aria-label="Direct link to trace" title="Direct link to trace" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>trace(...msg): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>msg</td><td>unknown[]</td><td>Variable number of messages to be logged</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void</p>
+<p><strong>Description</strong></p>
+<p>Prints trace-level log messages for detailed debugging information. Trace logs are the most detailed level of logging and are typically used during development for following code execution flow and understanding detailed behavior.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.trace(&quot;Entering method&quot;, methodName, &quot;with parameters&quot;, params);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.trace(&quot;Processing item&quot;, itemIndex, &quot;of&quot;, totalItems);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.trace</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="warn">warn<a href="#warn" class="hash-link" aria-label="Direct link to warn" title="Direct link to warn" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>warn(...msg): void</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>msg</td><td>unknown[]</td><td>Variable number of messages to be logged</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>void</p>
+<p><strong>Description</strong></p>
+<p>Prints warning log messages for potentially problematic situations. Warning logs indicate issues that are not critical but should be monitored, such as deprecated API usage, performance concerns, or recoverable errors.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.warn(&quot;Deprecated method used&quot;, methodName, &quot;consider using&quot;, newMethodName);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.warn(&quot;Performance threshold exceeded&quot;, executionTime, &quot;ms&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">kloObject.warn(&quot;Configuration missing&quot;, configKey, &quot;using default value&quot;, defaultValue);</span><br></div></code></pre></div></div>
+<p>Inherited from KloObject.warn</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getmodularobject">getModularObject<a href="#getmodularobject" class="hash-link" aria-label="Direct link to getModularObject" title="Direct link to getModularObject" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getModularObject(moduleType): KloObject</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>moduleType</td><td>ModuleType</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns KloObject</strong></p>
+<p>Inherited from KloObject.getModularObject</p>
+</li>
+</ul></div></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/Procify_Documentation/docs/Docs/API Document Link/KloQuery"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">KloQuery</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/Procify_Documentation/docs/Docs/API Document Link/KloTransaction"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">KloTransaction</div></a></nav><div class="feedback_Abhk"><strong>Was this page helpful?</strong><div class="actions_wZJ4"><button type="button" class="btn_vnCt">Yes</button><a class="btn_vnCt" href="https://github.com/Procifynow/Procify_Documentation/issues/new?title=Docs%20feedback%3A%20PROCIFY%20API%3A%20KloQueryForRule">No</a><a class="report_t8F6" href="https://github.com/Procifynow/Procify_Documentation/issues/new?title=Docs%20feedback%3A%20PROCIFY%20API%3A%20KloQueryForRule">Report an issue</a></div></div></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#classes" class="table-of-contents__link toc-highlight">Classes</a><ul><li><a href="#class-kloqueryforrule" class="table-of-contents__link toc-highlight">Class KloQueryForRule</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Documentation</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/User Guide/Developer AI/Introduction">User Guide</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Training Guide/Beginner Training Guide/Introduction">Beginner Training</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Training Guide/Developer Level 2 Training Guide/Introduction">Developer Level 2 Training</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Release Notes/7.2.379 Klobase Release Note">Release Notes</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Procify</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://www.procifynow.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">Website<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="mailto:experts@procifynow.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">experts@procifynow.com<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Developer Resources</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://github.com/Procifynow/Procify_Documentation" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub Repository<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">© 2026 Procify Innovations Pvt Ltd.</div></div></div></footer><button class="launcher_vEYT" aria-label="Open documentation assistant">💬 Ask the docs</button></div>
+</body>
+</html>

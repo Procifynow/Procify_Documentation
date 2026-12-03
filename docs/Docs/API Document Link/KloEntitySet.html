@@ -1,0 +1,2390 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-Docs/API Document Link/KloEntitySet" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">PROCIFY API: KloEntitySet | Procify Technical Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloEntitySet"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="PROCIFY API: KloEntitySet | Procify Technical Documentation"><meta data-rh="true" name="description" content="Classes"><meta data-rh="true" property="og:description" content="Classes"><link data-rh="true" rel="icon" href="/Procify_Documentation/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloEntitySet"><link data-rh="true" rel="alternate" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloEntitySet" hreflang="en"><link data-rh="true" rel="alternate" href="https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloEntitySet" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KloEntitySet","item":"https://procifynow.github.io/Procify_Documentation/docs/Docs/API Document Link/KloEntitySet"}]}</script><meta name="keywords" content="Procify, documentation, user guide, training guide, release notes"><link rel="stylesheet" href="/Procify_Documentation/assets/css/styles.776629ed.css">
+<script src="/Procify_Documentation/assets/js/runtime~main.7fb44971.js" defer="defer"></script>
+<script src="/Procify_Documentation/assets/js/main.5af12cbe.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{const a=new URLSearchParams(window.location.search).entries();for(var[t,e]of a)if(t.startsWith("docusaurus-data-")){var n=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(n,e)}}catch(t){}}(),document.documentElement.setAttribute("data-announcement-bar-initially-dismissed",function(){try{return"true"===localStorage.getItem("docusaurus.announcement.dismiss")}catch(t){}return!1}())</script><div id="__docusaurus"><link rel="preload" as="image" href="/Procify_Documentation/img/procify-logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><div class="theme-announcement-bar announcementBar_mb4j" style="background-color:#211E1D;color:rgba(255,255,255,0.78)" role="banner"><div class="announcementBarPlaceholder_vyr4"></div><div class="content_knG7 announcementBarContent_xLdY"><span class="ann-tag">New release</span> 7.2.379 is live. <a href="/Procify_Documentation/docs/Docs/Release%20Notes/7.2.379%20Klobase%20Release%20Note">Read the release notes</a></div><button type="button" aria-label="Close" class="clean-btn close closeButton_CVFx announcementBarClose_gvF7"><svg viewBox="0 0 15 15" width="14" height="14"><g stroke="currentColor" stroke-width="3.1"><path d="M.75.75l13.5 13.5M14.25.75L.75 14.25"></path></g></svg></button></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/Procify_Documentation/"><div class="navbar__logo"><img src="/Procify_Documentation/img/procify-logo.png" alt="Procify Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/Procify_Documentation/img/procify-logo.png" alt="Procify Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div></a><a class="navbar__item navbar__link nav-ico nav-ico--home" href="/Procify_Documentation/">Home</a><a class="navbar__item navbar__link nav-ico nav-ico--documentation" href="/Procify_Documentation/documentation">Documentation</a><div class="navbar__item dropdown dropdown--hoverable"><a class="navbar__link nav-ico nav-ico--faqs" aria-haspopup="true" aria-expanded="false" role="button" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Private Node/Introduction">FAQs</a><ul class="dropdown__menu"><li><a class="dropdown__link" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Private Node/Introduction">FAQs on Private Node</a></li><li><a class="dropdown__link" href="/Procify_Documentation/docs/Docs/FAQs/FAQs on Runtime/Introduction">FAQs on Runtime</a></li></ul></div></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="wrap_UG46"><button type="button" class="bell_yq7Z" aria-label="News, 5 new" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.7 21a2 2 0 0 1-3.4 0"></path></svg><span class="badge_jbgN">5</span></button></div><div class="wrap_FQj3"><button type="button" class="btn__kB_" aria-label="Send feedback" title="Send feedback"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M8.5 9.5a3.5 3.5 0 0 0 7 0"></path><path d="M9 8h.01M15 8h.01"></path></svg></button></div><div class="wrap_mblq"><button type="button" class="btn_EB8o" aria-label="Legal" aria-expanded="false" title="Legal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6"></path><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"></path><path d="M3 21h18"></path></svg></button></div><div class="wrap_kCdc"><button type="button" class="gear_hTBt" aria-label="Settings" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><div class="navbar__search searchBarContainer_NW3z" dir="ltr"><svg aria-hidden="true" class="searchIcon_T3tP" focusable="false" viewBox="0 0 16 16"><path fill="currentColor" d="M6.02945 10.20327a4.17382 4.17382 0 1 1 4.17382-4.17382 4.15609 4.15609 0 0 1-4.17382 4.17382Zm9.69195 4.2199-4.8225-4.82338A5.88021 5.88021 0 0 0 12.058 6.02856 6.00467 6.00467 0 1 0 9.59979 10.8989l4.82338 4.82338a.89729.89729 0 0 0 1.29912 0 .89749.89749 0 0 0-.00087-1.29909Z"></path></svg><input placeholder="Search" aria-label="Search" class="navbar__search-input searchInput_YFbd" value=""><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div><a href="https://github.com/Procifynow/Procify_Documentation" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link header-github-link" aria-label="GitHub repository"></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG menuWithAnnouncementBar_GW3s"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" href="/Procify_Documentation/docs/Legal/Copyright"><span class="categoryLinkLabel_W154">API Document Link</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Legal/Copyright"><span class="linkLabel_WmDU">Copyright</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Legal/Disclaimer"><span class="linkLabel_WmDU">Disclaimer</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/BOL API"><span class="linkLabel_WmDU">BOL API</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EndpointBean"><span class="linkLabel_WmDU">EndpointBean</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EnvVariables"><span class="linkLabel_WmDU">EnvVariables</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/EventContext"><span class="linkLabel_WmDU">EventContext</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloAppService"><span class="linkLabel_WmDU">KloAppService</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEntity"><span class="linkLabel_WmDU">KloEntity</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEntitySet"><span class="linkLabel_WmDU">KloEntitySet</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloEnums"><span class="linkLabel_WmDU">KloEnums</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloObject"><span class="linkLabel_WmDU">KloObject</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloQuery"><span class="linkLabel_WmDU">KloQuery</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloQueryForRule"><span class="linkLabel_WmDU">KloQueryForRule</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloTransaction"><span class="linkLabel_WmDU">KloTransaction</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/KloValueHelp"><span class="linkLabel_WmDU">KloValueHelp</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/LocalArchive"><span class="linkLabel_WmDU">LocalArchive</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/NotificationBean"><span class="linkLabel_WmDU">NotificationBean</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/Procify_Documentation/docs/Docs/API Document Link/Class EndPointBean"><span class="linkLabel_WmDU">EndPointBean</span></a></li></ul></li></ul></nav><button type="button" title="Collapse sidebar" aria-label="Collapse sidebar" class="button button--secondary button--outline collapseSidebarButton_PEFL"><svg width="20" height="20" aria-hidden="true" class="collapseSidebarButtonIcon_kv0_"><g fill="#7a7a7a"><path d="M9.992 10.023c0 .2-.062.399-.172.547l-4.996 7.492a.982.982 0 01-.828.454H1c-.55 0-1-.453-1-1 0-.2.059-.403.168-.551l4.629-6.942L.168 3.078A.939.939 0 010 2.528c0-.548.45-.997 1-.997h2.996c.352 0 .649.18.828.45L9.82 9.472c.11.148.172.347.172.55zm0 0"></path><path d="M19.98 10.023c0 .2-.058.399-.168.547l-4.996 7.492a.987.987 0 01-.828.454h-3c-.547 0-.996-.453-.996-1 0-.2.059-.403.168-.551l4.625-6.942-4.625-6.945a.939.939 0 01-.168-.55 1 1 0 01.996-.997h3c.348 0 .649.18.828.45l4.996 7.492c.11.148.168.347.168.55zm0 0"></path></g></svg></button></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/Procify_Documentation/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">API Document Link</span></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">KloEntitySet</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div><div class="theme-doc-markdown markdown"><header><h1>PROCIFY API: KloEntitySet</h1></header>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="classes">Classes<a href="#classes" class="hash-link" aria-label="Direct link to Classes" title="Direct link to Classes" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="class-kloentityset">Class KloEntitySet<a href="#class-kloentityset" class="hash-link" aria-label="Direct link to Class KloEntitySet" title="Direct link to Class KloEntitySet" translate="no">​</a></h3>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>T extends KloEntity</strong></li>
+</ul>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="constructors">Constructors<a href="#constructors" class="hash-link" aria-label="Direct link to Constructors" title="Direct link to Constructors" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="constructor">constructor<a href="#constructor" class="hash-link" aria-label="Direct link to constructor" title="Direct link to constructor" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>new KloEntitySet&lt;T&gt;(QueryInstance): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>T extends KloEntity</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>QueryInstance</td><td>KloQueryImpl</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+<p>Overrides Array&lt;T&gt;.constructor</p>
+</li>
+</ul>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="properties">Properties<a href="#properties" class="hash-link" aria-label="Direct link to Properties" title="Direct link to Properties" translate="no">​</a></h5>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>[unscopables]</td><td>@@@</td><td></td><td>Is an object whose properties have the value &#x27;true&#x27; when they will be absent when used in a &#x27;with&#x27; statement.</td></tr><tr><td>isLast</td><td>boolean</td><td>&lt;Optional&gt;</td><td>@@@</td></tr><tr><td>length</td><td>number</td><td></td><td>Gets or sets the length of the array. This is a number one higher than the highest index in the array.</td></tr><tr><td>q</td><td>KloQueryImpl</td><td></td><td>@@@</td></tr><tr><td>requestId</td><td>string</td><td>&lt;Optional&gt;</td><td>@@@</td></tr><tr><td>[species]</td><td>ArrayConstructor</td><td></td><td>@@@</td></tr></tbody></table>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="accessors">Accessors<a href="#accessors" class="hash-link" aria-label="Direct link to Accessors" title="Direct link to Accessors" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="isdirty">isDirty<a href="#isdirty" class="hash-link" aria-label="Direct link to isDirty" title="Direct link to isDirty" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get isDirty(): boolean</p>
+</li>
+<li class="">
+<p><strong>Returns boolean</strong></p>
+<p>true if dirty else false.</p>
+<p><strong>Description</strong></p>
+<p>Can be used to check if the entity set is dirty or not. The entity set would be dirty if any of the entity in the set is dirty.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let isDirty = entityset.isDirty;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">if(isDirty)</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     console.log(&quot;Entity is in Dirty State&quot;)</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="isentityset">isEntitySet<a href="#isentityset" class="hash-link" aria-label="Direct link to isEntitySet" title="Direct link to isEntitySet" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get isEntitySet(): boolean</p>
+</li>
+<li class="">
+<p><strong>Returns boolean</strong></p>
+<p>true</p>
+<p><strong>Description</strong></p>
+<p>This getter can be used to check whether the object is an entitySet or not.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">if(entityset.isEntitySet) // Checking if the object is entity set</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">await entityset.newEntityP(0, {key: “value“}) // If entity set, calling entiyset API.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="txn">txn<a href="#txn" class="hash-link" aria-label="Direct link to txn" title="Direct link to txn" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>get txn(): KloTransaction</p>
+</li>
+<li class="">
+<p><strong>Returns KloTransaction</strong></p>
+<p>KloTransaction instance associated with entity set</p>
+<p><strong>Description</strong></p>
+<p>returns the KloTransaction associated with entity set</p>
+<p><strong>See</strong></p>
+<p>KloTransaction</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let txn = entitySet.txn;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">txn.isDirty();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h5 class="anchor anchorTargetStickyNavbar_Vzrq" id="methods">Methods<a href="#methods" class="hash-link" aria-label="Direct link to Methods" title="Direct link to Methods" translate="no">​</a></h5>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="iterator">[iterator]<a href="#iterator" class="hash-link" aria-label="Direct link to [iterator]" title="Direct link to [iterator]" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>[iterator](): IterableIterator&lt;T&gt;</p>
+</li>
+<li class="">
+<p>Iterator</p>
+<p><strong>Returns IterableIterator&lt;T&gt;</strong></p>
+<p>Inherited from Array.[iterator]</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="addtomap">addToMap<a href="#addtomap" class="hash-link" aria-label="Direct link to addToMap" title="Direct link to addToMap" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>addToMap(keys, map?, separator?, replaceOriginal?): {}</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td>keys</td><td>string[]</td><td></td><td>names of the entity properties to construct the property name. values of these property is used for making the key.</td></tr><tr><td>map</td><td>{}</td><td>{}</td><td>object in which properties need to be added if not provided it will create an empty object.</td></tr><tr><td>separator</td><td>string</td><td>&quot;&quot;</td><td>in case of multiple keys if any separator required in the keys.</td></tr><tr><td>replaceOriginal</td><td>boolean</td><td>false</td><td>if key already present in object then replace the content or keep original.</td></tr></tbody></table>
+<p><strong>Returns {}</strong></p>
+<p>returns the object which was provided other wise new one.</p>
+<p><strong>Description</strong></p>
+<p>construct the map(object with property). each item in entity set becomes property. and item becomes content.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let map = entityset.addToMap([&quot;id&quot;, &quot;desc&quot;], {}, &quot;@@&quot;, false);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(map) // {M10203011@@Testgv: t, M100100301@@test123456: t, M10051817@@DSDSDHello: t, M10051814@@JJJHello: t, M10051811@@banana: t, …}</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="applyfilterfields">applyFilterFields<a href="#applyfilterfields" class="hash-link" aria-label="Direct link to applyFilterFields" title="Direct link to applyFilterFields" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>applyFilterFields(propertiesArray): Promise&lt;KloEntitySet&lt;T&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>propertiesArray</td><td>string[]</td><td>list of properties to be considered for fuzzy search.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntitySet&lt;T&gt;&gt;</strong></p>
+<p>the query instance.</p>
+<p><strong>Description</strong></p>
+<p>applyFilerFileds allows users to specify the list columns that should be considered while a fuzzy search. This method is similar to KloQuery#applyFilterFields but it is applicable on the entity set.</p>
+<p><strong>See</strong></p>
+<p>applyFilterP for applying the filter.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let filteredES = await entityset.applyFilterFields([&quot;order_id&quot;]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result = await entityset.applyFilterP(&quot;ORD001&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// The above code will do a fuzzy search on order_id property for value ORD001.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="applyfilterp">applyFilterP<a href="#applyfilterp" class="hash-link" aria-label="Direct link to applyFilterP" title="Direct link to applyFilterP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>applyFilterP(SearchString): Promise&lt;KloEntitySet&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>SearchString</td><td>string</td><td>the string to be applied for fuzzy search.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntitySet&lt;KloEntity&gt;&gt;</strong></p>
+<p>the query result entity set</p>
+<p><strong>Description</strong></p>
+<p>this method can be used to filter the fuzzy fields with the search string. Similar to KloQuery#applyFilterP but it is applicable on the entity set.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let filteredES = await entityset.applyFilterFields([&quot;order_id&quot;]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result = await entityset.applyFilterP(&quot;ORD001&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// The above code will do a fuzzy search on short_text properties for value ORD001.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// result will contain data like ORD001, ORD0010, BORD001, etc.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="applysortp">applySortP<a href="#applysortp" class="hash-link" aria-label="Direct link to applySortP" title="Direct link to applySortP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>applySortP(orderby): Promise&lt;KloEntitySet&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>orderby</td><td>IOrderBy[]</td><td>: Array of IOrderBy objects, sorting sequence. *</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntitySet&lt;KloEntity&gt;&gt;</strong></p>
+<p>: returns the query result entity set. *</p>
+<p><strong>Description</strong></p>
+<p>applySortP is used to sort the query results.</p>
+<ul>
+<li class="">This method is similar to KloQuery#applySortP but it is applicable on the entity set.</li>
+<li class=""></li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">console.log(entityset[0].price) // 500</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">   *          let sortedES = await entityset.applySortP([{entityPropertyName: &quot;prop1&quot;,sort_type: QueryOrderType.ASCENDING}]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">              console.log(entityset[0].price) // 100 (logs changed value after sorting)</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">              let sortedES = await entityset.applySortP([{entityPropertyName: &quot;prop1&quot;,sort_type: QueryOrderType.DECENDING}]);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">              console.log(entityset[0].price) // 800 (logs changed value after sorting)</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="at">at<a href="#at" class="hash-link" aria-label="Direct link to at" title="Direct link to at" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>at(index): T</p>
+</li>
+<li class="">
+<p>Takes an integer value and returns the item at that index, allowing for positive and negative integers. Negative integers count back from the last item in the array.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>index</td><td>number</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns T</strong></p>
+<p>Inherited from Array.at</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="clone">clone<a href="#clone" class="hash-link" aria-label="Direct link to clone" title="Direct link to clone" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>clone(): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="concat">concat<a href="#concat" class="hash-link" aria-label="Direct link to concat" title="Direct link to concat" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>concat(...items): T[]</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>items</td><td>ConcatArray&lt;T&gt;[]</td><td>Additional arrays and/or items to add to the end of the array.</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p><strong>Description</strong></p>
+<p>Combines two or more arrays. This method returns a new array without modifying any existing arrays.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let concatinatedData = entityset.concat(someOtherEntitySet);</span><br></div></code></pre></div></div>
+<p>Overrides Array.concat</p>
+</li>
+<li class="">
+<p>concat(...items): T[]</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>items</td><td>(T | ConcatArray&lt;T&gt;)[]</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p>Overrides Array.concat</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="copywithin">copyWithin<a href="#copywithin" class="hash-link" aria-label="Direct link to copyWithin" title="Direct link to copyWithin" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>copyWithin(target, start, end?): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p>Returns the this object after copying a section of the array identified by start and end to the same array starting at position target</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>target</td><td>number</td><td></td><td>If target is negative, it is treated as length+target where length is the length of the array.</td></tr><tr><td>start</td><td>number</td><td></td><td>If start is negative, it is treated as length+start. If end is negative, it is treated as length+end.</td></tr><tr><td>end</td><td>number</td><td>&lt;Optional&gt;</td><td>If not specified, length of the this object is used as its default value.</td></tr></tbody></table>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+<p>Inherited from Array.copyWithin</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="entries">entries<a href="#entries" class="hash-link" aria-label="Direct link to entries" title="Direct link to entries" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>entries(): IterableIterator&lt;[: number, : T]&gt;</p>
+</li>
+<li class="">
+<p>Returns an iterable of key, value pairs for every entry in the array</p>
+<p><strong>Returns IterableIterator&lt;[: number, : T]&gt;</strong></p>
+<p>Inherited from Array.entries</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="every">every<a href="#every" class="hash-link" aria-label="Direct link to every" title="Direct link to every" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>every&lt;S&gt;(predicate, thisArg?): this is S[]</p>
+</li>
+<li class="">
+<p>Determines whether all the members of an array satisfy the specified test.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>S extends KloEntity</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, array) =&gt; value is S)</td><td></td><td>A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns this is S[]</strong></p>
+<p>Inherited from Array.every</p>
+</li>
+<li class="">
+<p>every(predicate, thisArg?): boolean</p>
+</li>
+<li class="">
+<p>Determines whether all the members of an array satisfy the specified test.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, array) =&gt; unknown)</td><td></td><td>A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns boolean</strong></p>
+<p>Inherited from Array.every</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="fetch">fetch<a href="#fetch" class="hash-link" aria-label="Direct link to fetch" title="Direct link to fetch" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>fetch(): Promise&lt;KloEntitySet&lt;T&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;KloEntitySet&lt;T&gt;&gt;</strong></p>
+<p>Promise that resolves to the fully loaded entity set instance</p>
+<p><strong>Description</strong></p>
+<p>Waits for the entity set data to be completely loaded from the database. When relation data is accessed, the entity set instance is returned immediately and data is loaded asynchronously. Use this method to wait until the loading process is complete before proceeding.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let relationEntities = entity.order_items; // Gets entity set immediately</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let loadedEntitySet = await relationEntities.fetch(); // Waits for data to load</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(&quot;Loaded items count:&quot;, loadedEntitySet.length);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Using with forEach</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let items = await entity.order_items.fetch();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">items.forEach(item =&gt; console.log(&quot;Item:&quot;, item.item_name));</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="fill">fill<a href="#fill" class="hash-link" aria-label="Direct link to fill" title="Direct link to fill" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>fill(value, start?, end?): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p>Changes all array elements from <code>start</code> to <code>end</code> index to a static <code>value</code> and returns the modified array</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>value</td><td>T</td><td></td><td>value to fill array section with</td></tr><tr><td>start</td><td>number</td><td>&lt;Optional&gt;</td><td>index to start filling the array at. If start is negative, it is treated as length+start where length is the length of the array.</td></tr><tr><td>end</td><td>number</td><td>&lt;Optional&gt;</td><td>index to stop filling the array at. If end is negative, it is treated as length+end.</td></tr></tbody></table>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+<p>Inherited from Array.fill</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="filter">filter<a href="#filter" class="hash-link" aria-label="Direct link to filter" title="Direct link to filter" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>filter&lt;S&gt;(predicate, thisArg?): S[]</p>
+</li>
+<li class="">
+<p>Returns the elements of an array that meet the condition specified in a callback function.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>S extends KloEntity</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, array) =&gt; value is S)</td><td></td><td>A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns S[]</strong></p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let someObj = {};</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">           let filteredES = entityset.filter((value, index , array)=&gt;{someObj[index]=value}, entityset);</span><br></div></code></pre></div></div>
+<p>Overrides Array.filter</p>
+</li>
+<li class="">
+<p>filter(predicate, thisArg?): T[]</p>
+</li>
+<li class="">
+<p>Returns the elements of an array that meet the condition specified in a callback function.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, array) =&gt; unknown)</td><td></td><td>A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let someObj = {};</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">           let filteredES = entityset.filter((value, index , array)=&gt;{someObj[index]=value}, entityset);</span><br></div></code></pre></div></div>
+<p>Overrides Array.filter</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="find">find<a href="#find" class="hash-link" aria-label="Direct link to find" title="Direct link to find" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>find&lt;S&gt;(predicate, thisArg?): S</p>
+</li>
+<li class="">
+<p>Returns the value of the first element in the array where predicate is true, and undefined otherwise.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>S extends KloEntity</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, obj) =&gt; value is S)</td><td></td><td>find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, find immediately returns that element value. Otherwise, find returns undefined.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>If provided, it will be used as the this value for each invocation of predicate. If it is not provided, undefined is used instead.</td></tr></tbody></table>
+<p><strong>Returns S</strong></p>
+<p>Inherited from Array.find</p>
+</li>
+<li class="">
+<p>find(predicate, thisArg?): T</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, obj) =&gt; unknown)</td><td></td><td>@@@</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns T</strong></p>
+<p>Inherited from Array.find</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="findindex">findIndex<a href="#findindex" class="hash-link" aria-label="Direct link to findIndex" title="Direct link to findIndex" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>findIndex(predicate, thisArg?): number</p>
+</li>
+<li class="">
+<p>Returns the index of the first element in the array where predicate is true, and -1 otherwise.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, obj) =&gt; unknown)</td><td></td><td>find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, findIndex immediately returns that element index. Otherwise, findIndex returns -1.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>If provided, it will be used as the this value for each invocation of predicate. If it is not provided, undefined is used instead.</td></tr></tbody></table>
+<p><strong>Returns number</strong></p>
+<p>Inherited from Array.findIndex</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="flat">flat<a href="#flat" class="hash-link" aria-label="Direct link to flat" title="Direct link to flat" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>flat&lt;A, D&gt;(this, depth?): FlatArray&lt;A, D&gt;[]</p>
+</li>
+<li class="">
+<p>Returns a new array with all sub-array elements concatenated into it recursively up to the specified depth.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class="">
+<p><strong>A</strong></p>
+</li>
+<li class="">
+<p><strong>D extends number = 1</strong></p>
+</li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>this</td><td>A</td><td></td><td>@@@</td></tr><tr><td>depth</td><td>D</td><td>&lt;Optional&gt;</td><td>The maximum recursion depth</td></tr></tbody></table>
+<p><strong>Returns FlatArray&lt;A, D&gt;[]</strong></p>
+<p>Inherited from Array.flat</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="flatmap">flatMap<a href="#flatmap" class="hash-link" aria-label="Direct link to flatMap" title="Direct link to flatMap" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>flatMap&lt;U, This&gt;(callback, thisArg?): U[]</p>
+</li>
+<li class="">
+<p>Calls a defined callback function on each element of an array. Then, flattens the result into a new array. This is identical to a map followed by flat with depth 1.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class="">
+<p><strong>U</strong></p>
+</li>
+<li class="">
+<p><strong>This = undefined</strong></p>
+</li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>callback</td><td>((this, value, index, array) =&gt; U | readonly U[])</td><td></td><td>A function that accepts up to three arguments. The flatMap method calls the callback function one time for each element in the array.</td></tr><tr><td>thisArg</td><td>This</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the callback function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns U[]</strong></p>
+<p>Inherited from Array.flatMap</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="foreach">forEach<a href="#foreach" class="hash-link" aria-label="Direct link to forEach" title="Direct link to forEach" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>forEach(callbackfn, thisArg?): void</p>
+</li>
+<li class="">
+<p>Performs the specified action for each element in an array.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>callbackfn</td><td>((value, index, array) =&gt; void)</td><td></td><td>A function that accepts up to three arguments. forEach calls the callbackfn function one time for each element in the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+<p>Inherited from Array.forEach</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getobjecttype">getObjectType<a href="#getobjecttype" class="hash-link" aria-label="Direct link to getObjectType" title="Direct link to getObjectType" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getObjectType(): string | string[]</p>
+</li>
+<li class="">
+<p><strong>Returns string | string[]</strong></p>
+<p>object types that is set using setObjectGroup or setObjectType method. This will return undefined if no object group is set. This will affect the filter condition of query result.</p>
+<p><strong>Description</strong></p>
+<p>gets the object types set for this query using the setObjectGroup or setObjectType.</p>
+<p><strong>See</strong></p>
+<p>setObjectGroup for setting the object group for query filter.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">es.setObjectGroup(&quot;103&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let obj = es.getObjectType();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(obj);// prints all the object types of object group 103 in array</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getquery">getQuery<a href="#getquery" class="hash-link" aria-label="Direct link to getQuery" title="Direct link to getQuery" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getQuery(): KloQuery&lt;KloEntity&gt; | KloQueryImpl</p>
+</li>
+<li class="">
+<p><strong>Returns KloQuery&lt;KloEntity&gt; | KloQueryImpl</strong></p>
+<p>the query associated with this entity set.</p>
+<p><strong>Description</strong></p>
+<p>This method can be used to get the query associated with the entity set.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let query = entityset.getQuery();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getqueryp">getQueryP<a href="#getqueryp" class="hash-link" aria-label="Direct link to getQueryP" title="Direct link to getQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getQueryP(queryid): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td>query Name or entity name as string.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+<p>KloQuery instance.</p>
+<p><strong>Description</strong></p>
+<p>To get the query instance of given query name, call getQueryP method. Entity can also be used as a query without query modeling. Use entity name as Query name. Fetches data from a single or multiple entities within the same BO.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let query = await entityset.getQueryP(&quot;queryid&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result= await query.executeP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getrelationdata">getRelationData<a href="#getrelationdata" class="hash-link" aria-label="Direct link to getRelationData" title="Direct link to getRelationData" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getRelationData(parentProxy, relationName): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>parentProxy</td><td>KloEntity</td><td>@@@</td></tr><tr><td>relationName</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="getsharedqueryp">getSharedQueryP<a href="#getsharedqueryp" class="hash-link" aria-label="Direct link to getSharedQueryP" title="Direct link to getSharedQueryP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getSharedQueryP(queryid): Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>queryid</td><td>string</td><td>query Name or entity name as string for shared flavor.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloQuery&lt;KloEntity&gt;&gt;</strong></p>
+<p>KloQuery instance.</p>
+<p><strong>Description</strong></p>
+<p>To get the query instance of given query in shared flavor, call getSharedQueryP method. Entity can also be used as a query without query modeling. Use entity name as Query name. Fetches data from a single or multiple entities within the same BO.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let query = await entityset.getSharedQueryP(&quot;queryid&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result= await query.executeP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="gettransaction">getTransaction<a href="#gettransaction" class="hash-link" aria-label="Direct link to getTransaction" title="Direct link to getTransaction" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>getTransaction(): KloTransaction</p>
+</li>
+<li class="">
+<p><strong>Returns KloTransaction</strong></p>
+<p>KloTransaction instance associated with entity set</p>
+<p><strong>Description</strong></p>
+<p>returns the KloTransaction associated with entity set</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">KloTransaction</li>
+<li class="">txn for a shorthand getter for this function.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let txn = entitySet.getTransaction();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">txn.isDirty();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="gr">gr<a href="#gr" class="hash-link" aria-label="Direct link to gr" title="Direct link to gr" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>gr(parentProxy, relationName): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>parentProxy</td><td>KloEntity</td><td>@@@</td></tr><tr><td>relationName</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="grz2o">grz2o<a href="#grz2o" class="hash-link" aria-label="Direct link to grz2o" title="Direct link to grz2o" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>grz2o(parentProxy, relationName): any</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>parentProxy</td><td>KloEntity</td><td>@@@</td></tr><tr><td>relationName</td><td>string</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns any</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="includes">includes<a href="#includes" class="hash-link" aria-label="Direct link to includes" title="Direct link to includes" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>includes(searchElement, fromIndex?): boolean</p>
+</li>
+<li class="">
+<p>Determines whether an array includes a certain element, returning true or false as appropriate.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>searchElement</td><td>T</td><td></td><td>The element to search for.</td></tr><tr><td>fromIndex</td><td>number</td><td>&lt;Optional&gt;</td><td>The position in this array at which to begin searching for searchElement.</td></tr></tbody></table>
+<p><strong>Returns boolean</strong></p>
+<p>Inherited from Array.includes</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="indexof">indexOf<a href="#indexof" class="hash-link" aria-label="Direct link to indexOf" title="Direct link to indexOf" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>indexOf(searchElement, fromIndex?): number</p>
+</li>
+<li class="">
+<p>Returns the index of the first occurrence of a value in an array, or -1 if it is not present.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>searchElement</td><td>T</td><td></td><td>The value to locate in the array.</td></tr><tr><td>fromIndex</td><td>number</td><td>&lt;Optional&gt;</td><td>The array index at which to begin the search. If fromIndex is omitted, the search starts at index 0.</td></tr></tbody></table>
+<p><strong>Returns number</strong></p>
+<p>Inherited from Array.indexOf</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="initq">initQ<a href="#initq" class="hash-link" aria-label="Direct link to initQ" title="Direct link to initQ" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>initQ(): Promise&lt;unknown&gt;</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Returns Promise&lt;unknown&gt;</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="join">join<a href="#join" class="hash-link" aria-label="Direct link to join" title="Direct link to join" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>join(separator?): string</p>
+</li>
+<li class="">
+<p>Adds all the elements of an array into a string, separated by the specified separator string.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>separator</td><td>string</td><td>&lt;Optional&gt;</td><td>A string used to separate one element of the array from the next in the resulting string. If omitted, the array elements are separated with a comma.</td></tr></tbody></table>
+<p><strong>Returns string</strong></p>
+<p>Inherited from Array.join</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="keys">keys<a href="#keys" class="hash-link" aria-label="Direct link to keys" title="Direct link to keys" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>keys(): IterableIterator&lt;number&gt;</p>
+</li>
+<li class="">
+<p>Returns an iterable of keys in the array</p>
+<p><strong>Returns IterableIterator&lt;number&gt;</strong></p>
+<p>Inherited from Array.keys</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="lastindexof">lastIndexOf<a href="#lastindexof" class="hash-link" aria-label="Direct link to lastIndexOf" title="Direct link to lastIndexOf" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>lastIndexOf(searchElement, fromIndex?): number</p>
+</li>
+<li class="">
+<p>Returns the index of the last occurrence of a specified value in an array, or -1 if it is not present.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>searchElement</td><td>T</td><td></td><td>The value to locate in the array.</td></tr><tr><td>fromIndex</td><td>number</td><td>&lt;Optional&gt;</td><td>The array index at which to begin searching backward. If fromIndex is omitted, the search starts at the last index in the array.</td></tr></tbody></table>
+<p><strong>Returns number</strong></p>
+<p>Inherited from Array.lastIndexOf</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="localfilter">localfilter<a href="#localfilter" class="hash-link" aria-label="Direct link to localfilter" title="Direct link to localfilter" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>localfilter&lt;S&gt;(predicate, thisArg?): S[]</p>
+</li>
+<li class="">
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>S extends KloEntity</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, array) =&gt; value is S)</td><td></td><td>A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns S[]</strong></p>
+<p>filtered KloEntitySet instance.</p>
+<p><strong>Description</strong></p>
+<p>Returns the elements of an array that meet the condition specified in a callback function. All methods of kloEntitySet can be used on the returned. when newEntityP is called, it will add on the called entity set. When deleteP for entity is called it will be removed from the original and all filtered entity set.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let someObj = {};</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">           let filteredES = entityset.filter((value, index , array)=&gt;{someObj[index]=value}, entityset);</span><br></div></code></pre></div></div>
+</li>
+<li class="">
+<p>localfilter(predicate, thisArg?): T[]</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, array) =&gt; unknown)</td><td></td><td>A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p>filtered KloEntitySet instance.</p>
+<p><strong>Description</strong></p>
+<p>Returns the elements of an array that meet the condition specified in a callback function. All methods of kloEntitySet can be used on the returned. when newEntityP is called, it will add on the called entity set. When deleteP for entity is called it will be removed from the original and all filtered entity set.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let someObj = {};</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">           let filteredES = entityset.filter((value, index , array)=&gt;{someObj[index]=value}, entityset);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="map">map<a href="#map" class="hash-link" aria-label="Direct link to map" title="Direct link to map" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>map&lt;U&gt;(callbackfn, thisArg?): U[]</p>
+</li>
+<li class="">
+<p>Calls a defined callback function on each element of an array, and returns an array that contains the results.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>U</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>callbackfn</td><td>((value, index, array) =&gt; U)</td><td></td><td>A function that accepts up to three arguments. The map method calls the callbackfn function one time for each element in the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns U[]</strong></p>
+<p>Inherited from Array.map</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="newentityp">newEntityP<a href="#newentityp" class="hash-link" aria-label="Direct link to newEntityP" title="Direct link to newEntityP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>newEntityP(insertAt?, entityJson?, deepClone?, mappingRule?): Promise&lt;T&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>insertAt</td><td>number</td><td>0</td><td></td><td>at what index newly created entity should be added in the KloEntitySet. By default it adds in the 0th index. For inserting at last provide -1. If the number is greater than array length, the item is inserted at last.</td></tr><tr><td>entityJson</td><td>{}</td><td>{}</td><td></td><td>valid JSON Representation of Entity or Entity object itself. Object representation can be partial. When JSON / Entity is provided, the property value is looked up, if the property exists, it is copied. Primary key with ID series is ignored. If a non root entity is created, primary keys of parent entity should be provided in the JSON itself. If object belonging to different entity is provided, copying one property with another property can be achieved with mappingRule parameter. All the fields marked internal ID series are populated. All the fields with default values are populated with default values.</td></tr><tr><td>deepClone</td><td>boolean</td><td></td><td>&lt;Optional&gt;</td><td>whether to copy the relation data of the entity recursively. Entity can have relation to other entities who can have relation with more entities and so on. Thus, when a KloEntity object is provided as entityJson param, it will recursively load all the relations and create in the new entity object. JSON as entityJSON is also supported with deepClone as long as the properties and relations are properly provided.</td></tr><tr><td>mappingRule</td><td>string[]</td><td></td><td>&lt;Optional&gt;</td><td>mappingRule is an optional property which can be used for mapping property and relations of a different JSON or entity object. check MappingRules for more information on mapping rules.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;T&gt;</strong></p>
+<p>newly created entity object</p>
+<p><strong>Description</strong></p>
+<p>This method creates a new entity object for the specified entity name, and returns the newly created entity object KloEntity. Users can specify the properties data while creating the object. If it is a new child entity it is mandatory to supply the parent entity primary keys. onAfterCreate method of the will be called at the end of newEntityP function execution.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">upsertEntityP for updating if data is already present or create if not.</li>
+<li class="">KloTransaction.newEntityP for creating entity with KloTransaction API.</li>
+</ul>
+<p><strong>Throws</strong></p>
+<p>KloError instance.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let ent_1 = await es.newEntityP(&quot;d_no_hdr&quot;); // newly entity object is created for d_no_hdr entity.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">ent_1.short_text = &quot;newEntityP API demo&quot;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_2 = await es.newEntityP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;newEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for entitySet.newEntityP API demo.&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}); // short_text and description is provided in the entityJson object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_3 = await es.newEntityP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;newEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for entitySet.newEntityP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> item: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}, true ) // deep clone is provided as true, this will copy the value for entity object of d_no_hdr and also creates entity in item relation with values provided.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// 2nd parameter entityJson can be both JSON object and entity object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_4 = await es.newEntityP(&quot;d_no_work_order&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_description: &quot;newEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for entitySet.newEntityP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> orders: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> true, // deep clone</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> [ // mapping rule</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;short_description:short_text&quot;, // short_description will be copied form short_text</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item:orders&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item/count:orders/nos&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="pop">pop<a href="#pop" class="hash-link" aria-label="Direct link to pop" title="Direct link to pop" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>pop(): T</p>
+</li>
+<li class="">
+<p>Removes the last element from an array and returns it. If the array is empty, undefined is returned and the array is not modified.</p>
+<p><strong>Returns T</strong></p>
+<p>Inherited from Array.pop</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="push">push<a href="#push" class="hash-link" aria-label="Direct link to push" title="Direct link to push" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>push(...items): number</p>
+</li>
+<li class="">
+<p>Appends new elements to the end of an array, and returns the new length of the array.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>items</td><td>T[]</td><td>New elements to add to the array.</td></tr></tbody></table>
+<p><strong>Returns number</strong></p>
+<p>Inherited from Array.push</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="reduce">reduce<a href="#reduce" class="hash-link" aria-label="Direct link to reduce" title="Direct link to reduce" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>reduce(callbackfn): T</p>
+</li>
+<li class="">
+<p>Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>callbackfn</td><td>((previousValue, currentValue, currentIndex, array) =&gt; T)</td><td>A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array.</td></tr></tbody></table>
+<p><strong>Returns T</strong></p>
+<p>Inherited from Array.reduce</p>
+</li>
+<li class="">
+<p>reduce(callbackfn, initialValue): T</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>callbackfn</td><td>((previousValue, currentValue, currentIndex, array) =&gt; T)</td><td>@@@</td></tr><tr><td>initialValue</td><td>T</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns T</strong></p>
+<p>Inherited from Array.reduce</p>
+</li>
+<li class="">
+<p>reduce&lt;U&gt;(callbackfn, initialValue): U</p>
+</li>
+<li class="">
+<p>Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>U</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>callbackfn</td><td>((previousValue, currentValue, currentIndex, array) =&gt; U)</td><td>A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array.</td></tr><tr><td>initialValue</td><td>U</td><td>If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.</td></tr></tbody></table>
+<p><strong>Returns U</strong></p>
+<p>Inherited from Array.reduce</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="reduceright">reduceRight<a href="#reduceright" class="hash-link" aria-label="Direct link to reduceRight" title="Direct link to reduceRight" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>reduceRight(callbackfn): T</p>
+</li>
+<li class="">
+<p>Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>callbackfn</td><td>((previousValue, currentValue, currentIndex, array) =&gt; T)</td><td>A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array.</td></tr></tbody></table>
+<p><strong>Returns T</strong></p>
+<p>Inherited from Array.reduceRight</p>
+</li>
+<li class="">
+<p>reduceRight(callbackfn, initialValue): T</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>callbackfn</td><td>((previousValue, currentValue, currentIndex, array) =&gt; T)</td><td>@@@</td></tr><tr><td>initialValue</td><td>T</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns T</strong></p>
+<p>Inherited from Array.reduceRight</p>
+</li>
+<li class="">
+<p>reduceRight&lt;U&gt;(callbackfn, initialValue): U</p>
+</li>
+<li class="">
+<p>Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>U</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>callbackfn</td><td>((previousValue, currentValue, currentIndex, array) =&gt; U)</td><td>A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array.</td></tr><tr><td>initialValue</td><td>U</td><td>If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.</td></tr></tbody></table>
+<p><strong>Returns U</strong></p>
+<p>Inherited from Array.reduceRight</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="refreshp">refreshP<a href="#refreshp" class="hash-link" aria-label="Direct link to refreshP" title="Direct link to refreshP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>refreshP(deepRefresh?, forceState?): Promise&lt;KloEntitySet&lt;KloEntity&gt;&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td>deepRefresh</td><td>boolean</td><td>false</td><td>boolean value for deep refresh or customized refresh for the relations.</td></tr><tr><td>forceState</td><td>boolean</td><td>false</td><td>forceState is used with deep true, if true refreshes the relations even if no entity in the entity set is dirty. default is false</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntitySet&lt;KloEntity&gt;&gt;</strong></p>
+<p>the result entity set</p>
+<p><strong>Description</strong></p>
+<ul>
+<li class="">Resets the entityset back to the original state. Pulls the updated data from the server discarding all the other changes. This method is similar to KloQuery#refreshP but it is applicable on the entity set.</li>
+</ul>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">console.log(entityset[0].employee_id) //EMP001</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">entityset[0].employee_id=&quot;EMP002&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(entityset[0].employee_id) //EMP002</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">await entityset.refreshP(true);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(entityset[0].employee_id) //EMP001</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">await entityset.refreshP(true,true); //refreshes the relations even if no entity in the entity set is dirty</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="removeproxy">removeProxy<a href="#removeproxy" class="hash-link" aria-label="Direct link to removeProxy" title="Direct link to removeProxy" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>removeProxy(p): void</p>
+</li>
+<li class="">
+<p>FW Internal</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>p</td><td>T</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns void</strong></p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="repairexpandall">repairExpandAll<a href="#repairexpandall" class="hash-link" aria-label="Direct link to repairExpandAll" title="Direct link to repairExpandAll" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>repairExpandAll(): Promise&lt;void&gt;</p>
+</li>
+<li class="">
+<p><strong>Returns Promise&lt;void&gt;</strong></p>
+<p><strong>Description</strong></p>
+<p>Repairs the expand all functionality for relation entity sets. This is a wrapper function that ensures proper query repair when dealing with expandAll operations on relation entity sets that may have missing query relations.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">await entitySet.repairExpandAll();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Now the entity set is properly prepared for expandAll operations</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">@private</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="reverse">reverse<a href="#reverse" class="hash-link" aria-label="Direct link to reverse" title="Direct link to reverse" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>reverse(): T[]</p>
+</li>
+<li class="">
+<p>Reverses the elements in an array in place. This method mutates the array and returns a reference to the same array.</p>
+<p><strong>Returns T[]</strong></p>
+<p>Inherited from Array.reverse</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setobjectgroup">setObjectGroup<a href="#setobjectgroup" class="hash-link" aria-label="Direct link to setObjectGroup" title="Direct link to setObjectGroup" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setObjectGroup(object_grp): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>object_grp</td><td>string</td><td>the object group to be filtering result.</td></tr></tbody></table>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+<p>the entity set instance itself for chained function calling.</p>
+<p><strong>Description</strong></p>
+<p>sets the object group for the query. This will be used for filtering the query results, when the query is executed. This will also be used for filtering result set of s_object_type and s_status value help. When object group is provided entries with s_object_type in all the object types of the object group will be the filter condition for the query.</p>
+<p><strong>See</strong></p>
+<p>getObjectGroup for getting the object types previously set using setObjectGroup or setObjectType.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">entityset.setObjectGroup(&quot;103&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result = await entityset.getQuery().executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// Since setObjectGroup returns the query instance itself. we can call executeP link this too.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let result = await entityset.setObjectGroup(&quot;103&quot;).getQuery().executeP();</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="setobjecttype">setObjectType<a href="#setobjecttype" class="hash-link" aria-label="Direct link to setObjectType" title="Direct link to setObjectType" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>setObjectType(objectType): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>objectType</td><td>string | string[]</td><td>object type or list of object types to be set for the query.</td></tr></tbody></table>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+<p>the entity set instance itself for chained function calling.</p>
+<p><strong>Description</strong></p>
+<p>sets the object type filter for the query instance. Object type or list of object types can be provided. The query result will be filtered based on the provided object type(s).</p>
+<p><strong>See</strong></p>
+<p>setObjectGroup for setting the object group for query filter.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">es.setObjectType(&quot;M01&quot;);</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let objectType = es.getObjectType();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">console.log(objectType);// prints &quot;M01&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let es = await es.getQuery().executeP();</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">es.map(a=&gt;a.s_object_type); // prints &quot;M01&quot; for all the records.</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="shift">shift<a href="#shift" class="hash-link" aria-label="Direct link to shift" title="Direct link to shift" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>shift(): T</p>
+</li>
+<li class="">
+<p>Removes the first element from an array and returns it. If the array is empty, undefined is returned and the array is not modified.</p>
+<p><strong>Returns T</strong></p>
+<p>Inherited from Array.shift</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="slice">slice<a href="#slice" class="hash-link" aria-label="Direct link to slice" title="Direct link to slice" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>slice(start?, end?): T[]</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>start</td><td>number</td><td>&lt;Optional&gt;</td><td>The beginning index of the specified portion of the array. If start is undefined, then the slice begins at index 0.</td></tr><tr><td>end</td><td>number</td><td>&lt;Optional&gt;</td><td>The end index of the specified portion of the array. This is exclusive of the element at the index &#x27;end&#x27;. If end is undefined, then the slice extends to the end of the array.</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p><strong>Description</strong></p>
+<p>Returns a copy of a section of an array. For both start and end, a negative index can be used to indicate an offset from the end of the array. For example, -2 refers to the second to last element of the array.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let slicedES = entityset.slice(3, 7);</span><br></div></code></pre></div></div>
+<p>Overrides Array.slice</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="some">some<a href="#some" class="hash-link" aria-label="Direct link to some" title="Direct link to some" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>some(predicate, thisArg?): boolean</p>
+</li>
+<li class="">
+<p>Determines whether the specified callback function returns true for any element of an array.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>predicate</td><td>((value, index, array) =&gt; unknown)</td><td></td><td>A function that accepts up to three arguments. The some method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value true, or until the end of the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.</td></tr></tbody></table>
+<p><strong>Returns boolean</strong></p>
+<p>Inherited from Array.some</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="sort">sort<a href="#sort" class="hash-link" aria-label="Direct link to sort" title="Direct link to sort" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>sort(compareFn?): KloEntitySet&lt;T&gt;</p>
+</li>
+<li class="">
+<p>Sorts an array in place. This method mutates the array and returns a reference to the same array.</p>
+<p><strong>Parameters</strong></p>
+<p>[TABLE]</p>
+<p><strong>Returns KloEntitySet&lt;T&gt;</strong></p>
+<p>Inherited from Array.sort</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="splice">splice<a href="#splice" class="hash-link" aria-label="Direct link to splice" title="Direct link to splice" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>splice(start, deleteCount?): T[]</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>start</td><td>number</td><td></td><td>@@@</td></tr><tr><td>deleteCount</td><td>number</td><td>&lt;Optional&gt;</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p>Overrides Array.splice</p>
+</li>
+<li class="">
+<p>splice(start, deleteCount, ...items): T[]</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>start</td><td>number</td><td>The zero-based location in the array from which to start removing elements.</td></tr><tr><td>deleteCount</td><td>number</td><td>The number of elements to remove.</td></tr><tr><td>items</td><td>T[]</td><td>Elements to insert into the array in place of the deleted elements.</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p>An array containing the elements that were deleted.</p>
+<p><strong>Description</strong></p>
+<p>Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let deletedES = entityset.splice(3, 4);</span><br></div></code></pre></div></div>
+<p>Overrides Array.splice</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="tolocalestring">toLocaleString<a href="#tolocalestring" class="hash-link" aria-label="Direct link to toLocaleString" title="Direct link to toLocaleString" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>toLocaleString(): string</p>
+</li>
+<li class="">
+<p>Returns a string representation of an array. The elements are converted to string using their toLocaleString methods.</p>
+<p><strong>Returns string</strong></p>
+<p>Inherited from Array.toLocaleString</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="tostring">toString<a href="#tostring" class="hash-link" aria-label="Direct link to toString" title="Direct link to toString" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>toString(): string</p>
+</li>
+<li class="">
+<p>Returns a string representation of an array.</p>
+<p><strong>Returns string</strong></p>
+<p>Inherited from Array.toString</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="unshift">unshift<a href="#unshift" class="hash-link" aria-label="Direct link to unshift" title="Direct link to unshift" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>unshift(...items): number</p>
+</li>
+<li class="">
+<p>Inserts new elements at the start of an array, and returns the new length of the array.</p>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>items</td><td>T[]</td><td>Elements to insert at the start of the array.</td></tr></tbody></table>
+<p><strong>Returns number</strong></p>
+<p>Inherited from Array.unshift</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="upsertentitybyuniquekeyp">upsertEntityByUniqueKeyP<a href="#upsertentitybyuniquekeyp" class="hash-link" aria-label="Direct link to upsertEntityByUniqueKeyP" title="Direct link to upsertEntityByUniqueKeyP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>upsertEntityByUniqueKeyP(entityname, entityJson, deepClone?, mappingRule?): Promise&lt;KloEntity&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>entityname</td><td>string</td><td></td><td>name of the entity for which the new object has to be created / updated.</td></tr><tr><td>entityJson</td><td>any</td><td></td><td>valid JSON Representation of Entity or Entity object itself. Object representation can be partial but should contain all the primary fields and unique fields mandatorily. When JSON / Entity is provided, the property value is looked up, if the property exists, it is copied. Primary key with ID series is ignored. If a non root entity is created, primary keys of parent entity should be provided in the JSON itself. If object belonging to different entity is provided, copying one property with another property can be achieved with mappingRule parameter. All the fields marked internal ID series are populated. All the fields with default values are populated with default values.</td></tr><tr><td>deepClone</td><td>boolean</td><td>&lt;Optional&gt;</td><td>whether to copy the relation data of the entity recursively. Entity can have relation to other entities who can have relation with more entities and so on. Thus, when a KloEntity object is provided as entityJson param, it will recursively load all the relations and create in the new entity object. JSON as entityJSON is also supported with deepClone as long as the properties and relations are properly provided.</td></tr><tr><td>mappingRule</td><td>string[]</td><td>&lt;Optional&gt;</td><td>mappingRule is an optional property which can be used for mapping property and relations of a different JSON or entity object. check MappingRules for more information on mapping rules. mappingRule will only be applicable if it is create condition, not update condition.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;KloEntity&gt;</strong></p>
+<p>newly created / existing updated entity object</p>
+<p><strong>Description</strong></p>
+<p>This method creates a new entity object if not already present. If data is present with same unique fields, it will update the other fields. and returns the newly created / updated entity object KloEntity. If there are duplicate data in DB for the key it will throw duplicate data error. Users can specify the properties data while creating / updating the object. Similarly, All cases for the KloTransaction#createEntityP will be applicable for this method. Note, upsert is expensive method as the data is pulled from database to confirm whether the entity object exists with the unique key. Thus, only use upsertEntityP if you want to update if already present and not create all the time.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">upsertEntityByUniqueKeyP for using the same method in KloEntitySet instance.</li>
+<li class="">newEntityP for creating entity instead of upsert.</li>
+</ul>
+<p><strong>Throws</strong></p>
+<p>KloError instance.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let ent_1 = await txn.upsertEntityByUniqueKeyP(&quot;d_no_hdr&quot;); // newly entity object is created for d_no_hdr entity.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">ent_1.short_text = &quot;upsertEntityByUniqueKeyP API demo&quot;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_2 = await txn.upsertEntityByUniqueKeyP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;upsertEntityByUniqueKeyP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityByUniqueKeyP API demo.&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}); // short_text and description is provided in the entityJson object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_3 = await txn.upsertEntityByUniqueKeyP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;upsertEntityByUniqueKeyP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityByUniqueKeyP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> item: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}, true ) // deep clone is provided as true, this will copy the value for entity object of d_no_hdr and also creates entity in item relation with values provided.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// 2nd parameter entityJson can be both JSON object and entity object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_4 = await txn.upsertEntityByUniqueKeyP(&quot;d_no_work_order&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_description: &quot;upsertEntityByUniqueKeyP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for transaction.upsertEntityByUniqueKeyP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> orders: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> true, // deep clone</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> [ // mapping rule</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;short_description:short_text&quot;, // short_description will be copied form short_text</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item:orders&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item/count:orders/nos&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="upsertentityp">upsertEntityP<a href="#upsertentityp" class="hash-link" aria-label="Direct link to upsertEntityP" title="Direct link to upsertEntityP" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>upsertEntityP(insertAt, EntityJson, deepClone?, mappingRule?): Promise&lt;T&gt;</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>insertAt</td><td>number</td><td></td><td>at what index newly created entity should be added in the KloEntitySet. By default it adds in the 0th index. For inserting at last provide -1. If the number is greater than array length, the item is inserted at last.</td></tr><tr><td>EntityJson</td><td>string | Object | KloEntity</td><td></td><td>valid JSON Representation of Entity or Entity object itself. Object representation can be partial but should contain all the primary fields mandatorily. When JSON / Entity is provided, the property value is looked up, if the property exists, it is copied. Primary key with ID series is ignored. If a non root entity is created, primary keys of parent entity should be provided in the JSON itself. If object belonging to different entity is provided, copying one property with another property can be achieved with mappingRule parameter. All the fields marked internal ID series are populated. All the fields with default values are populated with default values.</td></tr><tr><td>deepClone</td><td>boolean</td><td>&lt;Optional&gt;</td><td>whether to copy the relation data of the entity recursively. Entity can have relation to other entities who can have relation with more entities and so on. Thus, when a KloEntity object is provided as entityJson param, it will recursively load all the relations and create in the new entity object. JSON as entityJSON is also supported with deepClone as long as the properties and relations are properly provided.</td></tr><tr><td>mappingRule</td><td>MappingRules</td><td>&lt;Optional&gt;</td><td>mappingRule is an optional property which can be used for mapping property and relations of a different JSON or entity object. check MappingRules for more information on mapping rules. mappingRule will only be applicable if it is create condition, not update condition.</td></tr></tbody></table>
+<p><strong>Returns Promise&lt;T&gt;</strong></p>
+<p>newly created / existing updated entity object</p>
+<p><strong>Description</strong></p>
+<p>This method creates a new entity object if not already present. If data is present with same primary fields, it will update the other fields. and returns the newly created / updated entity object KloEntity. Users can specify the properties data while creating / updating the object. Similarly, All cases for the newEntityP will be applicable for this method. Note, upsert is expensive method as the data is pulled from database to confirm whether the entity object exists with the unique key. Thus, only use upsertEntityP if you want to update if already present and not create all the time.</p>
+<p><strong>See</strong></p>
+<ul>
+<li class="">upsertEntityP for updating if data is already present or create if not.</li>
+<li class="">newEntityP for creating entity instead of upsert.</li>
+</ul>
+<p><strong>Throws</strong></p>
+<p>KloError instance.</p>
+<p><strong>Example</strong></p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">let ent_1 = await es.upsertEntityP(&quot;d_no_hdr&quot;); // newly entity object is created for d_no_hdr entity.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">ent_1.short_text = &quot;upsertEntityP API demo&quot;;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_2 = await es.upsertEntityP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;upsertEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for entitySet.upsertEntityP API demo.&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}); // short_text and description is provided in the entityJson object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_3 = await es.upsertEntityP(&quot;d_no_hdr&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_text: &quot;upsertEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for entitySet.upsertEntityP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> item: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;count&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">}, true ) // deep clone is provided as true, this will copy the value for entity object of d_no_hdr and also creates entity in item relation with values provided.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">// 2nd parameter entityJson can be both JSON object and entity object.</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">let ent_4 = await es.upsertEntityP(&quot;d_no_work_order&quot;, {</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> short_description: &quot;upsertEntityP API demo&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> description:&quot;This object is created for entitySet.upsertEntityP API demo.&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> orders: [</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45},</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     {&quot;itemid&quot;: 1, &quot;nos&quot;: 45, reason: &quot;Item is used for some purpose.&quot;}</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     ]</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> },</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> true, // deep clone</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> [ // mapping rule</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;short_description:short_text&quot;, // short_description will be copied form short_text</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item:orders&quot;,</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">     &quot;item/count:orders/nos&quot;</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"> ]);</span><br></div></code></pre></div></div>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="values">values<a href="#values" class="hash-link" aria-label="Direct link to values" title="Direct link to values" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>values(): IterableIterator&lt;T&gt;</p>
+</li>
+<li class="">
+<p>Returns an iterable of values in the array</p>
+<p><strong>Returns IterableIterator&lt;T&gt;</strong></p>
+<p>Inherited from Array.values</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="from">from<a href="#from" class="hash-link" aria-label="Direct link to from" title="Direct link to from" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>from&lt;T&gt;(arrayLike): T[]</p>
+</li>
+<li class="">
+<p>Creates an array from an array-like object.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>T</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>arrayLike</td><td>ArrayLike&lt;T&gt;</td><td>An array-like object to convert to an array.</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p>Inherited from Array.from</p>
+</li>
+<li class="">
+<p>from&lt;T, U&gt;(arrayLike, mapfn, thisArg?): U[]</p>
+</li>
+<li class="">
+<p>Creates an array from an iterable object.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class="">
+<p><strong>T</strong></p>
+</li>
+<li class="">
+<p><strong>U</strong></p>
+</li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>arrayLike</td><td>ArrayLike&lt;T&gt;</td><td></td><td>An array-like object to convert to an array.</td></tr><tr><td>mapfn</td><td>((v, k) =&gt; U)</td><td></td><td>A mapping function to call on every element of the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>Value of &#x27;this&#x27; used to invoke the mapfn.</td></tr></tbody></table>
+<p><strong>Returns U[]</strong></p>
+<p>Inherited from Array.from</p>
+</li>
+<li class="">
+<p>from&lt;T&gt;(iterable): T[]</p>
+</li>
+<li class="">
+<p>Creates an array from an iterable object.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>T</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>iterable</td><td>Iterable&lt;T&gt; | ArrayLike&lt;T&gt;</td><td>An iterable object to convert to an array.</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p>Inherited from Array.from</p>
+</li>
+<li class="">
+<p>from&lt;T, U&gt;(iterable, mapfn, thisArg?): U[]</p>
+</li>
+<li class="">
+<p>Creates an array from an iterable object.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class="">
+<p><strong>T</strong></p>
+</li>
+<li class="">
+<p><strong>U</strong></p>
+</li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Attributes</th><th>Description</th></tr></thead><tbody><tr><td>iterable</td><td>Iterable&lt;T&gt; | ArrayLike&lt;T&gt;</td><td></td><td>An iterable object to convert to an array.</td></tr><tr><td>mapfn</td><td>((v, k) =&gt; U)</td><td></td><td>A mapping function to call on every element of the array.</td></tr><tr><td>thisArg</td><td>any</td><td>&lt;Optional&gt;</td><td>Value of &#x27;this&#x27; used to invoke the mapfn.</td></tr></tbody></table>
+<p><strong>Returns U[]</strong></p>
+<p>Inherited from Array.from</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="isarray">isArray<a href="#isarray" class="hash-link" aria-label="Direct link to isArray" title="Direct link to isArray" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>isArray(arg): arg is any[]</p>
+</li>
+<li class="">
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>arg</td><td>any</td><td>@@@</td></tr></tbody></table>
+<p><strong>Returns arg is any[]</strong></p>
+<p>Inherited from Array.isArray</p>
+</li>
+</ul>
+<h6 class="anchor anchorTargetStickyNavbar_Vzrq" id="of">of<a href="#of" class="hash-link" aria-label="Direct link to of" title="Direct link to of" translate="no">​</a></h6>
+<ul>
+<li class="">
+<p>of&lt;T&gt;(...items): T[]</p>
+</li>
+<li class="">
+<p>Returns a new array from a set of elements.</p>
+<p><strong>Type Parameters</strong></p>
+<ul>
+<li class=""><strong>T</strong></li>
+</ul>
+<p><strong>Parameters</strong></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>items</td><td>T[]</td><td>A set of elements to include in the new array object.</td></tr></tbody></table>
+<p><strong>Returns T[]</strong></p>
+<p>Inherited from Array.of</p>
+</li>
+</ul></div></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/Procify_Documentation/docs/Docs/API Document Link/KloEntity"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">KloEntity</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/Procify_Documentation/docs/Docs/API Document Link/KloEnums"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">KloEnums</div></a></nav><div class="feedback_Abhk"><strong>Was this page helpful?</strong><div class="actions_wZJ4"><button type="button" class="btn_vnCt">Yes</button><a class="btn_vnCt" href="https://github.com/Procifynow/Procify_Documentation/issues/new?title=Docs%20feedback%3A%20PROCIFY%20API%3A%20KloEntitySet">No</a><a class="report_t8F6" href="https://github.com/Procifynow/Procify_Documentation/issues/new?title=Docs%20feedback%3A%20PROCIFY%20API%3A%20KloEntitySet">Report an issue</a></div></div></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#classes" class="table-of-contents__link toc-highlight">Classes</a><ul><li><a href="#class-kloentityset" class="table-of-contents__link toc-highlight">Class KloEntitySet</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Documentation</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/User Guide/Developer AI/Introduction">User Guide</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Training Guide/Beginner Training Guide/Introduction">Beginner Training</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Training Guide/Developer Level 2 Training Guide/Introduction">Developer Level 2 Training</a></li><li class="footer__item"><a class="footer__link-item" href="/Procify_Documentation/docs/Docs/Release Notes/7.2.379 Klobase Release Note">Release Notes</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Procify</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://www.procifynow.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">Website<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="mailto:experts@procifynow.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">experts@procifynow.com<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Developer Resources</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://github.com/Procifynow/Procify_Documentation" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub Repository<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">© 2026 Procify Innovations Pvt Ltd.</div></div></div></footer><button class="launcher_vEYT" aria-label="Open documentation assistant">💬 Ask the docs</button></div>
+</body>
+</html>
