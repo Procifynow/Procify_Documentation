@@ -23,3 +23,22 @@ Full interactive reference: <a href="/Procify_Documentation/api/bol/index.html">
 - <a href="/Procify_Documentation/api/bol/modules/KloValueHelp.html">KloValueHelp</a>
 - <a href="/Procify_Documentation/api/bol/modules/LocalArchive.html">LocalArchive</a>
 - <a href="/Procify_Documentation/api/bol/modules/NotificationBean.html">NotificationBean</a>
+
+## Reference pages
+
+The same reference as pages on this site, one per module (classes, enumerations, type aliases and variables):
+
+- [EndpointBean](./EndpointBean.md)
+- [EnvVariables](./EnvVariables.md)
+- [EventContext](./EventContext.md)
+- [KloAppService](./KloAppService.md)
+- [KloEntity](./KloEntity.md)
+- [KloEntitySet](./KloEntitySet.md)
+- [KloEnums](./KloEnums.md)
+- [KloObject](./KloObject.md)
+- [KloQuery](./KloQuery.md)
+- [KloQueryForRule](./KloQueryForRule.md)
+- [KloTransaction](./KloTransaction.md)
+- [KloValueHelp](./KloValueHelp.md)
+- [LocalArchive](./LocalArchive.md)
+- [NotificationBean](./NotificationBean.md)

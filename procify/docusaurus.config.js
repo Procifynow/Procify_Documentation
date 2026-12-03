@@ -200,6 +200,7 @@ const guideFolders = fs.existsSync(DOCS_ROOT)
           !d.name.startsWith('.') &&
           !d.name.startsWith('_') &&
           d.name !== 'App Teams Blogs' && // removed menu (files kept on disk, hidden)
+          d.name !== 'Forms' && // Forms menu removed (files kept on disk, hidden)
           d.name !== 'Videos' && // Videos stay available inside the training pages, not as a top menu
           readDocs(d.name, FOLDER_OPTIONS[d.name]?.exclude ?? null).length > 0,
       )
@@ -444,7 +445,7 @@ const config = {
   customFields: {
     // Feedback form (bell/gear row in the top bar). Create a free form at formspree.io and
     // replace YOUR_FORM_ID with its id (the part after /f/), or set FEEDBACK_ENDPOINT when building.
-    feedbackEndpoint: process.env.FEEDBACK_ENDPOINT || 'https://formspree.io/f/YOUR_FORM_ID',
+    feedbackEndpoint: process.env.FEEDBACK_ENDPOINT || 'https://script.google.com/macros/s/AKfycbzfP11urue6ra5vqbC_f8FMe1tOhcMuhX4woVvRvmuKrefJuF0QyCNgjWWU1ErTajcuZw/exec',
     docCatalog,
     userGuidePath: userGuideLanding
       ? docPath(userGuideLanding.docId)
@@ -657,8 +658,6 @@ const config = {
           className: 'nav-ico nav-ico--home',
         },
  
-        // Legal pages (Copyright, Disclaimer)
-        legalDropdown,
 
         // Documentation menu (User Guide, Installation Guide, ...) and any
         // other folder in docs/Docs (built automatically, see above).
@@ -667,18 +666,10 @@ const config = {
 
         ...guideDropdowns,
  
-        // More: API documents (see MORE_FOLDERS above)
-        {
-          type: 'dropdown',
-          label: 'More',
-          position: 'left',
-          className: 'nav-ico nav-ico--more',
-          items: moreItems,
-        },
- 
         // Logout (shown only behind Cloudflare Access, see src/components/AccessNavItem.js)
         {type: 'custom-newsBell', position: 'right'},
         {type: 'custom-feedback', position: 'right'},
+        {type: 'custom-legal', position: 'right'},
         {type: 'custom-settings', position: 'right'},
         {type: 'custom-accessLogout', position: 'right'},
         {

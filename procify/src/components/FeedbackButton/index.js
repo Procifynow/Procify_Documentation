@@ -51,20 +51,34 @@ export default function FeedbackButton() {
     }
     setState('sending');
     try {
-      const res = await fetch(endpoint, {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json', Accept: 'application/json'},
-        body: JSON.stringify({
-          rating: rating ? `${rating}/5 (${FACES[rating - 1].t})` : 'not rated',
-          topic,
-          message,
-          email,
-          page: window.location.href,
-          title: document.title,
-          browser: navigator.userAgent,
-        }),
-      });
-      setState(res.ok ? 'done' : 'error');
+      const data = {
+        rating: rating ? `${rating}/5 (${FACES[rating - 1].t})` : 'not rated',
+        topic,
+        message,
+        email,
+        page: window.location.href,
+        title: document.title,
+        browser: navigator.userAgent,
+      };
+      if (endpoint.includes('script.google.com')) {
+        // Google Sheet (Apps Script web app): plain-text POST avoids the browser's CORS pre-check.
+        const body = JSON.stringify(data);
+        try {
+          await fetch(endpoint, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body});
+          setState('done');
+        } catch (err2) {
+          // Fallback: browser beacon (also a plain-text POST)
+          const ok = navigator.sendBeacon && navigator.sendBeacon(endpoint, new Blob([body], {type: 'text/plain;charset=utf-8'}));
+          setState(ok ? 'done' : 'error');
+        }
+      } else {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json', Accept: 'application/json'},
+          body: JSON.stringify(data),
+        });
+        setState(res.ok ? 'done' : 'error');
+      }
     } catch (err) {
       setState('error');
     }
