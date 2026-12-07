@@ -902,3 +902,356 @@ div[class*='announcementBar'] button svg {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+
+/* =========================================
+   Training Guide landing page: module cards
+   (used in the Beginner / Developer Level 2 Introduction pages)
+   ========================================= */
+.tg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 16px 0 20px;
+}
+
+.tg-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 18px 16px;
+  background: var(--ifm-background-surface-color, #fff);
+  color: var(--ifm-font-color-base);
+  border: 1px solid var(--ifm-toc-border-color, #e3d9d4);
+  border-top: 4px solid var(--ifm-color-primary);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(120 60 40 / 8%);
+  text-decoration: none !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tg-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgb(120 60 40 / 16%);
+  color: var(--ifm-font-color-base);
+}
+
+.tg-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.tg-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 4px;
+}
+
+.tg-desc {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ifm-color-emphasis-700, #555);
+  flex: 1;
+}
+
+.tg-go {
+  margin-top: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+.tg-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 8px 0 24px;
+}
+
+.tg-btn {
+  display: inline-block;
+  padding: 9px 22px;
+  border-radius: 8px;
+  border: 1px solid var(--ifm-color-primary);
+  background: var(--ifm-color-primary);
+  color: #fff !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.tg-btn:hover {
+  filter: brightness(0.92);
+}
+
+.tg-btn--ghost {
+  background: transparent;
+  color: var(--ifm-color-primary) !important;
+}
+
+@media (max-width: 600px) {
+  .tg-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ----- Training landing: interactive extras ----- */
+.tg-card {
+  animation: tg-rise 0.5s ease both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+@keyframes tg-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.tg-card:nth-child(4n + 2) { border-top-color: #e67e00; }
+.tg-card:nth-child(4n + 3) { border-top-color: #0f7a55; }
+.tg-card:nth-child(4n + 4) { border-top-color: #1a73e8; }
+.tg-card:nth-child(4n + 2) .tg-num { background: #e67e00; }
+.tg-card:nth-child(4n + 3) .tg-num { background: #0f7a55; }
+.tg-card:nth-child(4n + 4) .tg-num { background: #1a73e8; }
+
+.tg-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgb(192 0 0 / 6%), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+.tg-card:hover::before {
+  opacity: 1;
+}
+
+.tg-icon {
+  position: absolute;
+  top: 14px;
+  right: 54px;
+  font-size: 1.6rem;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.tg-card:hover .tg-icon {
+  transform: scale(1.25) rotate(-8deg);
+}
+
+.tg-go {
+  transition: transform 0.15s ease;
+}
+
+.tg-card:hover .tg-go {
+  transform: translateX(4px);
+}
+
+.tg-check {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--ifm-toc-border-color, #cfc4be);
+  background: transparent;
+  color: transparent;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.tg-check:hover {
+  border-color: #0f7a55;
+  color: #0f7a55;
+}
+
+.tg-done {
+  border-top-color: #0f7a55 !important;
+}
+
+.tg-done .tg-check {
+  background: #0f7a55;
+  border-color: #0f7a55;
+  color: #fff;
+}
+
+.tg-done .tg-go::after {
+  content: '  ✔ Completed';
+  color: #0f7a55;
+}
+
+.tg-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 12px 0 4px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgb(192 0 0 / 7%), rgb(230 126 0 / 8%));
+  border: 1px solid var(--ifm-toc-border-color, #eadfda);
+}
+
+.tg-progress {
+  flex: 1 1 260px;
+  min-width: 220px;
+}
+
+.tg-progress__top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+}
+
+.tg-bar {
+  height: 12px;
+  border-radius: 6px;
+  background: rgb(127 127 127 / 22%);
+  overflow: hidden;
+}
+
+.tg-bar__fill {
+  height: 100%;
+  width: 0;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #c00000, #e67e00);
+  transition: width 0.5s ease;
+}
+
+.tg-bar__fill--full {
+  background: linear-gradient(90deg, #0f7a55, #2fbf8a);
+}
+
+.tg-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.tg-filter {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--ifm-toc-border-color, #cfc4be);
+  background: var(--ifm-background-surface-color, #fff);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  min-width: 170px;
+}
+
+.tg-reset {
+  background: none;
+  border: 0;
+  color: var(--ifm-color-emphasis-700, #666);
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.tg-empty {
+  text-align: center;
+  color: var(--ifm-color-emphasis-700, #666);
+  margin: 0 0 16px;
+}
+
+.tg-confetti-wrap {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 600;
+}
+
+.tg-confetti {
+  position: absolute;
+  top: -12px;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  animation: tg-fall 2.6s linear forwards;
+}
+
+@keyframes tg-fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0.9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tg-card { animation: none; }
+  .tg-card:hover { transform: none; }
+}
+
+/* ===== Training guide hero (Procify theme) ===== */
+.tgh{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;background:linear-gradient(135deg,#0A0808 0%,#1b1516 62%,#2b1215 100%);border-radius:20px;padding:44px 48px;margin:0 0 36px;position:relative;overflow:hidden;color:#fff}
+.tgh:before{content:'';position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:rgba(230,30,37,.16)}
+.tgh:after{content:'';position:absolute;left:-90px;bottom:-130px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.05)}
+.tgh>*{position:relative;z-index:1}
+.tgh-logo{height:34px;width:auto;display:block;margin:0 0 30px;border:0!important;box-shadow:none!important}
+.tgh-eb{display:block;font-family:Arimo,Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#EE6266;margin-bottom:10px}
+.tgh .tgh-title{font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.05;letter-spacing:-.025em;font-weight:700;color:#fff;margin:0 0 14px}
+.tgh-sub{font-size:1.1rem;line-height:1.5;color:rgba(255,255,255,.78);margin:0 0 20px;max-width:34em}
+.tgh-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.tgh-chips span{border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:5px 14px;font-size:.85rem;color:rgba(255,255,255,.88)}
+.tgh-btns{display:flex;flex-wrap:wrap;gap:12px}
+.tgh-b1,.tgh-b2{border-radius:40px;padding:12px 26px;font-weight:600;font-size:1rem;text-decoration:none!important;transition:.2s}
+.tgh-b1{background:#E61E25;color:#fff!important}.tgh-b1:hover{background:#c8151b}
+.tgh-b2{border:2px solid rgba(255,255,255,.6);color:#fff!important}.tgh-b2:hover{background:#fff;color:#0A0808!important}
+.tgh-card{background:#fff;color:#141111;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow:hidden}
+.tgh-dots{height:34px;background:#F1EFEE;display:flex;align-items:center;gap:7px;padding-left:14px}
+.tgh-dots i{width:10px;height:10px;border-radius:50%;background:#DCDAD8}
+.tgh-ct{font-weight:700;font-size:1.05rem;padding:16px 20px 8px;color:#141111}
+.tgh-row{display:flex;align-items:center;gap:12px;padding:8px 20px;text-decoration:none!important;color:#141111!important;transition:background .15s}
+.tgh-row:hover{background:#F8F7F6}
+.tgh-n{flex:none;width:26px;height:26px;border-radius:50%;background:#141111;color:#fff;font:700 .8rem Arimo,Arial,sans-serif;display:flex;align-items:center;justify-content:center}
+.tgh-t{flex:1;font-size:.92rem;font-weight:500;line-height:1.25}
+.tgh-a{color:#6E6868;transition:transform .15s}.tgh-row:hover .tgh-a{transform:translateX(4px);color:#E61E25}
+.tgh-ft{padding:10px 20px 14px;font:.78rem Arimo,Arial,sans-serif;color:#6E6868;border-top:1px solid #ECEAE9;margin-top:6px}
+@media(max-width:900px){.tgh{grid-template-columns:1fr;padding:28px 22px}}
+.tgh .tgh-logo{height:34px!important;width:auto!important;max-width:none!important;border-radius:0!important;margin:0 0 30px!important}
+.tgh p.tgh-sub{color:rgba(255,255,255,.82)!important;font-size:1.1rem!important}
+.tgh h1.tgh-title{color:#fff!important}
+.tgh .tgh-chips span{color:rgba(255,255,255,.9)!important}
+.tgh .tgh-ct,.tgh .tgh-t{color:#141111!important}
+
+/* ===== Session slideshow button card (Procify theme) ===== */
+a.pss{display:flex;align-items:center;gap:20px;background:linear-gradient(135deg,#0A0808 0%,#1b1516 65%,#2b1215 100%);border-radius:16px;padding:18px 24px;margin:18px 0 26px;color:#fff!important;text-decoration:none!important;box-shadow:0 8px 24px rgba(10,8,8,.22);transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+a.pss:before{content:'';position:absolute;right:-60px;top:-70px;width:200px;height:200px;border-radius:50%;background:rgba(230,30,37,.14)}
+a.pss:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(10,8,8,.32)}
+a.pss>*{position:relative}
+.pss-ic{flex:none;width:56px;height:56px;border-radius:50%;background:#E61E25;color:#fff;display:flex;align-items:center;justify-content:center;transition:transform .2s}
+a.pss:hover .pss-ic{transform:scale(1.08)}
+.pss-ic svg{margin-left:3px}
+.pss-tx{flex:1;display:flex;flex-direction:column;gap:3px;min-width:0}
+.pss-t{font-weight:700;font-size:1.15rem;color:#fff;letter-spacing:-.01em}
+.pss-s{font-size:.9rem;color:rgba(255,255,255,.75)}
+.pss-b{flex:none;background:#fff;color:#0A0808;border-radius:40px;padding:10px 22px;font-weight:600;font-size:.95rem;transition:background .2s}
+a.pss:hover .pss-b{background:#DCDAD8}
+@media(max-width:600px){a.pss{flex-wrap:wrap}.pss-b{width:100%;text-align:center}}

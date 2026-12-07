@@ -135,6 +135,7 @@ function readDocs(folder, exclude = null, byVersion = false) {
 const MENU_LANDING = {
   'User Guide': 'Developer AI/Introduction',
   'Training Guide': 'Beginner Training Guide/Introduction',
+  'Sample Code Repository': 'Introduction',
 };
  
 /** "Docs/User Guide/My Page" -> "/docs/Docs/User%20Guide/My%20Page" */
@@ -228,6 +229,7 @@ const DOC_GROUP = [
   'User Guide',
   'Installation Guide',
   'Training Guide',
+  'Sample Code Repository',
   'Procify Certificates',
   'Release Notes',
   'API Document Link',
@@ -273,39 +275,11 @@ const GUIDE_INFO = {
   'Installation Guide': 'Step-by-step instructions to set up and install Procify components.',
   'Training Guide': 'Structured training material for Procify development and configuration.',
   'Release Notes': 'New features, enhancements and fixes introduced in each Procify release.',
+  'Sample Code Repository': 'Ready-to-use code samples for entities, transnodes, queries, UI controls and hook methods.',
   'Procify Certificates': 'Procify certificates issued to employees.',
   'API Document Link': 'Browse the Procify BOL API reference: one page per module.',
   'Downloads': 'Developer guides you can read here or download as Word files.',
 };
-
-// API Document Link: the TypeDoc API reference is a static copy of the BOL docs
-// in static/api/bol (created by `node scripts/mirror-api-docs.mjs`), served
-// by this site, so it needs no external host.
-const API_BASE = '/api/bol';
-const API_MODULES = [
-  'EndpointBean',
-  'EnvVariables',
-  'EventContext',
-  'KloAppService',
-  'KloEntity',
-  'KloEntitySet',
-  'KloEnums',
-  'KloObject',
-  'KloQuery',
-  'KloQueryForRule',
-  'KloTransaction',
-  'KloValueHelp',
-  'LocalArchive',
-  'NotificationBean',
-];
-const apiModuleLinks = API_MODULES.map((name) => ({
-  label: name,
-  href: `${API_BASE}/modules/${name}.html`,
-  prependBaseUrlToHref: true,
-}));
-
-const apiMenuLink = (label, file) =>
-  `<a class="dropdown__link" href="${BASE_PATH}${API_BASE}/${file}">${label}</a>`;
 
 const docCatalog = DOC_GROUP.filter((name) => guideFolders.includes(name)).map((name) => {
   const opts = FOLDER_OPTIONS[name] || {};
@@ -321,16 +295,6 @@ const docCatalog = DOC_GROUP.filter((name) => guideFolders.includes(name)).map((
     items.push({label: d.group || d.label, path: docPath(d.docId)});
   }
   const landing = docs.find((d) => d.id === MENU_LANDING[name]) ?? docs[0];
-  if (name === 'API Document Link') {
-    return {
-      label: name,
-      description: GUIDE_INFO[name],
-      path: `${API_BASE}/index.html`,
-      plain: true,
-      unit: 'modules',
-      items: apiModuleLinks.map((m) => ({label: m.label, path: m.href, plain: true})),
-    };
-  }
   return {
     label: name,
     description: GUIDE_INFO[name] || `Browse the ${name}.`,
@@ -338,15 +302,6 @@ const docCatalog = DOC_GROUP.filter((name) => guideFolders.includes(name)).map((
     items,
   };
 });
-
-// "More" menu: the MORE_FOLDERS pages (with a heading per folder)
-const moreItems = [
-  {type: 'html', value: '<span class="nav-more-heading">API Document Link</span>'},
-  // Plain <a> tags (full page load): the API reference is a static file, and a
-  // normal navbar link would be routed inside the app and show "Page Not Found".
-  {type: 'html', value: apiMenuLink('PROCIFY (index)', 'index.html')},
-  ...apiModuleLinks.map((m) => ({type: 'html', value: apiMenuLink(m.label, `modules/${m.label}.html`)})),
-];
 
 // "Legal" menu (own menu in the top bar, right after Home)
 // Plain link (no dropdown): opens the Legal landing page (src/pages/legal.js),
@@ -467,6 +422,7 @@ const config = {
     require.resolve('./src/clientModules/backToTop.js'),
     require.resolve('./src/clientModules/apiLinks.js'),
     require.resolve('./src/clientModules/appearance.js'),
+    require.resolve('./src/clientModules/trainingLanding.js'),
   ],
  
   onBrokenLinks: 'warn',
@@ -669,7 +625,6 @@ const config = {
         // Logout (shown only behind Cloudflare Access, see src/components/AccessNavItem.js)
         {type: 'custom-newsBell', position: 'right'},
         {type: 'custom-feedback', position: 'right'},
-        {type: 'custom-legal', position: 'right'},
         {type: 'custom-settings', position: 'right'},
         {type: 'custom-accessLogout', position: 'right'},
         {
@@ -747,7 +702,7 @@ const config = {
         },
       ],
  
-      copyright: `© ${new Date().getFullYear()} Procify Innovations Pvt Ltd.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Procify Innovations Pvt. Ltd. All rights reserved.<br /><a href="${BASE_PATH}/docs/Legal/Copyright">Copyright</a> · <a href="${BASE_PATH}/docs/Legal/Disclaimer">Disclaimer</a>`,
     },
  
     prism: {
