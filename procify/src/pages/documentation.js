@@ -106,14 +106,60 @@ function SmartLink({ to, external, plain, children, ...props }) {
       </a>
     );
   }
+  // Docusaurus routes use a literal & and , (percent-encoded ones give "Page Not Found")
+  const route = (to || '').replace(/%26/g, '&').replace(/%2C/g, ',');
   return (
-    <Link to={to} {...props}>
+    <Link to={route} {...props}>
       {children}
     </Link>
   );
 }
 
 const matches = (label, q) => label.toLowerCase().includes(q);
+
+// Left sidebar: every menu with the guides it contains (collapsible), so all
+// guide names are visible without scrolling the page.
+function SideGroup({ guide, open }) {
+  const [isOpen, setOpen] = useState(!!open);
+  const items = [...guide.items].sort((x, y) =>
+    guide.label === 'Release Notes' ? 0 : x.label.localeCompare(y.label, undefined, { sensitivity: 'base' }),
+  );
+  return (
+    <div className={styles.sGroup}>
+      <div className={styles.sHead}>
+        <SmartLink className={styles.sTitle} to={guide.path} external={guide.external} plain={guide.plain}>
+          <span className={styles.sIcon}>
+            <Icon name={guide.label} />
+          </span>
+          {guide.label}
+        </SmartLink>
+        {items.length > 0 && (
+          <button
+            type="button"
+            className={`${styles.sToggle} ${isOpen ? styles.sOpen : ''}`}
+            onClick={() => setOpen(!isOpen)}
+            aria-expanded={isOpen}
+            aria-label={`${isOpen ? 'Collapse' : 'Expand'} ${guide.label}`}
+          >
+            <span className={styles.sCount}>{items.length}</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+        )}
+      </div>
+      {isOpen && (
+        <div className={styles.sList}>
+          {items.map((it) => (
+            <SmartLink key={it.path + it.label} className={styles.sLink} to={it.path} external={it.external} plain={it.plain}>
+              {it.label}
+            </SmartLink>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 function GuideCard({ guide }) {
   const n = guide.items.length;
@@ -207,7 +253,17 @@ export default function Documentation() {
           </div>
         </header>
 
-        <main className={styles.container}>
+        <div className={styles.container}>
+          <div className={styles.layout}>
+            <aside className={styles.side} aria-label="Types of guides">
+              <div className={styles.sideHead}>Types of guides</div>
+              <div className={styles.sideScroll}>
+                {catalog.map((g) => (
+                  <SideGroup key={g.label} guide={g} />
+                ))}
+              </div>
+            </aside>
+            <main className={styles.main}>
           {q ? (
             <section aria-live="polite">
               <p className={styles.resultsHead}>
@@ -258,7 +314,9 @@ export default function Documentation() {
               )}
             </>
           )}
-        </main>
+            </main>
+          </div>
+        </div>
       </div>
     </Layout>
   );

@@ -255,6 +255,9 @@ const docGroupItems = DOC_GROUP.filter((name) => guideFolders.includes(name)).ma
     const docs = readDocs(name, FOLDER_OPTIONS[name]?.exclude ?? null, !!FOLDER_OPTIONS[name]?.byVersion);
     const landing = docs.find((d) => d.id === MENU_LANDING[name]) ?? docs[0];
     // type "doc": Docusaurus resolves the real page address itself
+    // User Guide opens the picture landing page (src/pages/user-guide.js)
+    if (name === 'User Guide') return {label: name, to: '/user-guide'};
+    if (name === 'Training Guide') return {label: name, to: '/training-guide'};
     return {type: 'doc', docId: landing.docId, label: name};
   },
 );
@@ -298,10 +301,41 @@ const docCatalog = DOC_GROUP.filter((name) => guideFolders.includes(name)).map((
   return {
     label: name,
     description: GUIDE_INFO[name] || `Browse the ${name}.`,
-    path: landing ? docPath(landing.docId) : '/docs',
+    path: name === 'User Guide' ? '/user-guide' : name === 'Training Guide' ? '/training-guide' : landing ? docPath(landing.docId) : '/docs',
     items,
   };
 });
+
+// What the Training Guide page (src/pages/training-guide.js) shows: every course
+// (folder in docs/Docs/Training Guide) with its intro pages and its sessions.
+// Beginner sessions open their "Session Objectives" page; Level 2 sessions are single pages.
+const trainingCatalog = (() => {
+  const courses = {};
+  for (const d of readDocs('Training Guide', null)) {
+    const parts = d.id.split('/');
+    if (parts.length < 2) continue;
+    if (!courses[parts[0]]) courses[parts[0]] = {title: parts[0], pages: [], sessions: []};
+    const c = courses[parts[0]];
+    const sm = parts[1].match(/^Session (\d+)/);
+    if (sm && ((parts.length === 3 && parts[2] === 'Session Objectives') || parts.length === 2)) {
+      c.sessions.push({
+        n: Number(sm[1]),
+        label: parts[1],
+        title: parts[1].replace(/^Session \d+\s*[—-]\s*/, ''),
+        path: docPath(d.docId),
+      });
+    } else if (parts.length === 2) {
+      c.pages.push({label: d.label, path: docPath(d.docId), position: d.position});
+    }
+  }
+  return Object.values(courses)
+    .map((c) => ({
+      ...c,
+      pages: c.pages.sort((x, y) => x.position - y.position),
+      sessions: c.sessions.sort((x, y) => x.n - y.n),
+    }))
+    .sort((x, y) => x.title.localeCompare(y.title));
+})();
 
 // "Legal" menu (own menu in the top bar, right after Home)
 // Plain link (no dropdown): opens the Legal landing page (src/pages/legal.js),
@@ -402,9 +436,9 @@ const config = {
     // replace YOUR_FORM_ID with its id (the part after /f/), or set FEEDBACK_ENDPOINT when building.
     feedbackEndpoint: process.env.FEEDBACK_ENDPOINT || 'https://script.google.com/macros/s/AKfycbzfP11urue6ra5vqbC_f8FMe1tOhcMuhX4woVvRvmuKrefJuF0QyCNgjWWU1ErTajcuZw/exec',
     docCatalog,
-    userGuidePath: userGuideLanding
-      ? docPath(userGuideLanding.docId)
-      : '/docs/Docs/User%20Guide',
+    userGuidePath: '/user-guide',
+    trainingGuidePath: '/training-guide',
+    trainingCatalog,
     latestRelease: latestRelease
       ? {
           version: latestRelease.version.join('.'),
@@ -659,7 +693,7 @@ const config = {
           items: [
             {
               label: 'User Guide',
-              to: '/docs/Docs/User Guide/Developer AI/Introduction',
+              to: '/user-guide',
             },
             {
               label: 'Beginner Training',

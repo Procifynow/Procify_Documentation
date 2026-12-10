@@ -24,6 +24,7 @@ export function useReleaseInfo() {
     links: {
       ...BASE_LINKS,
       userGuide: siteConfig.customFields?.userGuidePath || BASE_LINKS.userGuide,
+      trainingGuide: siteConfig.customFields?.trainingGuidePath || BASE_LINKS.trainingGuide,
       releaseNotes: latest ? latest.path : '/docs/Docs/Release%20Notes',
     },
   };
