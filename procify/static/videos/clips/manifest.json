@@ -1,0 +1,1040 @@
+[
+ {
+  "file": "s1-a-c00-understanding-the-customer-complaint-app.mp4",
+  "poster": "s1-a-c00-understanding-the-customer-complaint-app.jpg",
+  "part": "Part A",
+  "partTitle": "Part A — Understanding the Customer complaint Application",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20A%20%E2%80%94%20Understanding%20the%20Customer%20complaint%20Application",
+  "anchor": null,
+  "title": "Understanding the Customer Complaint Application",
+  "dur": 119,
+  "kind": "concept",
+  "check": [
+   "Application Purpose",
+   "Application Roles — Three Personas"
+  ],
+  "quiz": [
+   {
+    "q": "How many application roles does the Customer Complaints application define?",
+    "o": [
+     "6",
+     "2",
+     "3 (Employee, Manager, Responsible Team)",
+     "4"
+    ],
+    "a": 2,
+    "e": "It defines exactly three roles, one per persona."
+   },
+   {
+    "q": "Which role is the 'Issue Resolver'?",
+    "o": [
+     "Employee",
+     "Responsible Team",
+     "Manager"
+    ],
+    "a": 1,
+    "e": "Employee is the Complaint Creator, Manager the Complaint Assignor, and Responsible Team the Issue Resolver."
+   }
+  ]
+ },
+ {
+  "file": "s1-a-c01-role-responsibilities-and-entities-to-be.mp4",
+  "poster": "s1-a-c01-role-responsibilities-and-entities-to-be.jpg",
+  "part": "Part A",
+  "partTitle": "Part A — Understanding the Customer complaint Application",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20A%20%E2%80%94%20Understanding%20the%20Customer%20complaint%20Application",
+  "anchor": "role-responsibilities",
+  "title": "Role Responsibilities",
+  "dur": 85,
+  "kind": "concept",
+  "check": [
+   "Role Responsibilities",
+   "Entities to be Built"
+  ],
+  "quiz": [
+   {
+    "q": "Which role assigns the responsible team?",
+    "o": [
+     "Employee",
+     "Responsible Team",
+     "Manager"
+    ],
+    "a": 2,
+    "e": "Assigning the responsible team is allowed for the Manager."
+   },
+   {
+    "q": "Which entity is built in Session 1?",
+    "o": [
+     "d_resp_team",
+     "d_complaints",
+     "d_customers"
+    ],
+    "a": 1,
+    "e": "d_complaints is built in Session 1; the other entities come in Session 2."
+   }
+  ]
+ },
+ {
+  "file": "s1-a-c02-complaint-status-flow-and-more.mp4",
+  "poster": "s1-a-c02-complaint-status-flow-and-more.jpg",
+  "part": "Part A",
+  "partTitle": "Part A — Understanding the Customer complaint Application",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20A%20%E2%80%94%20Understanding%20the%20Customer%20complaint%20Application",
+  "anchor": "complaint-status-flow",
+  "title": "Complaint Status Flow",
+  "dur": 132,
+  "kind": "concept",
+  "check": [
+   "Complaint Status Flow",
+   "d_complaint_item — Properties",
+   "d_complaint_voices — Properties"
+  ],
+  "quiz": [
+   {
+    "q": "How many states are in the complaint status lifecycle?",
+    "o": [
+     "8",
+     "5",
+     "6",
+     "4"
+    ],
+    "a": 2,
+    "e": "The lifecycle has 6 states, from OPEN to CLOSED."
+   },
+   {
+    "q": "What does d_complaint_item.ticket_id point to?",
+    "o": [
+     "d_complaints.complaint_id",
+     "d_resp_team.emp_id",
+     "d_customers.customer_id"
+    ],
+    "a": 0,
+    "e": "ticket_id is a foreign key to d_complaints.complaint_id."
+   }
+  ]
+ },
+ {
+  "file": "s1-a-c03-d-complaints-attachment-properties-and-m.mp4",
+  "poster": "s1-a-c03-d-complaints-attachment-properties-and-m.jpg",
+  "part": "Part A",
+  "partTitle": "Part A — Understanding the Customer complaint Application",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20A%20%E2%80%94%20Understanding%20the%20Customer%20complaint%20Application",
+  "anchor": "d_complaints_attachment--properties",
+  "title": "d_complaints_attachment — Properties",
+  "dur": 134,
+  "kind": "concept",
+  "check": [
+   "d_complaints_attachment — Properties",
+   "d_customers — Properties",
+   "d_resp_team — Properties",
+   "Entity Relationships"
+  ],
+  "quiz": [
+   {
+    "q": "What is the relationship between d_complaints and d_complaint_item?",
+    "o": [
+     "One complaint has exactly one item",
+     "Many complaints share one item",
+     "One complaint has many items"
+    ],
+    "a": 2,
+    "e": "One complaint to many items, with the item as a child of the complaint."
+   },
+   {
+    "q": "Which relationship is non-primary?",
+    "o": [
+     "d_complaints to d_complaints_attachment",
+     "d_complaints to d_complaint_item",
+     "d_complaints to d_customers"
+    ],
+    "a": 2,
+    "e": "Items, voices and attachments are children; the customer link is a non-primary relation."
+   }
+  ]
+ },
+ {
+  "file": "s1-a-c04-pages-to-be-built-and-more.mp4",
+  "poster": "s1-a-c04-pages-to-be-built-and-more.jpg",
+  "part": "Part A",
+  "partTitle": "Part A — Understanding the Customer complaint Application",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20A%20%E2%80%94%20Understanding%20the%20Customer%20complaint%20Application",
+  "anchor": "pages-to-be-built",
+  "title": "Pages to be Built",
+  "dur": 84,
+  "kind": "concept",
+  "check": [
+   "Pages to be Built",
+   "Menu Structure",
+   "Naming Convention for This Training"
+  ],
+  "quiz": [
+   {
+    "q": "Which page handles the complaint list, search and detail view?",
+    "o": [
+     "p_home_page",
+     "p_customers",
+     "p_complaints"
+    ],
+    "a": 2,
+    "e": "p_complaints is the Complaint Management page; p_home_page shows summary tiles."
+   },
+   {
+    "q": "Following the naming convention, what is a valid Employee test user?",
+    "o": [
+     "employee_1",
+     "test_user",
+     "emp_pr0045 (emp_ plus your PRID)"
+    ],
+    "a": 2,
+    "e": "Test users follow emp_<prid>, for example emp_pr0045."
+   }
+  ]
+ },
+ {
+  "file": "s1-b-c05-workspace-hub-users-and-more.mp4",
+  "poster": "s1-b-c05-workspace-hub-users-and-more.jpg",
+  "part": "Part B",
+  "partTitle": "Part B — Workspace Hub: Users",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20B%20%E2%80%94%20Workspace%20Hub%20Users",
+  "anchor": null,
+  "title": "Workspace Hub: Users — overview",
+  "dur": 78,
+  "kind": "concept",
+  "check": [
+   "Navigating to the Workspace Hub",
+   "What Is a User?"
+  ],
+  "quiz": [
+   {
+    "q": "Who can see the Workspace Hub menu?",
+    "o": [
+     "Users assigned TESTER, DEVELOPER or SUPERADMIN",
+     "Every logged-in user",
+     "Only users with the Employee role"
+    ],
+    "a": 0,
+    "e": "The menu is visible to TESTER, DEVELOPER and SUPERADMIN users."
+   },
+   {
+    "q": "Which statement about a user is true?",
+    "o": [
+     "A user belongs to exactly one application",
+     "A user is created inside an application",
+     "A user exists independently of applications and gets roles per application"
+    ],
+    "a": 2,
+    "e": "You create the person first, then assign them to applications with roles separately."
+   }
+  ]
+ },
+ {
+  "file": "s1-b-creating-a-new-user.mp4",
+  "poster": "s1-b-creating-a-new-user.jpg",
+  "part": "Part B",
+  "partTitle": "Part B — Workspace Hub: Users",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20B%20%E2%80%94%20Workspace%20Hub%20Users",
+  "anchor": "creating-a-new-user",
+  "title": "Creating a New User",
+  "dur": 42,
+  "kind": "steps",
+  "check": [
+   "Navigate to Users",
+   "Click Create New User",
+   "Fill in User Details",
+   "Save the User"
+  ],
+  "quiz": [
+   {
+    "q": "What should you note after saving a new user?",
+    "o": [
+     "The browser session",
+     "The landscape URL",
+     "The User ID"
+    ],
+    "a": 2,
+    "e": "You will reference the User ID when assigning the user to the application."
+   },
+   {
+    "q": "Where do you start creating a user?",
+    "o": [
+     "Workspace Hub, then Users in the left navigation",
+     "Page Builder",
+     "Data Studio"
+    ],
+    "a": 0,
+    "e": "Open the Workspace Hub and click Users."
+   }
+  ]
+ },
+ {
+  "file": "s1-c-c06-what-is-an-application-in-klobase-and-un.mp4",
+  "poster": "s1-c-c06-what-is-an-application-in-klobase-and-un.jpg",
+  "part": "Part C",
+  "partTitle": "Part C — Workspace Hub: Apps & Roles",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20C%20%E2%80%94%20Workspace%20Hub%20Apps%20&%20Roles",
+  "anchor": "what-is-an-application-in-klobase",
+  "title": "What Is an Application in Klobase?",
+  "dur": 102,
+  "kind": "concept",
+  "check": [
+   "What Is an Application in Klobase?",
+   "Understanding Roles"
+  ],
+  "quiz": [
+   {
+    "q": "Which role takes effect when a user has several?",
+    "o": [
+     "The one with the highest precedence number",
+     "The first role created",
+     "The one with the lowest precedence number"
+    ],
+    "a": 2,
+    "e": "Lower number means higher priority."
+   },
+   {
+    "q": "What do system roles (MANAGER, DEVELOPER, TESTER) control?",
+    "o": [
+     "Access to dev tools such as Data Studio and Page Builder",
+     "What users see inside your pages",
+     "Which entities exist"
+    ],
+    "a": 0,
+    "e": "Application roles control runtime access; system roles control access to the dev tools."
+   }
+  ]
+ },
+ {
+  "file": "s1-c-creating-the-customer-complaint-applicat.mp4",
+  "poster": "s1-c-creating-the-customer-complaint-applicat.jpg",
+  "part": "Part C",
+  "partTitle": "Part C — Workspace Hub: Apps & Roles",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20C%20%E2%80%94%20Workspace%20Hub%20Apps%20&%20Roles",
+  "anchor": "creating-the-customer-complaint-application",
+  "title": "Creating the Customer complaint Application",
+  "dur": 39,
+  "kind": "steps",
+  "check": [
+   "Navigate to Apps",
+   "Click Create New App",
+   "Fill in Application Details",
+   "Save the Application"
+  ],
+  "quiz": [
+   {
+    "q": "What status does the new app show in the Apps list after saving?",
+    "o": [
+     "Draft",
+     "Active",
+     "Pending"
+    ],
+    "a": 1,
+    "e": "The app appears in the Apps list with Active status."
+   },
+   {
+    "q": "Where do you begin creating the application?",
+    "o": [
+     "Data Studio",
+     "Users page",
+     "Workspace Hub, then Apps in the left navigation"
+    ],
+    "a": 2,
+    "e": "Click Apps in the Workspace Hub, then Add to open the form."
+   }
+  ]
+ },
+ {
+  "file": "s1-c-creating-the-deliveryagent-role.mp4",
+  "poster": "s1-c-creating-the-deliveryagent-role.jpg",
+  "part": "Part C",
+  "partTitle": "Part C — Workspace Hub: Apps & Roles",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20C%20%E2%80%94%20Workspace%20Hub%20Apps%20&%20Roles",
+  "anchor": "creating-the-deliveryagent-role",
+  "title": "Creating the DeliveryAgent role",
+  "dur": 41,
+  "kind": "steps",
+  "check": [
+   "Open Your Application",
+   "Go to Roles & Users",
+   "Create the DeliveryAgent Role",
+   "Verify Roles Are Listed"
+  ],
+  "quiz": [
+   {
+    "q": "Which tab of the application do you open to add a role?",
+    "o": [
+     "Entities",
+     "Roles & Users",
+     "Pages"
+    ],
+    "a": 1,
+    "e": "Open the application, go to Roles & Users, then add under Application Roles."
+   },
+   {
+    "q": "What do you click to create the DeliveryAgent role?",
+    "o": [
+     "Create New User",
+     "Add under Application Roles",
+     "Update Schema"
+    ],
+    "a": 1,
+    "e": "Click Add, enter the Role Name, then Save."
+   }
+  ]
+ },
+ {
+  "file": "s1-d-c07-workspace-hub-app-assignment.mp4",
+  "poster": "s1-d-c07-workspace-hub-app-assignment.jpg",
+  "part": "Part D",
+  "partTitle": "Part D — Workspace Hub: App Assignment",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20D%20%E2%80%94%20Workspace%20Hub%20App%20Assignment",
+  "anchor": null,
+  "title": "Workspace Hub: App Assignment — overview",
+  "dur": 29,
+  "kind": "concept",
+  "check": [
+   "What app assignment does and why it is needed"
+  ],
+  "quiz": [
+   {
+    "q": "What happens if a user is not assigned to the application?",
+    "o": [
+     "They see it with limited access",
+     "They cannot see or open it",
+     "They see an empty application"
+    ],
+    "a": 1,
+    "e": "Without assignment a user cannot see or open the application."
+   },
+   {
+    "q": "How are users assigned to an application?",
+    "o": [
+     "With a page",
+     "With a role",
+     "With an entity"
+    ],
+    "a": 1,
+    "e": "Users are assigned to applications with roles."
+   }
+  ]
+ },
+ {
+  "file": "s1-d-assigning-the-customer-complaints-to-use.mp4",
+  "poster": "s1-d-assigning-the-customer-complaints-to-use.jpg",
+  "part": "Part D",
+  "partTitle": "Part D — Workspace Hub: App Assignment",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20D%20%E2%80%94%20Workspace%20Hub%20App%20Assignment",
+  "anchor": "assigning-the-customer-complaints-to-user-via-employee-role",
+  "title": "Assigning the customer complaints to user via employee role",
+  "dur": 28,
+  "kind": "steps",
+  "check": [
+   "Select the Employee Role",
+   "Add the Test User"
+  ],
+  "quiz": [
+   {
+    "q": "Which role do you click to assign the test user?",
+    "o": [
+     "Employee",
+     "DeliveryAgent",
+     "Manager"
+    ],
+    "a": 0,
+    "e": "In Roles & Users, click Employee, then Add."
+   },
+   {
+    "q": "After clicking Add, what do you select?",
+    "o": [
+     "The test user, then Save",
+     "The landscape URL",
+     "A new page"
+    ],
+    "a": 0,
+    "e": "Find the test user, select it and click Save."
+   }
+  ]
+ },
+ {
+  "file": "s1-d-verifying-the-assignment.mp4",
+  "poster": "s1-d-verifying-the-assignment.jpg",
+  "part": "Part D",
+  "partTitle": "Part D — Workspace Hub: App Assignment",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20D%20%E2%80%94%20Workspace%20Hub%20App%20Assignment",
+  "anchor": "verifying-the-assignment",
+  "title": "Verifying the Assignment",
+  "dur": 44,
+  "kind": "steps",
+  "check": [
+   "Open new profile / guest mode",
+   "Navigate to Your Landscape URL",
+   "Log In as the Test User",
+   "Verify the Application Is Visible"
+  ],
+  "quiz": [
+   {
+    "q": "Why verify in an Incognito or Private window?",
+    "o": [
+     "So it does not use your developer session",
+     "It is faster",
+     "It skips the password"
+    ],
+    "a": 0,
+    "e": "A private window keeps the developer session out of the test."
+   },
+   {
+    "q": "What confirms the assignment is correct?",
+    "o": [
+     "The application appears in the test user's menu",
+     "An email arrives",
+     "The user sees all pages"
+    ],
+    "a": 0,
+    "e": "It will be empty, as there are no pages yet, but its presence confirms the assignment."
+   }
+  ]
+ },
+ {
+  "file": "s1-d1-c08-what-is-a-team-group.mp4",
+  "poster": "s1-d1-c08-what-is-a-team-group.jpg",
+  "part": "Part D.1",
+  "partTitle": "Part D.1 — Team Groups: Bulk User Assignment",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20D.1%20%E2%80%94%20Team%20Groups%20Bulk%20User%20Assignment",
+  "anchor": "what-is-a-team-group",
+  "title": "What Is a Team Group?",
+  "dur": 96,
+  "kind": "concept",
+  "check": [
+   "What Is a Team Group?"
+  ],
+  "quiz": [
+   {
+    "q": "What problem do Team Groups solve?",
+    "o": [
+     "Hiding applications",
+     "Renaming roles",
+     "Onboarding many users in one step"
+    ],
+    "a": 2,
+    "e": "Assigning users one by one does not scale; groups bundle users once."
+   },
+   {
+    "q": "Which kind of Team Group is created automatically for every user?",
+    "o": [
+     "Group Team Group",
+     "Individual Team Group",
+     "App Collection"
+    ],
+    "a": 1,
+    "e": "Individual groups are created with the user account and are hidden by default."
+   }
+  ]
+ },
+ {
+  "file": "s1-d1-c09-scenario-onboarding-the-response-team.mp4",
+  "poster": "s1-d1-c09-scenario-onboarding-the-response-team.jpg",
+  "part": "Part D.1",
+  "partTitle": "Part D.1 — Team Groups: Bulk User Assignment",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20D.1%20%E2%80%94%20Team%20Groups%20Bulk%20User%20Assignment",
+  "anchor": "scenario--onboarding-the-response-team",
+  "title": "Scenario — Onboarding the Response Team",
+  "dur": 78,
+  "kind": "concept",
+  "check": [
+   "Scenario — Onboarding the Response Team"
+  ],
+  "quiz": [
+   {
+    "q": "What name pattern does the scenario use for the group?",
+    "o": [
+     "team_group_1",
+     "response_<prid>",
+     "grp_response_team_<prid>"
+    ],
+    "a": 2,
+    "e": "Name it grp_response_team_<prid>."
+   },
+   {
+    "q": "How do group members inherit the role assignment?",
+    "o": [
+     "Link the group to the App Collection",
+     "Log in as each member",
+     "Edit each user's profile"
+    ],
+    "a": 0,
+    "e": "Under the App Collections tab, add the Customer Complaints App Collection."
+   }
+  ]
+ },
+ {
+  "file": "s1-d1-c10-excel-upload-for-team-groups.mp4",
+  "poster": "s1-d1-c10-excel-upload-for-team-groups.jpg",
+  "part": "Part D.1",
+  "partTitle": "Part D.1 — Team Groups: Bulk User Assignment",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20D.1%20%E2%80%94%20Team%20Groups%20Bulk%20User%20Assignment",
+  "anchor": "excel-upload-for-team-groups",
+  "title": "Excel Upload for Team Groups",
+  "dur": 62,
+  "kind": "concept",
+  "check": [
+   "Excel Upload for Team Groups"
+  ],
+  "quiz": [
+   {
+    "q": "What does Excel upload for Team Groups do?",
+    "o": [
+     "Populates group membership from a spreadsheet",
+     "Deletes users",
+     "Creates applications"
+    ],
+    "a": 0,
+    "e": "It lets a spreadsheet of usernames fill the group without clicking through each user."
+   },
+   {
+    "q": "What happens to usernames that do not exist yet?",
+    "o": [
+     "The whole upload is silently ignored",
+     "They appear as pending or invalid members",
+     "They are created automatically"
+    ],
+    "a": 1,
+    "e": "This demonstrates the validation Procify performs on upload."
+   }
+  ]
+ },
+ {
+  "file": "s1-e-c11-understanding-the-importance-of-procify.mp4",
+  "poster": "s1-e-c11-understanding-the-importance-of-procify.jpg",
+  "part": "Part E",
+  "partTitle": "Part E — understanding the importance of Procify",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20E%20%E2%80%94%20understanding%20the%20importance%20of%20Procify",
+  "anchor": null,
+  "title": "Why Procify matters",
+  "dur": 56,
+  "kind": "concept",
+  "check": [
+   "Why Procify matters for building applications"
+  ],
+  "quiz": [
+   {
+    "q": "What does every application start with?",
+    "o": [
+     "A finished screen",
+     "A database",
+     "A requirements document (the BRD)"
+    ],
+    "a": 2,
+    "e": "Someone hands a developer a requirements document and says 'build this'."
+   },
+   {
+    "q": "What is the purpose of Part E?",
+    "o": [
+     "To create users",
+     "To build the Page Builder",
+     "To see what the traditional process involves and how much Procify removes"
+    ],
+    "a": 2,
+    "e": "It walks through the traditional steps before you use Procify."
+   }
+  ]
+ },
+ {
+  "file": "s1-e-c12-what-is-a-schema.mp4",
+  "poster": "s1-e-c12-what-is-a-schema.jpg",
+  "part": "Part E",
+  "partTitle": "Part E — understanding the importance of Procify",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20E%20%E2%80%94%20understanding%20the%20importance%20of%20Procify",
+  "anchor": "what-is-a-schema",
+  "title": "What Is a Schema?",
+  "dur": 63,
+  "kind": "concept",
+  "check": [
+   "What Is a Schema?"
+  ],
+  "quiz": [
+   {
+    "q": "What is a schema?",
+    "o": [
+     "A user role",
+     "A page layout",
+     "The complete definition of the data your application stores"
+    ],
+    "a": 2,
+    "e": "It covers what tables exist, their columns and data types."
+   },
+   {
+    "q": "Which of these does a schema describe?",
+    "o": [
+     "Login passwords",
+     "Tables, columns and their types",
+     "Menu icons"
+    ],
+    "a": 1,
+    "e": "A schema is the blueprint of the application's data."
+   }
+  ]
+ },
+ {
+  "file": "s1-e-c13-the-traditional-way-of-building-a-schema.mp4",
+  "poster": "s1-e-c13-the-traditional-way-of-building-a-schema.jpg",
+  "part": "Part E",
+  "partTitle": "Part E — understanding the importance of Procify",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20E%20%E2%80%94%20understanding%20the%20importance%20of%20Procify",
+  "anchor": "the-traditional-way-of-building-a-schema",
+  "title": "The Traditional Way of Building a Schema",
+  "dur": 149,
+  "kind": "concept",
+  "check": [
+   "The Traditional Way of Building a Schema"
+  ],
+  "quiz": [
+   {
+    "q": "What is the first step of the traditional way to build a schema?",
+    "o": [
+     "Click Save in Data Studio",
+     "Write SQL scripts (CREATE TABLE statements)",
+     "Run Update Schema"
+    ],
+    "a": 1,
+    "e": "A backend developer writes CREATE TABLE for each entity."
+   },
+   {
+    "q": "What is the pain of the traditional approach?",
+    "o": [
+     "One field change needs edits in several places",
+     "It needs no code",
+     "It has only one file"
+    ],
+    "a": 0,
+    "e": "A single change can touch four to six places."
+   }
+  ]
+ },
+ {
+  "file": "s1-e-c14-the-procify-way.mp4",
+  "poster": "s1-e-c14-the-procify-way.jpg",
+  "part": "Part E",
+  "partTitle": "Part E — understanding the importance of Procify",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20E%20%E2%80%94%20understanding%20the%20importance%20of%20Procify",
+  "anchor": "the-procify-way",
+  "title": "The Procify Way",
+  "dur": 129,
+  "kind": "concept",
+  "check": [
+   "The Procify Way"
+  ],
+  "quiz": [
+   {
+    "q": "In Procify, what replaces the ORM model class?",
+    "o": [
+     "The properties themselves",
+     "A test file",
+     "A SQL script"
+    ],
+    "a": 0,
+    "e": "Properties are the model."
+   },
+   {
+    "q": "How are database migrations handled?",
+    "o": [
+     "Click Update Schema and the platform runs ALTER TABLE",
+     "Write a migration script",
+     "Edit the database by hand"
+    ],
+    "a": 0,
+    "e": "The platform handles ALTER TABLE automatically."
+   }
+  ]
+ },
+ {
+  "file": "s1-e-c15-the-traditional-way-of-building-a-ui.mp4",
+  "poster": "s1-e-c15-the-traditional-way-of-building-a-ui.jpg",
+  "part": "Part E",
+  "partTitle": "Part E — understanding the importance of Procify",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20E%20%E2%80%94%20understanding%20the%20importance%20of%20Procify",
+  "anchor": "the-traditional-way-of-building-a-ui",
+  "title": "The Traditional Way of Building a UI",
+  "dur": 71,
+  "kind": "concept",
+  "check": [
+   "The Traditional Way of Building a UI"
+  ],
+  "quiz": [
+   {
+    "q": "How many layers does traditional screen development need?",
+    "o": [
+     "Five",
+     "Two",
+     "Three"
+    ],
+    "a": 0,
+    "e": "HTML template, CSS and more: five separate layers."
+   }
+  ]
+ },
+ {
+  "file": "s1-e-c16-the-procify-way-the-page-wizard-page-bui.mp4",
+  "poster": "s1-e-c16-the-procify-way-the-page-wizard-page-bui.jpg",
+  "part": "Part E",
+  "partTitle": "Part E — understanding the importance of Procify",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20E%20%E2%80%94%20understanding%20the%20importance%20of%20Procify",
+  "anchor": "the-procify-way--the-page-wizard--page-builder",
+  "title": "The Procify Way — The Page Wizard & Page Builder",
+  "dur": 68,
+  "kind": "concept",
+  "check": [
+   "The Procify Way — The Page Wizard & Page Builder"
+  ],
+  "quiz": [
+   {
+    "q": "What does the Page Builder replace the five layers with?",
+    "o": [
+     "Five new scripts",
+     "A SQL file",
+     "A single metadata configuration"
+    ],
+    "a": 2,
+    "e": "You configure the structure and the platform generates the screen."
+   }
+  ]
+ },
+ {
+  "file": "s1-f-c17-creating-the-d-complaints-entity-and-ini.mp4",
+  "poster": "s1-f-c17-creating-the-d-complaints-entity-and-ini.jpg",
+  "part": "Part F",
+  "partTitle": "Part F — Creating the d_complaints Entity and Initial Page Using the Wizard",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20F%20%E2%80%94%20Creating%20the%20d_complaints%20Entity%20and%20Initial%20Page%20Using%20the%20Wizard",
+  "anchor": null,
+  "title": "Part F overview & mandatory tasks",
+  "dur": 88,
+  "kind": "concept",
+  "check": [
+   "Session 1 Assignment",
+   "Mandatory Tasks"
+  ],
+  "quiz": [
+   {
+    "q": "What will Session 2 do with the screen you build now?",
+    "o": [
+     "Rebuild it step by step",
+     "Skip it",
+     "Delete it"
+    ],
+    "a": 0,
+    "e": "Session 2 rebuilds the same screen so you understand every level."
+   },
+   {
+    "q": "When must the mandatory tasks be done?",
+    "o": [
+     "After Session 4",
+     "Before Session 2",
+     "Whenever convenient"
+    ],
+    "a": 1,
+    "e": "The trainer verifies each item at the start of Session 2."
+   }
+  ]
+ },
+ {
+  "file": "s1-f-open-the-data-studio.mp4",
+  "poster": "s1-f-open-the-data-studio.jpg",
+  "part": "Part F",
+  "partTitle": "Part F — Creating the d_complaints Entity and Initial Page Using the Wizard",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20F%20%E2%80%94%20Creating%20the%20d_complaints%20Entity%20and%20Initial%20Page%20Using%20the%20Wizard",
+  "anchor": "f1--open-the-data-studio",
+  "title": "Open the Data Studio",
+  "dur": 35,
+  "kind": "steps",
+  "check": [
+   "Log in to the platform as your developer account.",
+   "From the main menu, expand Design Studio → select Data Studio.",
+   "In the application dropdown at the top of the tree, select your app:…",
+   "The tree is currently empty. You will add d_complaints now."
+  ],
+  "quiz": [
+   {
+    "q": "Which menu path opens Data Studio?",
+    "o": [
+     "My Workspace, then Help Center",
+     "Workspace Hub, then Apps",
+     "Design Studio, then Data Studio"
+    ],
+    "a": 2,
+    "e": "Expand Design Studio and select Data Studio."
+   },
+   {
+    "q": "What does the tree show when you first open your app?",
+    "o": [
+     "It is empty",
+     "Six entities",
+     "Three pages"
+    ],
+    "a": 0,
+    "e": "You add d_complaints now."
+   }
+  ]
+ },
+ {
+  "file": "s1-f-create-the-d-complaints-entity.mp4",
+  "poster": "s1-f-create-the-d-complaints-entity.jpg",
+  "part": "Part F",
+  "partTitle": "Part F — Creating the d_complaints Entity and Initial Page Using the Wizard",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20F%20%E2%80%94%20Creating%20the%20d_complaints%20Entity%20and%20Initial%20Page%20Using%20the%20Wizard",
+  "anchor": "f2--create-the-d_complaints-entity",
+  "title": "Create the d_complaints Entity",
+  "dur": 39,
+  "kind": "steps",
+  "check": [
+   "Click the + button in the tree → select Entity. The entity creation dialog opens.",
+   "Entity ID: d_complaints. Click Create.",
+   "When prompted for the Primary Key — Property ID: complaint_id | Kind: Primary |…",
+   "Click Save. d_complaints appear in the left tree."
+  ],
+  "quiz": [
+   {
+    "q": "What is the primary key property for d_complaints?",
+    "o": [
+     "complaint_id, Primary, Auto Number",
+     "item_id, Primary, String",
+     "emp_id, Regular, String"
+    ],
+    "a": 0,
+    "e": "The prompt asks for Property ID complaint_id, Kind Primary, Data Type Auto Number."
+   },
+   {
+    "q": "What do you click first to create the entity?",
+    "o": [
+     "The + button in the tree, then Entity",
+     "Update Schema",
+     "Show Full Preview"
+    ],
+    "a": 0,
+    "e": "Click + in the tree and select Entity."
+   }
+  ]
+ },
+ {
+  "file": "s1-f-add-all-properties-to-d-complaints.mp4",
+  "poster": "s1-f-add-all-properties-to-d-complaints.jpg",
+  "part": "Part F",
+  "partTitle": "Part F — Creating the d_complaints Entity and Initial Page Using the Wizard",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20F%20%E2%80%94%20Creating%20the%20d_complaints%20Entity%20and%20Initial%20Page%20Using%20the%20Wizard",
+  "anchor": "f3--add-all-properties-to-d_complaints",
+  "title": "Add All Properties to d_complaints",
+  "dur": 53,
+  "kind": "steps",
+  "check": [
+   "Click on d_complaints in the tree to select it.",
+   "Click on the Properties tab in the detail panel.",
+   "Click the + button to add a new property. The qualifier selection menu opens.",
+   "Select the qualifier (Regular for most properties) → fill in Property ID, Data…",
+   "Toggle key attributes where required: Required Mandatory for complaint_desc.",
+   "Click Save after each batch of properties.",
+   "Repeat for all 20 properties listed in the d_complaints table in Part A."
+  ],
+  "quiz": [
+   {
+    "q": "How many properties do you add to d_complaints?",
+    "o": [
+     "12",
+     "6",
+     "20"
+    ],
+    "a": 2,
+    "e": "Repeat for all 20 properties listed in Part A."
+   },
+   {
+    "q": "Which property gets the Required Mandatory attribute?",
+    "o": [
+     "priority",
+     "complaint_desc",
+     "complaint_id"
+    ],
+    "a": 1,
+    "e": "Toggle Required Mandatory for complaint_desc."
+   }
+  ]
+ },
+ {
+  "file": "s1-f-create-test-data.mp4",
+  "poster": "s1-f-create-test-data.jpg",
+  "part": "Part F",
+  "partTitle": "Part F — Creating the d_complaints Entity and Initial Page Using the Wizard",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20F%20%E2%80%94%20Creating%20the%20d_complaints%20Entity%20and%20Initial%20Page%20Using%20the%20Wizard",
+  "anchor": "f5--create-test-data",
+  "title": "Create Test Data",
+  "dur": 54,
+  "kind": "steps",
+  "check": [
+   "Click d_complaints in the tree → Toolbar → Data Browser → Execute → Add.",
+   "Add test record 1: complaint_desc: \"Product quality issue with batch B-101\" |…",
+   "Add test record 2: complaint_desc: \"Delayed delivery for order ORD-2025-001\" |…",
+   "Add test record 3: complaint_desc: \"Billing discrepancy on invoice INV-4521\" |…"
+  ],
+  "quiz": [
+   {
+    "q": "How many test records do you create?",
+    "o": [
+     "1",
+     "3",
+     "10"
+    ],
+    "a": 1,
+    "e": "Three records, with priorities High, Medium and Low."
+   },
+   {
+    "q": "Where do you add test data?",
+    "o": [
+     "Page Builder",
+     "Toolbar, then Data Browser, then Execute, then Add",
+     "Workspace Hub, then Users"
+    ],
+    "a": 1,
+    "e": "Select d_complaints in the tree and use the toolbar's Data Browser."
+   }
+  ]
+ },
+ {
+  "file": "s1-f-create-the-complaints-page-using-the-wiz.mp4",
+  "poster": "s1-f-create-the-complaints-page-using-the-wiz.jpg",
+  "part": "Part F",
+  "partTitle": "Part F — Creating the d_complaints Entity and Initial Page Using the Wizard",
+  "page": "/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/Part%20F%20%E2%80%94%20Creating%20the%20d_complaints%20Entity%20and%20Initial%20Page%20Using%20the%20Wizard",
+  "anchor": "f6--create-the-complaints-page-using-the-wizard",
+  "title": "Create the Complaints Page Using the Wizard",
+  "dur": 79,
+  "kind": "steps",
+  "check": [
+   "From the main menu, open Page Builder (under Design Studio).",
+   "In the application dropdown, select customer_complaints_ .",
+   "Click the Edit icon → click the + icon → select Create Page from Wizard.",
+   "Page ID: p_complaints | Title: Complaints | Lead Entity: d_complaints. Click Next.",
+   "Select the page template: List & Detail (this generates a search bar, a card list,…",
+   "In the entity property selection screen, tick all properties you want on the list…",
+   "In the detail form selection, tick all properties. Click Generate.",
+   "The wizard creates the full page hierarchy automatically. Click Save.",
+   "Click Show Full Preview to verify the three test complaint records appear as cards…"
+  ],
+  "quiz": [
+   {
+    "q": "Which page template do you choose in the wizard?",
+    "o": [
+     "Form only",
+     "Dashboard",
+     "List & Detail"
+    ],
+    "a": 2,
+    "e": "It generates a search bar, a card list and a detail form."
+   },
+   {
+    "q": "What Page ID do you enter?",
+    "o": [
+     "p_home_page",
+     "d_complaints",
+     "p_complaints"
+    ],
+    "a": 2,
+    "e": "Page ID p_complaints, Title Complaints, Lead Entity d_complaints."
+   }
+  ]
+ }
+]

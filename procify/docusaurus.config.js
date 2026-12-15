@@ -457,6 +457,8 @@ const config = {
     require.resolve('./src/clientModules/apiLinks.js'),
     require.resolve('./src/clientModules/appearance.js'),
     require.resolve('./src/clientModules/trainingLanding.js'),
+    require.resolve('./src/clientModules/breadcrumbLinks.js'),
+    require.resolve('./src/clientModules/videoChapters.js'),
   ],
  
   onBrokenLinks: 'warn',
@@ -655,6 +657,13 @@ const config = {
         documentationDropdown,
 
         ...guideDropdowns,
+
+        // Learning dashboard: modules, objectives, step-by-step topics and completion status (static/training)
+        {href: '/Procify_Documentation/training/index.html?v=3', label: 'My Training', position: 'left'},
+
+        // App Teams blogs and the Community (questions and answers): two separate sections
+        {to: '/blogs', label: 'Blogs', position: 'left'},
+        {to: '/community', label: 'Community', position: 'left'},
  
         // Logout (shown only behind Cloudflare Access, see src/components/AccessNavItem.js)
         {type: 'custom-newsBell', position: 'right'},

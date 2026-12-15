@@ -1259,3 +1259,26 @@ a.pss:hover .pss-b{background:#DCDAD8}
 /* ===== Session quiz embed ===== */
 iframe.proc-quiz{width:100%;height:820px;border:0;border-radius:16px;display:block;margin:0 0 24px;background:#0A0808}
 @media(max-width:600px){iframe.proc-quiz{height:900px}}
+
+/* Clickable breadcrumb folders (src/clientModules/breadcrumbLinks.js) */
+.breadcrumbs__link[data-bc]{cursor:pointer}
+.breadcrumbs__link[data-bc]:hover{background:var(--ifm-breadcrumb-item-background-active,#f0efee);color:#E61E25}
+
+/* video chapters */
+.pv-open{position:absolute;top:14px;right:14px;z-index:5;padding:9px 16px;border-radius:999px;background:#E61E25;color:#fff!important;font:700 14px/1 'Work Sans',sans-serif;text-decoration:none!important;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .15s,opacity .2s}
+.pv-open:hover{transform:translateY(-1px);background:#c9171d}
+.pv-chap{margin:14px 0 26px;border:1px solid #DCDAD8;border-radius:14px;overflow:hidden;background:#fff}
+.pv-h{padding:12px 18px;background:#0A0808;color:#fff;font:700 15px 'Work Sans',sans-serif;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pv-h span{font-weight:500;color:#C9C8C8;font-size:13px}
+.pv-list{max-height:340px;overflow:auto;padding:6px}
+.pv-row{display:flex;align-items:center;gap:6px;border-radius:8px}
+.pv-row:hover{background:#F8F7F6}
+.pv-row.pv-on{background:#FDECEC;box-shadow:inset 4px 0 0 #E61E25}
+.pv-go{flex:1;display:flex;gap:12px;align-items:baseline;text-align:left;border:0;background:none;cursor:pointer;padding:8px 10px;font:500 15px 'Work Sans',sans-serif;color:#141111}
+.pv-go b{flex:none;width:52px;font:700 13px 'JetBrains Mono',monospace;color:#E61E25}
+.pv-part .pv-go{font-weight:700;padding-top:12px}
+.pv-part{margin-top:4px;border-top:1px solid #EEECEA}
+.pv-ex{flex:none;padding:6px 12px;font-weight:700;color:#E61E25!important;text-decoration:none!important;border-radius:6px}
+.pv-ex:hover{background:#E61E25;color:#fff!important}
+[data-theme='dark'] .pv-chap{background:#141111;border-color:#3A3636}
+[data-theme='dark'] .pv-go{color:#fff}[data-theme='dark'] .pv-row:hover{background:#1f1b1b}[data-theme='dark'] .pv-row.pv-on{background:#2a1414}
