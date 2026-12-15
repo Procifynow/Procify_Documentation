@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Community — Procify</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E61E25;--ink:#0A0808;--bg:#F6F4F3;--card:#fff;--line:#E7E3E1;--mut:#6B6564;--ok:#2E9E5B}
+*{box-sizing:border-box}body{margin:0;font-family:'Work Sans',Arimo,system-ui,sans-serif;background:var(--bg);color:#141111;line-height:1.5}
+a{color:inherit}button,input,select,textarea{font:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:26px;height:62px}
+.top h1{margin:0;font-size:20px;letter-spacing:-.01em;white-space:nowrap}.top h1 span{color:#ff7c80}
+.nav{display:flex;gap:4px}.nav button{background:none;border:0;color:#cfc9c7;padding:9px 14px;border-radius:9px;font-weight:600;cursor:pointer;font-size:14px}.nav button:hover{background:#1b1717}.nav button.on{color:#fff;box-shadow:inset 0 -3px 0 var(--red);border-radius:0}
+.top .sp{flex:1}
+.btn{border:0;background:var(--red);color:#fff;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer}.btn:hover{filter:brightness(1.08)}.btn.o{background:#fff;color:#141111;border:1.5px solid #141111}.btn.sm{padding:6px 12px;font-size:13px;border-radius:8px}.btn.g{background:none;color:var(--mut);border:1px solid var(--line)}
+.ic{position:relative;background:#1b1717;border:0;color:#fff;width:38px;height:38px;border-radius:50%;cursor:pointer;font-weight:700}.ic i{position:absolute;right:-3px;top:-3px;background:var(--red);color:#fff;border-radius:10px;min-width:18px;height:18px;font:700 11px/18px 'Work Sans';font-style:normal;text-align:center}
+.prev{background:#fff4d6;border-bottom:1px solid #f0dd9f;font-size:13px;color:#5b4a0c}.prev .wrap{padding-top:7px;padding-bottom:7px}
+.head{padding:26px 0 10px}.head h2{margin:0 0 4px;font-size:30px;letter-spacing:-.02em}.head p{margin:0;color:var(--mut)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:14px 0 8px}
+.tools input[type=text],.tools select{padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:14px}.tools input[type=text]{flex:1;min-width:220px}
+.tagsel{position:relative}.tagsel>button{padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:14px;cursor:pointer;min-width:230px;text-align:left;color:var(--mut)}
+.pop{position:absolute;top:calc(100% + 4px);left:0;z-index:20;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.14);padding:8px;width:280px;max-height:300px;overflow:auto}
+.pop label{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:7px;cursor:pointer;font-size:14px}.pop label:hover{background:#f6f4f3}.pop input{accent-color:var(--red)}.pop .n{margin-left:auto;color:var(--mut);font-size:12px}
+.fb{display:flex;gap:18px;align-items:center;font-size:14px;color:var(--mut);margin:8px 0 14px;flex-wrap:wrap}.fb label{display:flex;gap:6px;align-items:center;cursor:pointer;color:#141111}.fb input{accent-color:var(--red)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--mut);background:#fff}.chip b{cursor:pointer;color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px;padding-bottom:60px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:9px;cursor:pointer;transition:.15s}
+.q:hover{border-color:var(--red);box-shadow:0 10px 26px rgba(0,0,0,.08);transform:translateY(-2px)}
+.q h3{margin:0;font-size:16.5px;line-height:1.35}.q p{margin:0;color:var(--mut);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.q .ft{margin-top:auto;display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);padding-top:10px;font-size:12.5px;color:var(--mut)}
+.q .ft .cn{display:flex;gap:12px;text-align:center}.q .ft .cn div b{display:block;font-size:16px;color:#141111}
+.q .ft .who{margin-left:auto;text-align:right}
+.tm{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--red)}
+.ok{color:var(--ok);font-weight:700;font-size:12px}.smp{background:#eee;color:#555;border-radius:5px;font-size:10.5px;padding:1px 7px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.empty{padding:50px;text-align:center;color:var(--mut);background:#fff;border:1px dashed var(--line);border-radius:14px;grid-column:1/-1}
+.det{max-width:900px;margin:0 auto;padding:22px 0 80px}
+.back{border:0;background:none;color:var(--red);font-weight:700;cursor:pointer;padding:0;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:16px}
+.row{display:flex;gap:16px}.vt{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:44px}
+.vt button{width:38px;height:34px;border-radius:9px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px}.vt button.on{background:var(--red);border-color:var(--red);color:#fff}.vt b{font-size:17px}
+.vt .acc{color:var(--ok);font-size:26px;line-height:1;margin-top:4px}
+.det h1{margin:0 0 8px;font-size:26px;line-height:1.25}.meta{font-size:13px;color:var(--mut);margin:6px 0 10px}
+.body{font-size:15.5px;line-height:1.65;overflow-wrap:anywhere}.body p{margin:0 0 10px}.body a{color:var(--red)}.body code{background:#ece8e6;border-radius:5px;padding:1px 6px;font-size:.9em}.body pre{background:var(--ink);color:#f3eeec;padding:12px 14px;border-radius:10px;overflow:auto}.body pre code{background:none}
+.body img,.att img{max-width:100%;border-radius:10px;margin-top:8px;border:1px solid var(--line)}
+.ans.best{border-color:var(--ok);box-shadow:0 0 0 2px rgba(46,158,91,.15)}
+.cm{margin:10px 0 0 60px;border-top:1px solid var(--line);padding-top:8px;font-size:13.5px}.cm div{padding:4px 0;color:#2b2625}.cm small{color:var(--mut)}
+.act{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;margin-left:60px}
+textarea,.in{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}textarea{min-height:110px;resize:vertical}
+.bn{background:#fdecec;border:1px solid #f4bcbc;color:#7a1217;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:14px}
+.mod{position:fixed;inset:0;background:rgba(10,8,8,.55);display:flex;align-items:flex-start;justify-content:center;padding:50px 16px;overflow:auto;z-index:50}
+.mb{background:#fff;border-radius:16px;width:min(640px,100%);padding:24px 26px}.mb h2{margin:0 0 14px}.mb label{display:block;font-weight:600;font-size:13.5px;margin:12px 0 5px}.mb .hint{font-weight:400;color:var(--mut)}
+.mb .ft2{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.pnl{position:absolute;right:28px;top:60px;width:340px;background:#fff;color:#141111;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.2);z-index:40;max-height:420px;overflow:auto}
+.pnl h4{margin:0;padding:12px 16px;border-bottom:1px solid var(--line)}.pnl a{display:block;padding:11px 16px;border-bottom:1px solid var(--line);font-size:14px;cursor:pointer;text-decoration:none}.pnl a:hover{background:#f6f4f3}.pnl small{color:var(--mut);display:block}
+.err{color:#b3171d;font-size:13px;margin-top:6px}
+.tg2{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;padding-bottom:60px}.tg2 .q h3{font-size:16px}
+</style></head><body>
+<div id="app"></div>
+<script>
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const G='/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/';
+const TEAMS=['KloBase','BOL','ADM','UI Controls','EAM','Procify AI','General','Feedback'];
+const KEY='procify-community-v1';
+const S1='Session%201%20%E2%80%94%20Platform%20Setup%20&%20Account%20Management/';
+const seed=()=>{const t=Date.now(),h=3600e3,u={name:'Sample user',designation:'Example',team:'KloBase'};
+ const A=(id,body,ago,acc)=>({id,body,author:{name:'Sample answer',designation:'Example',team:'KloBase'},ts:t-ago*h,votes:{},comments:[]});
+ return[
+ {id:'s1',sample:1,title:'How do I give a new user access to the Customer Complaint application?',body:'I created a new user in the Workspace Hub, but they cannot see the application. What is the order of steps?',team:'KloBase',tags:['workspace-hub','users','roles'],author:u,ts:t-30*h,views:41,closed:0,accepted:'s1a',answers:[
+  Object.assign(A('s1a','Create the user, make sure the application has a role (for example an employee role), then assign the application to the user **through that role**. The training guide walks through each step:\n[Part B: Workspace Hub Users]('+G+S1+'Part%20B%20%E2%80%94%20Workspace%20Hub%20Users) and [Part D: Workspace Hub App Assignment]('+G+S1+'Part%20D%20%E2%80%94%20Workspace%20Hub%20App%20Assignment).',22),{votes:{a:1,b:1,c:1}})],votes:{a:1,b:1}},
+ {id:'s2',sample:1,title:'What is a Team Group, and when should I use one?',body:'I need to give the same application to many users. Is there a faster way than assigning them one by one?',team:'KloBase',tags:['team-groups','workspace-hub'],author:u,ts:t-20*h,views:28,closed:0,accepted:null,answers:[
+  Object.assign(A('s2a','A Team Group bundles several users so you can assign them to an application in one bulk step instead of one at a time. See [Part D.1: Team Groups Bulk User Assignment]('+G+S1+'Part%20D.1%20%E2%80%94%20Team%20Groups%20Bulk%20User%20Assignment).',14),{votes:{a:1,b:1}})],votes:{a:1}},
+ {id:'s3',sample:1,title:'Where do I find Data Studio and Page Builder?',body:'The training mentions both tools. Which menu are they under?',team:'BOL',tags:['data-studio','page-builder'],author:u,ts:t-9*h,views:17,closed:0,accepted:null,answers:[
+  A('s3a','Both sit under the **Design Studio** menu: Data Studio for entities and Page Builder for pages. Session 2 introduces each tool.',6)],votes:{a:1}},
+ {id:'s4',sample:1,title:'How do I make entity IDs number automatically?',body:'Each complaint should get its own number when it is created. Where is this set up?',team:'BOL',tags:['id-series','entities'],author:u,ts:t-4*h,views:9,closed:0,accepted:null,answers:[
+  A('s4a','Use an **ID series**. Session 3, Part C covers setting one up and testing it.',2)],votes:{}},
+ {id:'s5',sample:1,title:'Can a value help show a different label from the value that is stored?',body:'I want users to pick a readable label in a dropdown while the entity stores a code.',team:'UI Controls',tags:['value-help','dropdown'],author:u,ts:t-1*h,views:3,closed:0,accepted:null,answers:[],votes:{}}]};
+let D;try{D=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!D||!D.q)D={q:seed(),me:{name:'',designation:'',team:'',mod:false},seen:0};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){alert('Could not save: browser storage is full. Remove an attached image and try again.')}};
+const me=()=>D.me;const meN=()=>D.me.name.trim();
+const V={tab:'q',f:'all',team:'',sort:'recent',q:'',tags:new Set(),pop:false,modal:null,panel:null,draft:{}};
+function inl(s){return esc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code>$1</code>')}
+function mdq(s){const parts=String(s).replace(/\r/g,'').split(/```/);return parts.map((p,i)=>i%2?`<pre><code>${esc(p.replace(/^\w*\n/,''))}</code></pre>`:p.split(/\n{2,}/).filter(x=>x.trim()).map(x=>`<p>${inl(x).replace(/\n/g,'<br>')}</p>`).join('')).join('')}
+const ago=ts=>{const m=Math.max(1,Math.round((Date.now()-ts)/6e4));if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<48)return h+(h==1?' hour ago':' hours ago');return Math.round(h/24)+' days ago'};
+const nv=o=>Object.keys(o||{}).length;
+const isMod=()=>D.me.mod;const own=q=>meN()&&q.author.name===meN();
+const status=q=>!q.answers.length?'none':q.accepted?'answered':'open';
+function match(q){const t=(q.title+' '+q.body+' '+q.tags.join(' ')+' '+q.answers.map(a=>a.body).join(' ')).toLowerCase();
+ if(V.q&&!t.includes(V.q.toLowerCase()))return false;if(V.team&&q.team!==V.team)return false;
+ if(V.tags.size&&![...V.tags].every(x=>q.tags.includes(x)))return false;
+ if(V.f==='answered'&&status(q)!=='answered')return false;if(V.f==='unanswered'&&status(q)==='answered')return false;if(V.f==='none'&&status(q)!=='none')return false;return true}
+const qcard=q=>`<div class="q" data-q="${q.id}"><span class="tm">${esc(q.team)} ${q.sample?'<span class="smp">Sample</span>':''} ${q.closed?'<span class="smp">Closed</span>':''}</span><h3>${esc(q.title)}</h3><p>${esc(q.body)}</p><div class="chips">${q.tags.map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</div><div class="ft"><div class="cn"><div><b>${q.answers.length}</b>answers</div><div><b>${nv(q.votes)}</b>votes</div><div><b>${q.views}</b>views</div></div><div class="who">${esc(q.author.name)}<br>asked ${ago(q.ts)}${q.accepted?'<br><span class="ok">✓ Accepted answer</span>':''}</div></div></div>`;
+function notifs(){const n=meN();if(!n)return[];const r=[];D.q.filter(q=>q.author.name===n).forEach(q=>q.answers.forEach(a=>{if(a.author.name!==n)r.push({q,ts:a.ts,t:`${a.author.name} answered`})}));return r.sort((a,b)=>b.ts-a.ts)}
+function header(){const N=notifs(),un=N.filter(x=>x.ts>D.seen).length;const ini=meN()?meN().split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase():'?';
+ return`<div class="top"><div class="wrap"><h1>Procify <span>Community</span></h1><div class="nav"><button data-tab="q" class="${V.tab=='q'?'on':''}">Questions</button><button data-tab="tags" class="${V.tab=='tags'?'on':''}">Tags</button><button data-tab="teams" class="${V.tab=='teams'?'on':''}">Teams</button></div><div class="sp"></div><button class="btn" id="ask">Ask a question</button><button class="ic" id="bell" title="Notifications">🔔${un?`<i>${un}</i>`:''}</button><button class="ic" id="prof" title="Your profile">${esc(ini)}</button></div></div>
+${V.panel==='bell'?`<div class="pnl"><h4>Notifications</h4>${N.length?N.slice(0,12).map(x=>`<a data-q="${x.q.id}">${esc(x.t)}<small>${esc(x.q.title)} · ${ago(x.ts)}</small></a>`).join(''):'<a><small>No replies to your questions yet. Email notifications need a connected forum backend.</small></a>'}</div>`:''}
+<div class="prev"><div class="wrap"><b>Preview.</b> Questions and answers are saved in this browser only, so other people cannot see them yet. Sign-in, shared posts and email notifications start when a forum backend is connected. Sample items are marked.</div></div>`}
+function listView(){const tags=[...new Set(D.q.flatMap(q=>q.tags))].sort();const L=D.q.filter(match);
+ L.sort(V.sort==='votes'?(a,b)=>nv(b.votes)-nv(a.votes)||b.ts-a.ts:V.sort==='answers'?(a,b)=>b.answers.length-a.answers.length||b.ts-a.ts:(a,b)=>b.ts-a.ts);
+ return`<div class="wrap"><div class="head"><h2>All questions</h2><p>Browse the questions and answers below, or filter and sort to narrow your results.</p></div>
+<div class="tools"><input type="text" id="sq" placeholder="Filter questions" value="${esc(V.q)}"><div class="tagsel"><button id="tgb">${V.tags.size?V.tags.size+' tag'+(V.tags.size>1?'s':'')+' selected':'Select up to 5 tags to filter'} ▾</button>${V.pop?`<div class="pop">${tags.map(t=>`<label><input type="checkbox" data-tag="${esc(t)}" ${V.tags.has(t)?'checked':''} ${!V.tags.has(t)&&V.tags.size>=5?'disabled':''}> ${esc(t)}<span class="n">${D.q.filter(q=>q.tags.includes(t)).length}</span></label>`).join('')}</div>`:''}</div>
+<select id="tm"><option value="">All teams</option>${TEAMS.map(t=>`<option ${V.team==t?'selected':''}>${t}</option>`).join('')}</select>
+<select id="so"><option value="recent" ${V.sort=='recent'?'selected':''}>Sort by most recent</option><option value="votes" ${V.sort=='votes'?'selected':''}>Sort by most votes</option><option value="answers" ${V.sort=='answers'?'selected':''}>Sort by most answers</option></select></div>
+<div class="fb">Filter questions by: ${[['all','All'],['answered','Answered'],['unanswered','Unanswered'],['none','No answer']].map(([k,l])=>`<label><input type="radio" name="f" value="${k}" ${V.f==k?'checked':''}> ${l}</label>`).join('')}${V.tags.size?`<span class="chips">${[...V.tags].map(t=>`<span class="chip">${esc(t)} <b data-rt="${esc(t)}">×</b></span>`).join('')}</span>`:''}<span style="margin-left:auto">${L.length} question${L.length==1?'':'s'}</span></div>
+<div class="grid">${L.length?L.map(qcard).join(''):'<div class="empty">No questions match. Try another filter, or ask the first question.</div>'}</div></div>`}
+function tagsView(){const m={};D.q.forEach(q=>q.tags.forEach(t=>m[t]=(m[t]||0)+1));const e=Object.entries(m).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+ return`<div class="wrap"><div class="head"><h2>Tags</h2><p>Click a tag to see its questions.</p></div><div class="tg2">${e.map(([t,n])=>`<div class="q" data-tagpick="${esc(t)}"><h3>${esc(t)}</h3><p>${n} question${n>1?'s':''}</p></div>`).join('')}</div></div>`}
+function teamsView(){return`<div class="wrap"><div class="head"><h2>Teams</h2><p>One discussion category per application team, plus General and Feedback.</p></div><div class="tg2">${TEAMS.map(t=>{const n=D.q.filter(q=>q.team===t).length;return`<div class="q" data-teampick="${esc(t)}"><h3>${esc(t)}</h3><p>${n} question${n==1?'':'s'}</p></div>`}).join('')}</div></div>`}
+function ansHtml(q,a){const best=q.accepted===a.id,vote=a.votes[meN()||'?'];
+ return`<div class="card ans ${best?'best':''}"><div class="row"><div class="vt"><button data-av="${a.id}" class="${vote?'on':''}" title="Upvote">▲</button><b>${nv(a.votes)}</b>${best?'<span class="acc" title="Accepted answer">✓</span>':''}</div><div style="flex:1"><div class="body">${mdq(a.body)}${a.img?`<img src="${a.img}" alt="Attachment">`:''}</div><div class="meta">${esc(a.author.name)}${a.author.designation?', '+esc(a.author.designation):''} · answered ${ago(a.ts)}${best?' · <span class="ok">Accepted answer</span>':''}</div></div></div>
+${a.comments.length?`<div class="cm">${a.comments.map(c=>`<div>${esc(c.body)} <small>— ${esc(c.author)} · ${ago(c.ts)}</small></div>`).join('')}</div>`:''}
+<div class="act">${!q.closed?`<button class="btn sm g" data-cm="${a.id}">Comment</button>`:''}${(own(q)||isMod())?`<button class="btn sm g" data-acc="${a.id}">${best?'Remove accepted mark':'Accept as best answer'}</button>`:''}${(isMod()||a.author.name===meN())&&meN()?`<button class="btn sm g" data-da="${a.id}">Delete</button>`:''}</div></div>`}
+function detail(q){q.views=q.views;const A=[...q.answers].sort((a,b)=>(q.accepted===b.id)-(q.accepted===a.id)||nv(b.votes)-nv(a.votes)||a.ts-b.ts);const vote=q.votes[meN()||'?'];
+ return`<div class="wrap"><div class="det"><button class="back" id="bk">← All questions</button>${q.closed?'<div class="bn">This discussion is closed. No new answers or comments.</div>':''}
+<div class="card"><div class="row"><div class="vt"><button data-qv="1" class="${vote?'on':''}" title="Upvote">▲</button><b>${nv(q.votes)}</b></div><div style="flex:1"><span class="tm">${esc(q.team)} ${q.sample?'<span class="smp">Sample</span>':''}</span><h1>${esc(q.title)}</h1><div class="body">${mdq(q.body)}${q.img?`<img src="${q.img}" alt="Attachment">`:''}</div><div class="chips" style="margin-top:10px">${q.tags.map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</div><div class="meta">${esc(q.author.name)}${q.author.designation?', '+esc(q.author.designation):''}${q.author.team?' · '+esc(q.author.team):''} · asked ${ago(q.ts)} · ${q.views} views</div>
+${(own(q)||isMod())?`<div style="display:flex;gap:8px;margin-top:6px"><button class="btn sm g" data-cl="1">${q.closed?'Reopen discussion':'Close discussion'}</button><button class="btn sm g" data-dq="1">Delete</button></div>`:''}</div></div></div>
+<h3>${q.answers.length} answer${q.answers.length==1?'':'s'}</h3>${A.map(a=>ansHtml(q,a)).join('')||'<div class="empty" style="margin-bottom:16px">No answers yet. Be the first to help.</div>'}
+${q.closed?'':`<div class="card"><h3 style="margin-top:0">Your answer</h3><textarea id="an" placeholder="Share what worked. Use **bold**, \`code\` and [links](https://…)."></textarea><div style="display:flex;gap:10px;align-items:center;margin-top:10px"><input type="file" id="anf" accept="image/*"><span style="flex:1"></span><button class="btn" id="pa">Post answer</button></div><div class="err" id="ae"></div></div>`}</div></div>`}
+function modal(){if(V.modal==='prof')return`<div class="mod"><div class="mb"><h2>Your profile</h2><label>Name</label><input class="in" id="pn" value="${esc(me().name)}"><label>Designation</label><input class="in" id="pd" value="${esc(me().designation)}"><label>Application team</label><select class="in" id="pt"><option value="">Choose…</option>${TEAMS.map(t=>`<option ${me().team==t?'selected':''}>${t}</option>`).join('')}</select><label><input type="checkbox" id="pm" ${me().mod?'checked':''}> Moderator mode <span class="hint">(preview: lets you close, delete and accept on any post)</span></label><div class="ft2"><button class="btn g" data-close="1">Cancel</button><button class="btn" id="ps">Save</button></div></div></div>`;
+ if(V.modal==='ask'){const d=V.draft;return`<div class="mod"><div class="mb"><h2>Ask a question</h2><label>Title</label><input class="in" id="at" maxlength="150" placeholder="Be specific, like you are asking a colleague" value="${esc(d.t||'')}"><label>Details</label><textarea id="ab" placeholder="What are you trying to do? What did you try? Include any error text.">${esc(d.b||'')}</textarea><label>Application team</label><select class="in" id="atm">${TEAMS.map(t=>`<option ${d.tm==t?'selected':''}>${t}</option>`).join('')}</select><label>Tags <span class="hint">(up to 5, separated by commas)</span></label><input class="in" id="atg" placeholder="e.g. workspace-hub, roles" value="${esc(d.g||'')}"><label>Screenshot <span class="hint">(optional, image up to 400 KB)</span></label><input type="file" id="af" accept="image/*"><div class="err" id="ae"></div><div class="ft2"><button class="btn g" data-close="1">Cancel</button><button class="btn" id="as">Post question</button></div></div></div>`}return''}
+function render(){const m=location.hash.match(/q=([\w-]+)/);const q=m&&D.q.find(x=>x.id===m[1]);const sy=window.scrollY;
+ let main=q?detail(q):V.tab==='tags'?tagsView():V.tab==='teams'?teamsView():listView();
+ document.getElementById('app').innerHTML=header()+main+modal();document.title=(q?q.title+' — ':'')+'Community — Procify';
+ if(q){}else window.scrollTo(0,sy);const sq=document.getElementById('sq');if(sq&&V.focus){sq.focus();sq.setSelectionRange(sq.value.length,sq.value.length)}}
+const img=(file,cb)=>{if(!file)return cb('');if(file.size>400*1024){cb(null);return}const r=new FileReader();r.onload=()=>cb(r.result);r.readAsDataURL(file)};
+const uid=()=>'x'+Math.random().toString(36).slice(2,9);
+const needProfile=()=>{if(!meN()){V.modal='prof';V.profNext=1;render();return true}return false};
+document.addEventListener('input',e=>{if(e.target.id==='sq'){V.q=e.target.value;V.focus=1;render();V.focus=0}});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.name==='f'){V.f=t.value;render()}else if(t.id==='tm'){V.team=t.value;render()}else if(t.id==='so'){V.sort=t.value;render()}
+ else if(t.dataset.tag){t.checked?V.tags.add(t.dataset.tag):V.tags.delete(t.dataset.tag);render()}});
+document.addEventListener('click',e=>{const t=e.target,c=s=>t.closest(s);let x;
+ if(V.pop&&!c('.tagsel')){V.pop=false;render()}
+ if(V.panel&&!c('.pnl')&&!c('#bell')){V.panel=null;render()}
+ if(c('#bell')){V.panel=V.panel?null:'bell';if(V.panel){D.seen=Date.now();save()}render();return}
+ if(c('#prof')){V.modal='prof';render();return}
+ if(c('#ask')){if(needProfile())return;V.modal='ask';V.draft={};render();return}
+ if(c('[data-close]')){V.modal=null;render();return}
+ if(c('#tgb')){V.pop=!V.pop;render();return}
+ if(x=c('[data-rt]')){V.tags.delete(x.dataset.rt);render();return}
+ if(x=c('[data-tab]')){V.tab=x.dataset.tab;if(location.hash)location.hash='';render();return}
+ if(x=c('[data-tagpick]')){V.tags=new Set([x.dataset.tagpick]);V.tab='q';render();return}
+ if(x=c('[data-teampick]')){V.team=x.dataset.teampick;V.tab='q';render();return}
+ if(c('#bk')){location.hash='';return}
+ if(x=c('[data-q]')){const q=D.q.find(z=>z.id===x.dataset.q);if(q){q.views++;save()}V.panel=null;location.hash='q='+x.dataset.q;return}
+ const q=D.q.find(z=>z.id===(location.hash.match(/q=([\w-]+)/)||[])[1]);
+ if(c('#ps')){const n=document.getElementById('pn').value.trim();if(!n){return}D.me={name:n,designation:document.getElementById('pd').value.trim(),team:document.getElementById('pt').value,mod:document.getElementById('pm').checked};save();V.modal=V.profNext?'ask':null;V.profNext=0;if(V.modal==='ask')V.draft={};render();return}
+ if(c('#as')){const g=id=>document.getElementById(id);const ti=g('at').value.trim(),bo=g('ab').value.trim(),tg=g('atg').value.split(',').map(s=>s.trim().toLowerCase().replace(/\s+/g,'-')).filter(Boolean).slice(0,5);
+  V.draft={t:ti,b:bo,tm:g('atm').value,g:g('atg').value};if(ti.length<10){g('ae').textContent='Give the question a title of at least 10 characters.';return}if(bo.length<10){g('ae').textContent='Add some details so others can help.';return}
+  img(g('af').files[0],d=>{if(d===null){g('ae').textContent='That image is over 400 KB. Use a smaller screenshot.';return}const id=uid();D.q.unshift({id,title:ti,body:bo,team:V.draft.tm,tags:tg,author:{name:meN(),designation:me().designation,team:me().team},ts:Date.now(),views:0,closed:0,accepted:null,answers:[],votes:{},img:d||undefined});save();V.modal=null;V.draft={};location.hash='q='+id;render()});return}
+ if(!q)return;
+ if(c('[data-qv]')){if(needProfile())return;const k=meN();q.votes[k]?delete q.votes[k]:q.votes[k]=1;save();render();return}
+ if(x=c('[data-av]')){if(needProfile())return;const a=q.answers.find(z=>z.id===x.dataset.av),k=meN();a.votes[k]?delete a.votes[k]:a.votes[k]=1;save();render();return}
+ if(c('#pa')){if(needProfile())return;const b=document.getElementById('an').value.trim();if(b.length<5){document.getElementById('ae').textContent='Write your answer first.';return}
+  img(document.getElementById('anf').files[0],d=>{if(d===null){document.getElementById('ae').textContent='That image is over 400 KB. Use a smaller screenshot.';return}q.answers.push({id:uid(),body:b,author:{name:meN(),designation:me().designation,team:me().team},ts:Date.now(),votes:{},comments:[],img:d||undefined});save();render()});return}
+ if(x=c('[data-cm]')){if(needProfile())return;const b=prompt('Your comment');if(b&&b.trim()){q.answers.find(z=>z.id===x.dataset.cm).comments.push({body:b.trim(),author:meN(),ts:Date.now()});save();render()}return}
+ if(x=c('[data-acc]')){q.accepted=q.accepted===x.dataset.acc?null:x.dataset.acc;save();render();return}
+ if(x=c('[data-da]')){if(confirm('Delete this answer?')){q.answers=q.answers.filter(z=>z.id!==x.dataset.da);if(q.accepted===x.dataset.da)q.accepted=null;save();render()}return}
+ if(c('[data-cl]')){q.closed=q.closed?0:1;save();render();return}
+ if(c('[data-dq]')){if(confirm('Delete this question and its answers?')){D.q=D.q.filter(z=>z.id!==q.id);save();location.hash=''}return}});
+window.addEventListener('hashchange',render);render();
+</script></body></html>
