@@ -122,4 +122,5 @@ function end(){$('game').classList.add('hide');$('end').classList.remove('hide')
 $('go').onclick=start;$('again').onclick=start;$('nb').onclick=next;showBest();
 document.addEventListener('keydown',e=>{if($('game').classList.contains('hide'))return;const k=e.key.toLowerCase(),m={a:0,b:1,c:2,d:3,'1':0,'2':1,'3':2,'4':3};
  if(!locked&&k in m){pick(m[k])}else if(locked&&(k==='enter'||k===' ')){e.preventDefault();next()}});
-</script></body></html>
+</script><script>(function(){var m=location.pathname.match(/^(.*\/)(slides|quiz)\/[^\/]*$/);if(!m)return;var B=m[1],L='/Procify_Documentation/';function f(a){var h=a.getAttribute('href');if(h&&h.indexOf(L)===0)a.setAttribute('href',B+h.slice(L.length))}document.querySelectorAll('a[href^="'+L+'"]').forEach(f);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a)f(a)},true)})();</script>
+</body></html>

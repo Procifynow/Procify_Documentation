@@ -58,6 +58,7 @@ textarea,.in{width:100%;padding:11px 14px;border:1px solid var(--line);border-ra
 <div id="app"></div>
 <script>
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const BASE=(()=>{const m=location.pathname.match(/^(.*\/)portal\/community\/[^\/]*$/);return m?m[1]:'/Procify_Documentation/'})();
 const G='/Procify_Documentation/docs/Docs/Training%20Guide/Beginner%20Training%20Guide/';
 const TEAMS=['KloBase','BOL','ADM','UI Controls','EAM','Procify AI','General','Feedback'];
 const KEY='procify-community-v1';
@@ -79,7 +80,7 @@ if(!D||!D.q)D={q:seed(),me:{name:'',designation:'',team:'',mod:false},seen:0};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){alert('Could not save: browser storage is full. Remove an attached image and try again.')}};
 const me=()=>D.me;const meN=()=>D.me.name.trim();
 const V={tab:'q',f:'all',team:'',sort:'recent',q:'',tags:new Set(),pop:false,modal:null,panel:null,draft:{}};
-function inl(s){return esc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code>$1</code>')}
+function inl(s){return esc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m0,t,u)=>`<a href="${u.startsWith('/Procify_Documentation/')?BASE+u.slice(23):u}" target="_blank" rel="noopener">${t}</a>`).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code>$1</code>')}
 function mdq(s){const parts=String(s).replace(/\r/g,'').split(/```/);return parts.map((p,i)=>i%2?`<pre><code>${esc(p.replace(/^\w*\n/,''))}</code></pre>`:p.split(/\n{2,}/).filter(x=>x.trim()).map(x=>`<p>${inl(x).replace(/\n/g,'<br>')}</p>`).join('')).join('')}
 const ago=ts=>{const m=Math.max(1,Math.round((Date.now()-ts)/6e4));if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<48)return h+(h==1?' hour ago':' hours ago');return Math.round(h/24)+' days ago'};
 const nv=o=>Object.keys(o||{}).length;
