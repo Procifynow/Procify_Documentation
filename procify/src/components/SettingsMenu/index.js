@@ -134,7 +134,15 @@ export default function SettingsMenu() {
           <div className={styles.dialog} role="dialog" aria-label="About" onClick={(e) => e.stopPropagation()}>
             <h3>About</h3>
             <p><strong>Procify Documentation</strong></p>
-            <p>User guides, installation guides, training material and release notes for the Procify platform.</p>
+            <p>The official knowledge hub for the Procify platform. Everything you need to build, deploy and run your applications:</p>
+            <ul className={styles.aboutList}>
+              <li><strong>User Guides:</strong> step-by-step guidance for every Procify module</li>
+              <li><strong>Installation Guides:</strong> setup and configuration for each environment</li>
+              <li><strong>Training Guide:</strong> structured sessions with videos, quizzes and hands-on practice</li>
+              <li><strong>Release Notes:</strong> what is new, improved and fixed in every version</li>
+              <li><strong>Blogs:</strong> product updates, technical articles and tips from the application teams</li>
+              <li><strong>Community:</strong> ask questions, share solutions and learn from other users</li>
+            </ul>
             <button type="button" className={styles.close} onClick={() => setAbout(false)}>Close</button>
           </div>
         </div>

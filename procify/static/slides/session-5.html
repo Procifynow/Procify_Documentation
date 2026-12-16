@@ -82,4 +82,5 @@ addEventListener('resize',fit);fit();go(Math.max(0,(parseInt(location.hash.slice
 function upd(){bn.style.display=i>=N-1?'none':'flex';bb.style.display=i>0?'block':'none';bn.firstChild.nodeValue=i==0?'Start ▸':'Next ▸'}
 const _go=go;go=function(n){_go(n);upd()};
 bn.onclick=()=>{stop();next()};bb.onclick=()=>{stop();prev()};upd();})();
-</script></body></html>
+</script><script>(function(){var m=location.pathname.match(/^(.*\/)(slides|quiz)\/[^\/]*$/);if(!m)return;var B=m[1],L='/Procify_Documentation/';function f(a){var h=a.getAttribute('href');if(h&&h.indexOf(L)===0)a.setAttribute('href',B+h.slice(L.length))}document.querySelectorAll('a[href^="'+L+'"]').forEach(f);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(a)f(a)},true)})();</script>
+</body></html>

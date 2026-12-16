@@ -1,11 +1,12 @@
 import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
+import siteConfig from '@generated/docusaurus.config';
 
 // Makes breadcrumb items that are plain text (folders without their own page) clickable:
 //  - "Training Guide" / "User Guide" open their landing pages,
 //  - any other folder (e.g. "Session 3 — Entity Configuration") opens the first page
 //    listed under it in the left sidebar.
 if (ExecutionEnvironment.canUseDOM) {
-  const BASE = '/Procify_Documentation';
+  const BASE = siteConfig.baseUrl.replace(/\/$/, '');
   const SPECIAL = {
     'Training Guide': '/training-guide',
     'User Guide': '/user-guide',

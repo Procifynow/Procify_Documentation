@@ -1,3 +1,4 @@
+import siteConfig from '@generated/docusaurus.config';
 // Adds a "Read this topic" link over the video that follows the topic being explained to long walkthrough videos.
 // Usage in markdown: <video data-chapters="/Procify_Documentation/videos/xyz.chapters.json" ...>
 const fmt = (s) => { s = Math.floor(s); const m = Math.floor(s / 60), r = s % 60; return m + ':' + String(r).padStart(2, '0'); };
@@ -10,6 +11,8 @@ function enhance(video) {
   const wrap = video.closest('.proc-video') || video.parentElement;
   wrap.style.position = 'relative';
   load(video.dataset.chapters).then((ch) => {
+    // chapter links are stored with the GitHub Pages path; use this site's real base path
+    ch.forEach((c) => { if (c.url) c.url = c.url.replace('/Procify_Documentation/', siteConfig.baseUrl); });
     if (!ch.length) return;
     // overlay link
     const ov = document.createElement('a');

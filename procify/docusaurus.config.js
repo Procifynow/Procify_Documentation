@@ -659,7 +659,8 @@ const config = {
         ...guideDropdowns,
 
         // Learning dashboard: modules, objectives, step-by-step topics and completion status (static/training)
-        {href: '/Procify_Documentation/training/index.html?v=3', label: 'My Training', position: 'left'},
+        // pathname:// makes this a normal page load (not a site route), so it opens at once instead of "Page Not Found"
+        {href: 'pathname://' + BASE_PATH + '/training/index.html?v=3', label: 'My Training', position: 'left'},
 
         // App Teams blogs and the Community (questions and answers): two separate sections
         {to: '/blogs', label: 'Blogs', position: 'left'},
