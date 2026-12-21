@@ -1961,7 +1961,13 @@ Base class which is extended by all the interactable objects
 
 - **Parameters**
 
-  [TABLE]
+  | Name | Type | Description |
+  |---|---|---|
+  | txn | KloTransaction | @@@ |
+  | flavor | string | @@@ |
+  | version | string | @@@ |
+  | userAppRoleMap | — | @@@ |
+  | accessTokenHelper | AccessTokenHelper | @@@ |
 
   **Returns Promise\<EntityAccessTokenCallbackReturnType\>**
 
@@ -4171,7 +4177,13 @@ Base class which is extended by all the interactable objects
 
 - **Parameters**
 
-  [TABLE]
+  | Name | Type | Description |
+  |---|---|---|
+  | txn | KloTransaction | @@@ |
+  | flavor | string | @@@ |
+  | version | string | @@@ |
+  | userAppRoleMap | — | @@@ |
+  | accessTokenHelper | AccessTokenHelper | @@@ |
 
   **Returns Promise\<EntityAccessTokenCallbackReturnType\>**
 

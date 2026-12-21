@@ -125,7 +125,12 @@ toc_max_heading_level: 3
 
   **Parameters**
 
-  [TABLE]
+  | Name | Type | Description |
+  |---|---|---|
+  | type | NotificationType | @@@ |
+  | queryName | — | @@@ |
+  | notifMap | — | @@@ |
+  | templateInfo | m_notification (optional) | @@@ |
 
   **Returns Promise\<void\>**
 

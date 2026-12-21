@@ -1229,7 +1229,9 @@ toc_max_heading_level: 3
 
   **Parameters**
 
-  [TABLE]
+  | Name | Type | Description |
+  |---|---|---|
+  | compareFn | `(a: T, b: T) => number` (optional) | Function used to determine the order of the elements. It is expected to return a negative value if the first argument is less than the second argument, zero if they are equal, and a positive value otherwise. If omitted, the elements are sorted in ascending, UTF-16 code unit order. |
 
   **Returns KloEntitySet\<T\>**
 
