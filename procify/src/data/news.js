@@ -4,6 +4,13 @@
 // Visitors who dismissed an item will not see it again (kept in their browser).
 export default [
   {
+    id: 'business-ai-guide',
+    title: 'New guide: Business AI',
+    text: 'The Business AI User Guide is now in the User Guide menu. It explains how to enable and configure the Business AI chatbot, use natural-language and navigation features, generate charts and use Embedded AI.',
+    date: '2026-12-23',
+    link: '/docs/Docs/User Guide/Business AI/Introduction',
+  },
+  {
     id: 'sample-code-repository-guide',
     title: 'New guide: Sample Code Repository',
     text: 'The Sample Code Repository is now in the Documentation menu. It has ready-to-use code samples for entities, transnodes, queries, UI lists, message boxes and hook methods.',
