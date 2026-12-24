@@ -1,5 +1,6 @@
 import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
 import siteConfig from '@generated/docusaurus.config';
+import './guideLanding';
 
 // Makes breadcrumb items that are plain text (folders without their own page) clickable:
 //  - "Training Guide" / "User Guide" open their landing pages,

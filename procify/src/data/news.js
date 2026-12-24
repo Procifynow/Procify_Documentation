@@ -4,6 +4,20 @@
 // Visitors who dismissed an item will not see it again (kept in their browser).
 export default [
   {
+    id: 'release-7.2.381',
+    title: 'Hotfix: 7.2.381',
+    text: 'Hotfix released on 18 December 2026. It adds a dedicated Access Management role in Procify Workspace Hub, improves Business AI chatbot querying and record creation, and adds a scheduler that deboards users with more than 4,000 records in the Mobile Sync Queue. No adoption required.',
+    date: '2026-12-18',
+    link: '/docs/Docs/Release Notes/7.2.381 Klobase Release Note',
+  },
+  {
+    id: 'release-7.2.380',
+    title: 'Hotfix: 7.2.380',
+    text: 'Hotfix released on 4 December 2026. It fixes value help creation in Procify Data Studio, the pushUser() additional field in ADM, an OpenUI5 404, OTP delivery and a Planning Board filter issue. No adoption required.',
+    date: '2026-12-04',
+    link: '/docs/Docs/Release Notes/7.2.380 Klobase Release Note',
+  },
+  {
     id: 'business-ai-guide',
     title: 'New guide: Business AI',
     text: 'The Business AI User Guide is now in the User Guide menu. It explains how to enable and configure the Business AI chatbot, use natural-language and navigation features, generate charts and use Embedded AI.',
