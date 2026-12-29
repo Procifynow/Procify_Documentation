@@ -459,6 +459,7 @@ const config = {
     require.resolve('./src/clientModules/trainingLanding.js'),
     require.resolve('./src/clientModules/breadcrumbLinks.js'),
     require.resolve('./src/clientModules/videoChapters.js'),
+    require.resolve('./src/clientModules/sidebarFocus.js'),
   ],
  
   onBrokenLinks: 'warn',
@@ -612,7 +613,7 @@ const config = {
     // "On this page" panel: only ## headings (Session 1, Session 2, ...) are listed
     tableOfContents: {
       minHeadingLevel: 2,
-      maxHeadingLevel: 2,
+      maxHeadingLevel: 3,
     },
  
     // Announcement bar: always shows the newest release
